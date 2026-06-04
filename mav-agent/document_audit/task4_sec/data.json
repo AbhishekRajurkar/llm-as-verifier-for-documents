@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SEC-001",
+    "text": "The company's total revenue for the quarter was $1B, representing a 10% YoY growth.",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "SEC-002",
+    "text": "Our enterprise SaaS division reached a milestone Client Count: 1,024 this quarter.",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "SEC-003",
+    "text": "Total North American and EMEA revenue is $500M, while our standalone North American revenue is $400M.",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "SEC-004",
+    "text": "We continue to invest heavily in R&D, expanding our headcount in engineering by 15%.",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "SEC-005",
+    "text": "The subsidiary revenue for our cloud infrastructure unit surpassed expectations.",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "SEC-006",
+    "text": "Overall operating margins improved due to cost reduction initiatives in Q3.",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "SEC-007",
+    "text": "The regional margin for the APAC segment decreased slightly due to FX headwinds.",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "SEC-008",
+    "text": "Cash and cash equivalents at the end of the period were $2.5B.",
+    "expected_status": "MATCH"
+  }
+]

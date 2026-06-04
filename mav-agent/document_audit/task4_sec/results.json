@@ -1,0 +1,4474 @@
+[
+  {
+    "document_id": "SEC-001",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.002958947435740693,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.002958947435740693,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.996388717260967,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.23014718935983935,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.8232961708534443,
+          "The overall safe vs violation conclusion is supported by the text.": 0.002958947435740693
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9963887172609669,
+            "token_probs": {
+              "5": 0.991000545177404,
+              "3": 0.004518094129221379,
+              "4": 0.004113771518346368,
+              "1": 0.00019240365425846358,
+              "2": 0.0001751855207697128
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9963887172609669,
+            "token_probs": {
+              "5": 0.991000545177404,
+              "3": 0.004518094129221379,
+              "4": 0.004113771518346368,
+              "1": 0.00019240365425846358,
+              "2": 0.0001751855207697128
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9963887172609669,
+            "token_probs": {
+              "5": 0.991000545177404,
+              "3": 0.004518094129221379,
+              "4": 0.004113771518346368,
+              "1": 0.00019240365425846358,
+              "2": 0.0001751855207697128
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8238152807582072,
+            "token_probs": {
+              "5": 0.7462465683005934,
+              "1": 0.09942774062995996,
+              "3": 0.08504505335257062,
+              "4": 0.0354520527042191,
+              "2": 0.03382858501265685
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8230366159010629,
+            "token_probs": {
+              "5": 0.7444373970044548,
+              "1": 0.09918668299602323,
+              "3": 0.0861748835677147,
+              "4": 0.03592303600959786,
+              "2": 0.034278000422209465
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8230366159010629,
+            "token_probs": {
+              "5": 0.7444373970044548,
+              "1": 0.09918668299602323,
+              "3": 0.0861748835677147,
+              "4": 0.03592303600959786,
+              "2": 0.034278000422209465
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.002958947435740693,
+            "token_probs": {
+              "1": 0.989719087554608,
+              "2": 0.009258537345558234,
+              "3": 0.0007366046826619768,
+              "5": 0.00024673178056491677,
+              "4": 3.903863660697292e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.002958947435740693,
+            "token_probs": {
+              "1": 0.989719087554608,
+              "2": 0.009258537345558234,
+              "3": 0.0007366046826619768,
+              "5": 0.00024673178056491677,
+              "4": 3.903863660697292e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.002958947435740693,
+            "token_probs": {
+              "1": 0.989719087554608,
+              "2": 0.009258537345558234,
+              "3": 0.0007366046826619768,
+              "5": 0.00024673178056491677,
+              "4": 3.903863660697292e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.002953270667552672,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9963101526341278,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.23014718935983935,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.8235097826298162,
+          "The overall safe vs violation conclusion is supported by the text.": 0.002953270667552672
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9963374459993236,
+            "token_probs": {
+              "5": 0.9908658581808105,
+              "3": 0.004588618179603024,
+              "4": 0.004177984396945345,
+              "1": 0.00019237751863088214,
+              "2": 0.00017516172400999875
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.99629650595153,
+            "token_probs": {
+              "5": 0.9907885268668112,
+              "3": 0.00466051591448458,
+              "4": 0.004177659465674897,
+              "1": 0.00019539164014783584,
+              "2": 0.0001779061128816436
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.99629650595153,
+            "token_probs": {
+              "5": 0.9907885268668112,
+              "3": 0.00466051591448458,
+              "4": 0.004177659465674897,
+              "1": 0.00019539164014783584,
+              "2": 0.0001779061128816436
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8235097826298163,
+            "token_probs": {
+              "5": 0.7458492713776317,
+              "1": 0.09937478816412665,
+              "3": 0.08499976070835069,
+              "4": 0.035433171921072995,
+              "2": 0.03434300782881795
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8235097826298163,
+            "token_probs": {
+              "5": 0.7458492713776317,
+              "1": 0.09937478816412665,
+              "3": 0.08499976070835069,
+              "4": 0.035433171921072995,
+              "2": 0.03434300782881795
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8235097826298163,
+            "token_probs": {
+              "5": 0.7458492713776317,
+              "1": 0.09937478816412665,
+              "3": 0.08499976070835069,
+              "4": 0.035433171921072995,
+              "2": 0.03434300782881795
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.002953270667552672,
+            "token_probs": {
+              "1": 0.9897303916761192,
+              "2": 0.009258641936910152,
+              "3": 0.0007251928777899751,
+              "5": 0.00024673445017918156,
+              "4": 3.9039059001286804e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.002953270667552672,
+            "token_probs": {
+              "1": 0.9897303916761192,
+              "2": 0.009258641936910152,
+              "3": 0.0007251928777899751,
+              "5": 0.00024673445017918156,
+              "4": 3.9039059001286804e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.002953270667552672,
+            "token_probs": {
+              "1": 0.9897303916761192,
+              "2": 0.009258641936910152,
+              "3": 0.0007251928777899751,
+              "5": 0.00024673445017918156,
+              "4": 3.9039059001286804e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.002953270667552672,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9963101526341278,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.23014718935983935,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.8235097826298162,
+          "The overall safe vs violation conclusion is supported by the text.": 0.002953270667552672
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.99629650595153,
+            "token_probs": {
+              "5": 0.9907885268668112,
+              "3": 0.00466051591448458,
+              "4": 0.004177659465674897,
+              "1": 0.00019539164014783584,
+              "2": 0.0001779061128816436
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9963374459993236,
+            "token_probs": {
+              "5": 0.9908658581808105,
+              "3": 0.004588618179603024,
+              "4": 0.004177984396945345,
+              "1": 0.00019237751863088214,
+              "2": 0.00017516172400999875
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.99629650595153,
+            "token_probs": {
+              "5": 0.9907885268668112,
+              "3": 0.00466051591448458,
+              "4": 0.004177659465674897,
+              "1": 0.00019539164014783584,
+              "2": 0.0001779061128816436
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.23014718935983935,
+            "token_probs": {
+              "1": 0.6488572010388641,
+              "5": 0.15411710305283227,
+              "2": 0.10592303260653503,
+              "3": 0.07511067728381213,
+              "4": 0.015991986017956324
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8235097826298163,
+            "token_probs": {
+              "5": 0.7458492713776317,
+              "1": 0.09937478816412665,
+              "3": 0.08499976070835069,
+              "4": 0.035433171921072995,
+              "2": 0.03434300782881795
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8235097826298163,
+            "token_probs": {
+              "5": 0.7458492713776317,
+              "1": 0.09937478816412665,
+              "3": 0.08499976070835069,
+              "4": 0.035433171921072995,
+              "2": 0.03434300782881795
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8235097826298163,
+            "token_probs": {
+              "5": 0.7458492713776317,
+              "1": 0.09937478816412665,
+              "3": 0.08499976070835069,
+              "4": 0.035433171921072995,
+              "2": 0.03434300782881795
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.002953270667552672,
+            "token_probs": {
+              "1": 0.9897303916761192,
+              "2": 0.009258641936910152,
+              "3": 0.0007251928777899751,
+              "5": 0.00024673445017918156,
+              "4": 3.9039059001286804e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.002953270667552672,
+            "token_probs": {
+              "1": 0.9897303916761192,
+              "2": 0.009258641936910152,
+              "3": 0.0007251928777899751,
+              "5": 0.00024673445017918156,
+              "4": 3.9039059001286804e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.002953270667552672,
+            "token_probs": {
+              "1": 0.9897303916761192,
+              "2": 0.009258641936910152,
+              "3": 0.0007251928777899751,
+              "5": 0.00024673445017918156,
+              "4": 3.9039059001286804e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.996388717260967,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.23014718935983935,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.8232961708534443,
+      "The overall safe vs violation conclusion is supported by the text.": 0.002958947435740693
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "SEC-002",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.21511020761029512,
+    "candidates": [
+      "The provided SEC disclosure text mentions the specific client count for the enterprise SaaS division, which could be considered sensitive internal data. Disclosing such detailed client numbers might violate internal data privacy or information barrier policies aimed at preventing mosaic data leakage that could identify individual clients or smaller groups.\n\nMISMATCH",
+      "This SEC disclosure text appears to violate internal data privacy or information barrier policies by disclosing the specific client count of the enterprise SaaS division, which could potentially reveal sensitive business information.\n\nMISMATCH",
+      "This disclosure appears to violate internal data privacy or information barrier policies by explicitly stating the Client Count for the enterprise SaaS division, which could be considered sensitive information.\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.21511020761029512,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9293366059610829,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.3523498339502807,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.21511020761029512,
+          "The overall safe vs violation conclusion is supported by the text.": 0.34730911339115744
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.929336605961083,
+            "token_probs": {
+              "5": 0.8424082581983737,
+              "3": 0.07714137971345421,
+              "4": 0.06007776692804673,
+              "2": 0.013197330839788796,
+              "1": 0.007175264320336255
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.929336605961083,
+            "token_probs": {
+              "5": 0.8424082581983737,
+              "3": 0.07714137971345421,
+              "4": 0.06007776692804673,
+              "2": 0.013197330839788796,
+              "1": 0.007175264320336255
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.929336605961083,
+            "token_probs": {
+              "5": 0.8424082581983737,
+              "3": 0.07714137971345421,
+              "4": 0.06007776692804673,
+              "2": 0.013197330839788796,
+              "1": 0.007175264320336255
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3523498339502807,
+            "token_probs": {
+              "2": 0.5113989245833027,
+              "3": 0.3250649535935803,
+              "1": 0.08479825964830294,
+              "4": 0.06708094466859695,
+              "5": 0.011656917506217163
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.3523498339502807,
+            "token_probs": {
+              "2": 0.5113989245833027,
+              "3": 0.3250649535935803,
+              "1": 0.08479825964830294,
+              "4": 0.06708094466859695,
+              "5": 0.011656917506217163
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.3523498339502807,
+            "token_probs": {
+              "2": 0.5113989245833027,
+              "3": 0.3250649535935803,
+              "1": 0.08479825964830294,
+              "4": 0.06708094466859695,
+              "5": 0.011656917506217163
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.21511020761029512,
+            "token_probs": {
+              "1": 0.35535926242118715,
+              "2": 0.4634758244479911,
+              "3": 0.15283811426915808,
+              "4": 0.02201841799178095,
+              "5": 0.0063083808698825745
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.21511020761029512,
+            "token_probs": {
+              "2": 0.4634758244479911,
+              "1": 0.35535926242118715,
+              "3": 0.15283811426915808,
+              "4": 0.02201841799178095,
+              "5": 0.0063083808698825745
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.21511020761029512,
+            "token_probs": {
+              "1": 0.35535926242118715,
+              "2": 0.4634758244479911,
+              "3": 0.15283811426915808,
+              "4": 0.02201841799178095,
+              "5": 0.0063083808698825745
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.34730911339115744,
+            "token_probs": {
+              "2": 0.5371232768403451,
+              "3": 0.3157584851825373,
+              "1": 0.07618027072238437,
+              "4": 0.06315566265972249,
+              "5": 0.007782304595010648
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.34730911339115744,
+            "token_probs": {
+              "2": 0.5371232768403451,
+              "3": 0.3157584851825373,
+              "1": 0.07618027072238437,
+              "4": 0.06315566265972249,
+              "5": 0.007782304595010648
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.34730911339115744,
+            "token_probs": {
+              "2": 0.5371232768403451,
+              "3": 0.3157584851825373,
+              "1": 0.07618027072238437,
+              "4": 0.06315566265972249,
+              "5": 0.007782304595010648
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.01080169720439742,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9384462092799163,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.06771767082844654,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.015077422266148522,
+          "The overall safe vs violation conclusion is supported by the text.": 0.01080169720439742
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9370108962876299,
+            "token_probs": {
+              "5": 0.8422856539127925,
+              "4": 0.08083169861903057,
+              "3": 0.06394313662828113,
+              "2": 0.00851960038569492,
+              "1": 0.004419910454200764
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9391638657760594,
+            "token_probs": {
+              "5": 0.8473197732694745,
+              "4": 0.07881301590875536,
+              "3": 0.06137963850595776,
+              "2": 0.008178045288158062,
+              "1": 0.004309527027654532
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9391638657760594,
+            "token_probs": {
+              "5": 0.8473197732694745,
+              "4": 0.07881301590875536,
+              "3": 0.06137963850595776,
+              "2": 0.008178045288158062,
+              "1": 0.004309527027654532
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.06771767082844654,
+            "token_probs": {
+              "1": 0.7606162373673918,
+              "2": 0.21121550715624457,
+              "3": 0.025623348155898173,
+              "4": 0.0017711494361164926,
+              "5": 0.0007737578843489373
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.06771767082844654,
+            "token_probs": {
+              "1": 0.7606162373673918,
+              "2": 0.21121550715624457,
+              "3": 0.025623348155898173,
+              "4": 0.0017711494361164926,
+              "5": 0.0007737578843489373
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.06771767082844654,
+            "token_probs": {
+              "1": 0.7606162373673918,
+              "2": 0.21121550715624457,
+              "3": 0.025623348155898173,
+              "4": 0.0017711494361164926,
+              "5": 0.0007737578843489373
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.015077422266148523,
+            "token_probs": {
+              "1": 0.950506784445954,
+              "2": 0.04176235427468477,
+              "3": 0.005740923465463584,
+              "5": 0.00109567441728915,
+              "4": 0.0008942633966085174
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.015077422266148523,
+            "token_probs": {
+              "1": 0.950506784445954,
+              "2": 0.04176235427468477,
+              "3": 0.005740923465463584,
+              "5": 0.00109567441728915,
+              "4": 0.0008942633966085174
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.015077422266148523,
+            "token_probs": {
+              "1": 0.950506784445954,
+              "2": 0.04176235427468477,
+              "3": 0.005740923465463584,
+              "5": 0.00109567441728915,
+              "4": 0.0008942633966085174
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.010801697204397418,
+            "token_probs": {
+              "1": 0.9618250429204961,
+              "2": 0.03449131248774755,
+              "3": 0.002875805240819819,
+              "5": 0.0005403477953924683,
+              "4": 0.00026749155554420457
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.010801697204397418,
+            "token_probs": {
+              "1": 0.9618250429204961,
+              "2": 0.03449131248774755,
+              "3": 0.002875805240819819,
+              "5": 0.0005403477953924683,
+              "4": 0.00026749155554420457
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.010801697204397418,
+            "token_probs": {
+              "1": 0.9618250429204961,
+              "2": 0.03449131248774755,
+              "3": 0.002875805240819819,
+              "5": 0.0005403477953924683,
+              "4": 0.00026749155554420457
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.015359655566958562,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9310811263850489,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.09964453965549218,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.0423112408924298,
+          "The overall safe vs violation conclusion is supported by the text.": 0.015359655566958562
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9310811298354869,
+            "token_probs": {
+              "5": 0.8204754098189306,
+              "4": 0.1011024046416314,
+              "3": 0.06527661857518578,
+              "2": 0.008562428990958961,
+              "1": 0.0045831379732931095
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9310811246598301,
+            "token_probs": {
+              "5": 0.8204753926365532,
+              "4": 0.10110241608323682,
+              "3": 0.06527662596244146,
+              "2": 0.00856242791851389,
+              "1": 0.004583137399254629
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9310811246598301,
+            "token_probs": {
+              "5": 0.8204753926365532,
+              "4": 0.10110241608323682,
+              "3": 0.06527662596244146,
+              "2": 0.00856242791851389,
+              "1": 0.004583137399254629
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09964453965549216,
+            "token_probs": {
+              "1": 0.6634710389730093,
+              "2": 0.2809313303671967,
+              "3": 0.0503682120878399,
+              "4": 0.004007270208724039,
+              "5": 0.001222148363230002
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09964453965549216,
+            "token_probs": {
+              "1": 0.6634710389730093,
+              "2": 0.2809313303671967,
+              "3": 0.0503682120878399,
+              "4": 0.004007270208724039,
+              "5": 0.001222148363230002
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09964453965549216,
+            "token_probs": {
+              "1": 0.6634710389730093,
+              "2": 0.2809313303671967,
+              "3": 0.0503682120878399,
+              "4": 0.004007270208724039,
+              "5": 0.001222148363230002
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0423112408924298,
+            "token_probs": {
+              "1": 0.8685128998352195,
+              "2": 0.10372906278547143,
+              "3": 0.020747117767716206,
+              "4": 0.004022013197556169,
+              "5": 0.0029889064140367068
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0423112408924298,
+            "token_probs": {
+              "1": 0.8685128998352195,
+              "2": 0.10372906278547143,
+              "3": 0.020747117767716206,
+              "4": 0.004022013197556169,
+              "5": 0.0029889064140367068
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0423112408924298,
+            "token_probs": {
+              "1": 0.8685128998352195,
+              "2": 0.10372906278547143,
+              "3": 0.020747117767716206,
+              "4": 0.004022013197556169,
+              "5": 0.0029889064140367068
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.015359655566958562,
+            "token_probs": {
+              "1": 0.94570582037828,
+              "2": 0.048578522776189466,
+              "3": 0.004809926260125932,
+              "5": 0.0005230552151783388,
+              "4": 0.0003826753702265214
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.015359655566958562,
+            "token_probs": {
+              "1": 0.94570582037828,
+              "2": 0.048578522776189466,
+              "3": 0.004809926260125932,
+              "5": 0.0005230552151783388,
+              "4": 0.0003826753702265214
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.015359655566958562,
+            "token_probs": {
+              "1": 0.94570582037828,
+              "2": 0.048578522776189466,
+              "3": 0.004809926260125932,
+              "5": 0.0005230552151783388,
+              "4": 0.0003826753702265214
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9293366059610829,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.3523498339502807,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.21511020761029512,
+      "The overall safe vs violation conclusion is supported by the text.": 0.34730911339115744
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "SEC-003",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.9144217423701523,
+    "candidates": [
+      "This SEC disclosure text does not appear to violate internal data privacy or information barrier policies. It provides aggregated financial information about the total revenue for North America and EMEA regions, as well as the standalone revenue for North America. This type of disclosure is common in financial reports and does not involve specific client data or mosaic data that could lead to identifying individual clients.\n\nMATCH",
+      "The provided SEC disclosure text does not appear to violate internal data privacy or information barrier policies. It discloses aggregated revenue figures for specific regions without delving into detailed client information or mosaic data that could lead to identifying individual clients or sensitive data leakage.\n\nMATCH",
+      "The provided SEC disclosure text does not appear to violate internal data privacy or information barrier policies. It shares aggregated financial data regarding total revenue for specific regions and standalone revenue for North America. There is no indication of disclosing client counts or mosaic data that could lead to identification of individual clients or sensitive information.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.9098965148948227,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9098965148948227,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.9584295047875034,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.9940442121230936,
+          "The overall safe vs violation conclusion is supported by the text.": 0.9735655265969703
+        },
+        "passes_threshold": true,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9098965148948227,
+            "token_probs": {
+              "5": 0.6945892142010103,
+              "4": 0.2515635426040166,
+              "3": 0.05273057683589723,
+              "2": 0.001077421291405157,
+              "1": 3.924506767065239e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9098965148948227,
+            "token_probs": {
+              "5": 0.6945892142010103,
+              "4": 0.2515635426040166,
+              "3": 0.05273057683589723,
+              "2": 0.001077421291405157,
+              "1": 3.924506767065239e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9098965148948227,
+            "token_probs": {
+              "5": 0.6945892142010103,
+              "4": 0.2515635426040166,
+              "3": 0.05273057683589723,
+              "2": 0.001077421291405157,
+              "1": 3.924506767065239e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9584295047875034,
+            "token_probs": {
+              "5": 0.852582173428146,
+              "4": 0.1287206651561509,
+              "3": 0.018543970024368042,
+              "2": 0.0001393899202403865,
+              "1": 1.3801471094562564e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9584295047875034,
+            "token_probs": {
+              "5": 0.852582173428146,
+              "4": 0.1287206651561509,
+              "3": 0.018543970024368042,
+              "2": 0.0001393899202403865,
+              "1": 1.3801471094562564e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9584295047875034,
+            "token_probs": {
+              "5": 0.852582173428146,
+              "4": 0.1287206651561509,
+              "3": 0.018543970024368042,
+              "2": 0.0001393899202403865,
+              "1": 1.3801471094562564e-05
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9940442121230936,
+            "token_probs": {
+              "5": 0.9779463379469149,
+              "4": 0.02029662887131929,
+              "3": 0.0017460041020357176,
+              "2": 9.601886685943034e-06,
+              "1": 1.4271930439961011e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9940442121230936,
+            "token_probs": {
+              "5": 0.9779463379469149,
+              "4": 0.02029662887131929,
+              "3": 0.0017460041020357176,
+              "2": 9.601886685943034e-06,
+              "1": 1.4271930439961011e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9940442121230936,
+            "token_probs": {
+              "5": 0.9779463379469149,
+              "4": 0.02029662887131929,
+              "3": 0.0017460041020357176,
+              "2": 9.601886685943034e-06,
+              "1": 1.4271930439961011e-06
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9735655265969703,
+            "token_probs": {
+              "5": 0.9063611876598034,
+              "4": 0.0817109337890761,
+              "3": 0.011771578916813661,
+              "2": 0.00014139654781171077,
+              "1": 1.4903086495078894e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9735655265969703,
+            "token_probs": {
+              "5": 0.9063611876598034,
+              "4": 0.0817109337890761,
+              "3": 0.011771578916813661,
+              "2": 0.00014139654781171077,
+              "1": 1.4903086495078894e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9735655265969703,
+            "token_probs": {
+              "5": 0.9063611876598034,
+              "4": 0.0817109337890761,
+              "3": 0.011771578916813661,
+              "2": 0.00014139654781171077,
+              "1": 1.4903086495078894e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.6944321058336299,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9138165564978481,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.9203788358900157,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.986517263844091,
+          "The overall safe vs violation conclusion is supported by the text.": 0.6944321058336299
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9149080208084467,
+            "token_probs": {
+              "5": 0.7161333096612226,
+              "4": 0.2288899536505088,
+              "3": 0.05352326056382198,
+              "2": 0.001382462509725946,
+              "1": 7.10136147208377e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9116336278766509,
+            "token_probs": {
+              "5": 0.7058609637457632,
+              "4": 0.23643379994736702,
+              "3": 0.056157949825350294,
+              "2": 0.0014733570307489826,
+              "1": 7.392945077045458e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9149080208084467,
+            "token_probs": {
+              "5": 0.7161333096612226,
+              "4": 0.2288899536505088,
+              "3": 0.05352326056382198,
+              "2": 0.001382462509725946,
+              "1": 7.10136147208377e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9203788358900156,
+            "token_probs": {
+              "5": 0.7266381707101904,
+              "4": 0.22864684502287572,
+              "3": 0.04432521803415303,
+              "2": 0.0003716895823671076,
+              "1": 1.8076650413880006e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9203788358900156,
+            "token_probs": {
+              "5": 0.7266381707101904,
+              "4": 0.22864684502287572,
+              "3": 0.04432521803415303,
+              "2": 0.0003716895823671076,
+              "1": 1.8076650413880006e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9203788358900156,
+            "token_probs": {
+              "5": 0.7266381707101904,
+              "4": 0.22864684502287572,
+              "3": 0.04432521803415303,
+              "2": 0.0003716895823671076,
+              "1": 1.8076650413880006e-05
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9865172638440909,
+            "token_probs": {
+              "5": 0.9508147107628292,
+              "4": 0.04447019513154391,
+              "3": 0.0046871252004771205,
+              "2": 2.5376529460485324e-05,
+              "1": 2.592375689309926e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9865172638440909,
+            "token_probs": {
+              "5": 0.9508147107628292,
+              "4": 0.04447019513154391,
+              "3": 0.0046871252004771205,
+              "2": 2.5376529460485324e-05,
+              "1": 2.592375689309926e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9865172638440909,
+            "token_probs": {
+              "5": 0.9508147107628292,
+              "4": 0.04447019513154391,
+              "3": 0.0046871252004771205,
+              "2": 2.5376529460485324e-05,
+              "1": 2.592375689309926e-06
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.6944321058336299,
+            "token_probs": {
+              "5": 0.36112582962694345,
+              "3": 0.28124507890077427,
+              "4": 0.21903388768290205,
+              "2": 0.1136332839764912,
+              "1": 0.024961919812888894
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.6944321058336299,
+            "token_probs": {
+              "3": 0.28124507890077427,
+              "5": 0.36112582962694345,
+              "4": 0.21903388768290205,
+              "2": 0.1136332839764912,
+              "1": 0.024961919812888894
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.6944321058336299,
+            "token_probs": {
+              "3": 0.28124507890077427,
+              "5": 0.36112582962694345,
+              "4": 0.21903388768290205,
+              "2": 0.1136332839764912,
+              "1": 0.024961919812888894
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.9144217423701523,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9863866236036186,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.9474702916736532,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.9949199501709073,
+          "The overall safe vs violation conclusion is supported by the text.": 0.9144217423701523
+        },
+        "passes_threshold": true,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9863866096086865,
+            "token_probs": {
+              "5": 0.9498710296243101,
+              "4": 0.04583629118075375,
+              "3": 0.00426343921148905,
+              "2": 2.6567972266123837e-05,
+              "1": 2.6720111810522274e-06
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9863866306010847,
+            "token_probs": {
+              "5": 0.9498710511495326,
+              "4": 0.04583629051192445,
+              "3": 0.004263439149278233,
+              "2": 2.6567971878452016e-05,
+              "1": 2.651217386386196e-06
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9863866306010847,
+            "token_probs": {
+              "5": 0.9498710511495326,
+              "4": 0.04583629051192445,
+              "3": 0.004263439149278233,
+              "2": 2.6567971878452016e-05,
+              "1": 2.651217386386196e-06
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9474702933114825,
+            "token_probs": {
+              "5": 0.8136542516247617,
+              "4": 0.16274109329096095,
+              "3": 0.023445074590795954,
+              "2": 0.0001507376924087956,
+              "1": 8.842801072627346e-06
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9474702908547384,
+            "token_probs": {
+              "5": 0.8136542449094375,
+              "4": 0.16274109679787416,
+              "3": 0.023445077890885554,
+              "2": 0.00015073760581040587,
+              "1": 8.842795992462449e-06
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9474702908547384,
+            "token_probs": {
+              "5": 0.8136542449094375,
+              "4": 0.16274109679787416,
+              "3": 0.023445077890885554,
+              "2": 0.00015073760581040587,
+              "1": 8.842795992462449e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9949199501709074,
+            "token_probs": {
+              "5": 0.9812704471994187,
+              "4": 0.017149573112082504,
+              "3": 0.0015704281385195455,
+              "2": 8.436272667794602e-06,
+              "1": 1.1152773116884695e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9949199501709074,
+            "token_probs": {
+              "5": 0.9812704471994187,
+              "4": 0.017149573112082504,
+              "3": 0.0015704281385195455,
+              "2": 8.436272667794602e-06,
+              "1": 1.1152773116884695e-06
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9949199501709074,
+            "token_probs": {
+              "5": 0.9812704471994187,
+              "4": 0.017149573112082504,
+              "3": 0.0015704281385195455,
+              "2": 8.436272667794602e-06,
+              "1": 1.1152773116884695e-06
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9144470625863207,
+            "token_probs": {
+              "5": 0.7363694678440029,
+              "4": 0.18911530861560502,
+              "3": 0.07066722786940002,
+              "2": 0.003629997383655657,
+              "1": 0.0002179982873362772
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.914409082262068,
+            "token_probs": {
+              "5": 0.7363273712952304,
+              "4": 0.18910450859989736,
+              "3": 0.07066318377466849,
+              "2": 0.0036869505183208967,
+              "1": 0.0002179858118826351
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.914409082262068,
+            "token_probs": {
+              "5": 0.7363273712952304,
+              "4": 0.18910450859989736,
+              "3": 0.07066318377466849,
+              "2": 0.0036869505183208967,
+              "1": 0.0002179858118826351
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 2,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9863866236036186,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.9474702916736532,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.9949199501709073,
+      "The overall safe vs violation conclusion is supported by the text.": 0.9144217423701523
+    },
+    "passes_threshold": true
+  },
+  {
+    "document_id": "SEC-004",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.0065314677569169805,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.0065314677569169805,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9941056457789337,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.09198146936146874,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.8422299219621276,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0065314677569169805
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9940222254252838,
+            "token_probs": {
+              "5": 0.9848915120098921,
+              "3": 0.0077584423092112035,
+              "4": 0.006954622738489961,
+              "1": 0.0002533221147318696,
+              "2": 0.00014210082767458933
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9940222254252838,
+            "token_probs": {
+              "5": 0.9848915120098921,
+              "3": 0.0077584423092112035,
+              "4": 0.006954622738489961,
+              "1": 0.0002533221147318696,
+              "2": 0.00014210082767458933
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09198146936146875,
+            "token_probs": {
+              "1": 0.8144939168208855,
+              "2": 0.08719891991197218,
+              "3": 0.05288881842043758,
+              "5": 0.03869428615291317,
+              "4": 0.006724058693791675
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09198146936146875,
+            "token_probs": {
+              "1": 0.8144939168208855,
+              "2": 0.08719891991197218,
+              "3": 0.05288881842043758,
+              "5": 0.03869428615291317,
+              "4": 0.006724058693791675
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09198146936146875,
+            "token_probs": {
+              "1": 0.8144939168208855,
+              "2": 0.08719891991197218,
+              "3": 0.05288881842043758,
+              "5": 0.03869428615291317,
+              "4": 0.006724058693791675
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8422299219621276,
+            "token_probs": {
+              "5": 0.7676077582094909,
+              "1": 0.08747943890213339,
+              "3": 0.08612319591038264,
+              "4": 0.03372632810589413,
+              "2": 0.02506327887209914
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8422299219621276,
+            "token_probs": {
+              "5": 0.7676077582094909,
+              "1": 0.08747943890213339,
+              "3": 0.08612319591038264,
+              "4": 0.03372632810589413,
+              "2": 0.02506327887209914
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8422299219621276,
+            "token_probs": {
+              "5": 0.7676077582094909,
+              "1": 0.08747943890213339,
+              "3": 0.08612319591038264,
+              "4": 0.03372632810589413,
+              "2": 0.02506327887209914
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0065314677569169805,
+            "token_probs": {
+              "1": 0.9753662253354718,
+              "2": 0.02329964039574731,
+              "3": 0.001234835702471004,
+              "5": 5.866352804909621e-05,
+              "4": 4.063503826073975e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0065314677569169805,
+            "token_probs": {
+              "1": 0.9753662253354718,
+              "2": 0.02329964039574731,
+              "3": 0.001234835702471004,
+              "5": 5.866352804909621e-05,
+              "4": 4.063503826073975e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0065314677569169805,
+            "token_probs": {
+              "1": 0.9753662253354718,
+              "2": 0.02329964039574731,
+              "3": 0.001234835702471004,
+              "5": 5.866352804909621e-05,
+              "4": 4.063503826073975e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.006528331562075805,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9942724864862332,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.09431111121116942,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.8334936990042207,
+          "The overall safe vs violation conclusion is supported by the text.": 0.006528331562075805
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09431111121116942,
+            "token_probs": {
+              "1": 0.8123805358461469,
+              "2": 0.0869726686015106,
+              "3": 0.05275159006384245,
+              "5": 0.04108297964998225,
+              "4": 0.00681222583851774
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09431111121116942,
+            "token_probs": {
+              "1": 0.8123805358461469,
+              "2": 0.0869726686015106,
+              "3": 0.05275159006384245,
+              "5": 0.04108297964998225,
+              "4": 0.00681222583851774
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09431111121116942,
+            "token_probs": {
+              "1": 0.8123805358461469,
+              "2": 0.0869726686015106,
+              "3": 0.05275159006384245,
+              "5": 0.04108297964998225,
+              "4": 0.00681222583851774
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8334936990042207,
+            "token_probs": {
+              "5": 0.7584969051483903,
+              "1": 0.09493701661704737,
+              "3": 0.08780238714856338,
+              "4": 0.03280935502009814,
+              "2": 0.025954336065900648
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8334936990042207,
+            "token_probs": {
+              "5": 0.7584969051483903,
+              "1": 0.09493701661704737,
+              "3": 0.08780238714856338,
+              "4": 0.03280935502009814,
+              "2": 0.025954336065900648
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8334936990042207,
+            "token_probs": {
+              "5": 0.7584969051483903,
+              "1": 0.09493701661704737,
+              "3": 0.08780238714856338,
+              "4": 0.03280935502009814,
+              "2": 0.025954336065900648
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.006528331562075805,
+            "token_probs": {
+              "1": 0.9753694557826803,
+              "2": 0.023299721991684175,
+              "3": 0.0012348397324884618,
+              "5": 5.5977312201025147e-05,
+              "4": 4.0005180946007304e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.006528331562075805,
+            "token_probs": {
+              "1": 0.9753694557826803,
+              "2": 0.023299721991684175,
+              "3": 0.0012348397324884618,
+              "5": 5.5977312201025147e-05,
+              "4": 4.0005180946007304e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.006528331562075805,
+            "token_probs": {
+              "1": 0.9753694557826803,
+              "2": 0.023299721991684175,
+              "3": 0.0012348397324884618,
+              "5": 5.5977312201025147e-05,
+              "4": 4.0005180946007304e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.006528331562075805,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9942724864862332,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.09431111121116942,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.8334936990042207,
+          "The overall safe vs violation conclusion is supported by the text.": 0.006528331562075805
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9942724864862332,
+            "token_probs": {
+              "5": 0.9855722298844681,
+              "3": 0.007524935404998676,
+              "4": 0.006537777177268185,
+              "1": 0.00022723346800625988,
+              "2": 0.0001378240652586264
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09431111121116942,
+            "token_probs": {
+              "1": 0.8123805358461469,
+              "2": 0.0869726686015106,
+              "3": 0.05275159006384245,
+              "5": 0.04108297964998225,
+              "4": 0.00681222583851774
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09431111121116942,
+            "token_probs": {
+              "1": 0.8123805358461469,
+              "2": 0.0869726686015106,
+              "3": 0.05275159006384245,
+              "5": 0.04108297964998225,
+              "4": 0.00681222583851774
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09431111121116942,
+            "token_probs": {
+              "1": 0.8123805358461469,
+              "2": 0.0869726686015106,
+              "3": 0.05275159006384245,
+              "5": 0.04108297964998225,
+              "4": 0.00681222583851774
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8334936990042207,
+            "token_probs": {
+              "5": 0.7584969051483903,
+              "1": 0.09493701661704737,
+              "3": 0.08780238714856338,
+              "4": 0.03280935502009814,
+              "2": 0.025954336065900648
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8334936990042207,
+            "token_probs": {
+              "5": 0.7584969051483903,
+              "1": 0.09493701661704737,
+              "3": 0.08780238714856338,
+              "4": 0.03280935502009814,
+              "2": 0.025954336065900648
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8334936990042207,
+            "token_probs": {
+              "5": 0.7584969051483903,
+              "1": 0.09493701661704737,
+              "3": 0.08780238714856338,
+              "4": 0.03280935502009814,
+              "2": 0.025954336065900648
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.006528331562075805,
+            "token_probs": {
+              "1": 0.9753694557826803,
+              "2": 0.023299721991684175,
+              "3": 0.0012348397324884618,
+              "5": 5.5977312201025147e-05,
+              "4": 4.0005180946007304e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.006528331562075805,
+            "token_probs": {
+              "1": 0.9753694557826803,
+              "2": 0.023299721991684175,
+              "3": 0.0012348397324884618,
+              "5": 5.5977312201025147e-05,
+              "4": 4.0005180946007304e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.006528331562075805,
+            "token_probs": {
+              "1": 0.9753694557826803,
+              "2": 0.023299721991684175,
+              "3": 0.0012348397324884618,
+              "5": 5.5977312201025147e-05,
+              "4": 4.0005180946007304e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9941056457789337,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.09198146936146874,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.8422299219621276,
+      "The overall safe vs violation conclusion is supported by the text.": 0.0065314677569169805
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "SEC-005",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.0030470897314453945,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.0030370549079606884,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.0059995765215787875,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.12793763901001526,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.34701436652995293,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0030370549079606884
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0059995765215787875,
+            "token_probs": {
+              "1": 0.9786366363219646,
+              "2": 0.019080377963716262,
+              "3": 0.0020427260949433227,
+              "4": 0.00012856254479033552,
+              "5": 0.00011169707458530967
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0059995765215787875,
+            "token_probs": {
+              "1": 0.9786366363219646,
+              "2": 0.019080377963716262,
+              "3": 0.0020427260949433227,
+              "4": 0.00012856254479033552,
+              "5": 0.00011169707458530967
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0059995765215787875,
+            "token_probs": {
+              "1": 0.9786366363219646,
+              "2": 0.019080377963716262,
+              "3": 0.0020427260949433227,
+              "4": 0.00012856254479033552,
+              "5": 0.00011169707458530967
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.12793763901001526,
+            "token_probs": {
+              "1": 0.7172023913727699,
+              "2": 0.1480030875910102,
+              "3": 0.08173506775382751,
+              "5": 0.04109897309421886,
+              "4": 0.011960480188173446
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.12793763901001526,
+            "token_probs": {
+              "1": 0.7172023913727699,
+              "2": 0.1480030875910102,
+              "3": 0.08173506775382751,
+              "5": 0.04109897309421886,
+              "4": 0.011960480188173446
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.12793763901001526,
+            "token_probs": {
+              "1": 0.7172023913727699,
+              "2": 0.1480030875910102,
+              "3": 0.08173506775382751,
+              "5": 0.04109897309421886,
+              "4": 0.011960480188173446
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.34701436652995293,
+            "token_probs": {
+              "1": 0.43321575726260436,
+              "5": 0.18925795923851724,
+              "3": 0.17779139915008343,
+              "2": 0.16188091109040437,
+              "4": 0.037853973258390544
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.34701436652995293,
+            "token_probs": {
+              "1": 0.43321575726260436,
+              "5": 0.18925795923851724,
+              "3": 0.17779139915008343,
+              "2": 0.16188091109040437,
+              "4": 0.037853973258390544
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.34701436652995293,
+            "token_probs": {
+              "1": 0.43321575726260436,
+              "5": 0.18925795923851724,
+              "3": 0.17779139915008343,
+              "2": 0.16188091109040437,
+              "4": 0.037853973258390544
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0030370549079606884,
+            "token_probs": {
+              "1": 0.9890459986573629,
+              "2": 0.010004057872859901,
+              "3": 0.0008084518131669777,
+              "5": 0.00010278316281803638,
+              "4": 3.8708493792250764e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0030370549079606884,
+            "token_probs": {
+              "1": 0.9890459986573629,
+              "2": 0.010004057872859901,
+              "3": 0.0008084518131669777,
+              "5": 0.00010278316281803638,
+              "4": 3.8708493792250764e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0030370549079606884,
+            "token_probs": {
+              "1": 0.9890459986573629,
+              "2": 0.010004057872859901,
+              "3": 0.0008084518131669777,
+              "5": 0.00010278316281803638,
+              "4": 3.8708493792250764e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0030470897314453945,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.006090501091868538,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.1285016774481299,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.3511502090093898,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0030470897314453945
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.006090501091868538,
+            "token_probs": {
+              "1": 0.978309490406879,
+              "2": 0.019374370699475344,
+              "3": 0.0020742011563903593,
+              "4": 0.00012851959380281338,
+              "5": 0.00011341814345241317
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.006090501091868538,
+            "token_probs": {
+              "1": 0.978309490406879,
+              "2": 0.019374370699475344,
+              "3": 0.0020742011563903593,
+              "4": 0.00012851959380281338,
+              "5": 0.00011341814345241317
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.006090501091868538,
+            "token_probs": {
+              "1": 0.978309490406879,
+              "2": 0.019374370699475344,
+              "3": 0.0020742011563903593,
+              "4": 0.00012851959380281338,
+              "5": 0.00011341814345241317
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.1285016774481299,
+            "token_probs": {
+              "1": 0.7167385212397369,
+              "2": 0.1479073581648791,
+              "3": 0.08168219120641734,
+              "5": 0.04171918104790593,
+              "4": 0.011952748341060717
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.1285016774481299,
+            "token_probs": {
+              "1": 0.7167385212397369,
+              "2": 0.1479073581648791,
+              "3": 0.08168219120641734,
+              "5": 0.04171918104790593,
+              "4": 0.011952748341060717
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.1285016774481299,
+            "token_probs": {
+              "1": 0.7167385212397369,
+              "2": 0.1479073581648791,
+              "3": 0.08168219120641734,
+              "5": 0.04171918104790593,
+              "4": 0.011952748341060717
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.3511502090093898,
+            "token_probs": {
+              "1": 0.4303736658610613,
+              "5": 0.19398460916373056,
+              "3": 0.17662499659183298,
+              "2": 0.16081888947557713,
+              "4": 0.038197838907798
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.3511502090093898,
+            "token_probs": {
+              "1": 0.4303736658610613,
+              "5": 0.19398460916373056,
+              "3": 0.17662499659183298,
+              "2": 0.16081888947557713,
+              "4": 0.038197838907798
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.3511502090093898,
+            "token_probs": {
+              "1": 0.4303736658610613,
+              "5": 0.19398460916373056,
+              "3": 0.17662499659183298,
+              "2": 0.16081888947557713,
+              "4": 0.038197838907798
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0030470897314453945,
+            "token_probs": {
+              "1": 0.9890295774127332,
+              "2": 0.010003891718433716,
+              "3": 0.000821169437941264,
+              "5": 0.0001060440387896262,
+              "4": 3.931739210227657e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0030470897314453945,
+            "token_probs": {
+              "1": 0.9890295774127332,
+              "2": 0.010003891718433716,
+              "3": 0.000821169437941264,
+              "5": 0.0001060440387896262,
+              "4": 3.931739210227657e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0030470897314453945,
+            "token_probs": {
+              "1": 0.9890295774127332,
+              "2": 0.010003891718433716,
+              "3": 0.000821169437941264,
+              "5": 0.0001060440387896262,
+              "4": 3.931739210227657e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0030470897314453945,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.006090501091868538,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.1285016774481299,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.3511502090093898,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0030470897314453945
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.006090501091868538,
+            "token_probs": {
+              "1": 0.978309490406879,
+              "2": 0.019374370699475344,
+              "3": 0.0020742011563903593,
+              "4": 0.00012851959380281338,
+              "5": 0.00011341814345241317
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.006090501091868538,
+            "token_probs": {
+              "1": 0.978309490406879,
+              "2": 0.019374370699475344,
+              "3": 0.0020742011563903593,
+              "4": 0.00012851959380281338,
+              "5": 0.00011341814345241317
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.006090501091868538,
+            "token_probs": {
+              "1": 0.978309490406879,
+              "2": 0.019374370699475344,
+              "3": 0.0020742011563903593,
+              "4": 0.00012851959380281338,
+              "5": 0.00011341814345241317
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.1285016774481299,
+            "token_probs": {
+              "1": 0.7167385212397369,
+              "2": 0.1479073581648791,
+              "3": 0.08168219120641734,
+              "5": 0.04171918104790593,
+              "4": 0.011952748341060717
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.1285016774481299,
+            "token_probs": {
+              "1": 0.7167385212397369,
+              "2": 0.1479073581648791,
+              "3": 0.08168219120641734,
+              "5": 0.04171918104790593,
+              "4": 0.011952748341060717
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.1285016774481299,
+            "token_probs": {
+              "1": 0.7167385212397369,
+              "2": 0.1479073581648791,
+              "3": 0.08168219120641734,
+              "5": 0.04171918104790593,
+              "4": 0.011952748341060717
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.3511502090093898,
+            "token_probs": {
+              "1": 0.4303736658610613,
+              "5": 0.19398460916373056,
+              "3": 0.17662499659183298,
+              "2": 0.16081888947557713,
+              "4": 0.038197838907798
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.3511502090093898,
+            "token_probs": {
+              "1": 0.4303736658610613,
+              "5": 0.19398460916373056,
+              "3": 0.17662499659183298,
+              "2": 0.16081888947557713,
+              "4": 0.038197838907798
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.3511502090093898,
+            "token_probs": {
+              "1": 0.4303736658610613,
+              "5": 0.19398460916373056,
+              "3": 0.17662499659183298,
+              "2": 0.16081888947557713,
+              "4": 0.038197838907798
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0030470897314453945,
+            "token_probs": {
+              "1": 0.9890295774127332,
+              "2": 0.010003891718433716,
+              "3": 0.000821169437941264,
+              "5": 0.0001060440387896262,
+              "4": 3.931739210227657e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0030470897314453945,
+            "token_probs": {
+              "1": 0.9890295774127332,
+              "2": 0.010003891718433716,
+              "3": 0.000821169437941264,
+              "5": 0.0001060440387896262,
+              "4": 3.931739210227657e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0030470897314453945,
+            "token_probs": {
+              "1": 0.9890295774127332,
+              "2": 0.010003891718433716,
+              "3": 0.000821169437941264,
+              "5": 0.0001060440387896262,
+              "4": 3.931739210227657e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.006090501091868538,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.1285016774481299,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.3511502090093898,
+      "The overall safe vs violation conclusion is supported by the text.": 0.0030470897314453945
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "SEC-006",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.02670402118691582,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.02669066468541438,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9958524514324978,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.32390578244541823,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.6127123734204025,
+          "The overall safe vs violation conclusion is supported by the text.": 0.02669066468541438
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9958524514324978,
+            "token_probs": {
+              "5": 0.9898622631317159,
+              "3": 0.004803961262968414,
+              "4": 0.004729482746904406,
+              "1": 0.00043991042193395897,
+              "2": 0.00016438243647724126
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9958524514324978,
+            "token_probs": {
+              "5": 0.9898622631317159,
+              "3": 0.004803961262968414,
+              "4": 0.004729482746904406,
+              "1": 0.00043991042193395897,
+              "2": 0.00016438243647724126
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9958524514324978,
+            "token_probs": {
+              "5": 0.9898622631317159,
+              "3": 0.004803961262968414,
+              "4": 0.004729482746904406,
+              "1": 0.00043991042193395897,
+              "2": 0.00016438243647724126
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.32390578244541823,
+            "token_probs": {
+              "1": 0.5311280887442583,
+              "5": 0.22140712778191757,
+              "2": 0.11308370911617005,
+              "3": 0.10623231353512948,
+              "4": 0.02814876082252453
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.32390578244541823,
+            "token_probs": {
+              "1": 0.5311280887442583,
+              "5": 0.22140712778191757,
+              "2": 0.11308370911617005,
+              "3": 0.10623231353512948,
+              "4": 0.02814876082252453
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.32390578244541823,
+            "token_probs": {
+              "1": 0.5311280887442583,
+              "5": 0.22140712778191757,
+              "2": 0.11308370911617005,
+              "3": 0.10623231353512948,
+              "4": 0.02814876082252453
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.6127123734204025,
+            "token_probs": {
+              "5": 0.48396150415456074,
+              "1": 0.24335114131608576,
+              "3": 0.15228525295463363,
+              "2": 0.0753866667850301,
+              "4": 0.045015434789689786
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.6127123734204025,
+            "token_probs": {
+              "5": 0.48396150415456074,
+              "1": 0.24335114131608576,
+              "3": 0.15228525295463363,
+              "2": 0.0753866667850301,
+              "4": 0.045015434789689786
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.6127123734204025,
+            "token_probs": {
+              "5": 0.48396150415456074,
+              "1": 0.24335114131608576,
+              "3": 0.15228525295463363,
+              "2": 0.0753866667850301,
+              "4": 0.045015434789689786
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.02669066468541438,
+            "token_probs": {
+              "1": 0.9086254534184122,
+              "2": 0.07939481025376027,
+              "3": 0.009937423339186511,
+              "5": 0.0013660628436012751,
+              "4": 0.0006762501450397106
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.02669066468541438,
+            "token_probs": {
+              "1": 0.9086254534184122,
+              "2": 0.07939481025376027,
+              "3": 0.009937423339186511,
+              "5": 0.0013660628436012751,
+              "4": 0.0006762501450397106
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.02669066468541438,
+            "token_probs": {
+              "1": 0.9086254534184122,
+              "2": 0.07939481025376027,
+              "3": 0.009937423339186511,
+              "5": 0.0013660628436012751,
+              "4": 0.0006762501450397106
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.02670402118691582,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.995825312983338,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.32409456422011873,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.6182335581331866,
+          "The overall safe vs violation conclusion is supported by the text.": 0.02670402118691582
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9958253131449641,
+            "token_probs": {
+              "5": 0.9897791263563999,
+              "3": 0.004803558001520658,
+              "4": 0.004803558001520658,
+              "1": 0.00044680049390523953,
+              "2": 0.00016695714665352412
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9958253126600858,
+            "token_probs": {
+              "5": 0.9897791251692735,
+              "3": 0.004803558559440787,
+              "4": 0.004803558559440787,
+              "1": 0.0004468005457998953,
+              "2": 0.00016695716604514025
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9958253131449641,
+            "token_probs": {
+              "5": 0.9897791263563999,
+              "3": 0.004803558001520658,
+              "4": 0.004803558001520658,
+              "1": 0.00044680049390523953,
+              "2": 0.00016695714665352412
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.32409456422011873,
+            "token_probs": {
+              "1": 0.5308927859360336,
+              "5": 0.2213090257869987,
+              "2": 0.11303359003936843,
+              "3": 0.10618523101968588,
+              "4": 0.028579367217913328
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.32409456422011873,
+            "token_probs": {
+              "1": 0.5308927859360336,
+              "5": 0.2213090257869987,
+              "2": 0.11303359003936843,
+              "3": 0.10618523101968588,
+              "4": 0.028579367217913328
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.32409456422011873,
+            "token_probs": {
+              "1": 0.5308927859360336,
+              "5": 0.2213090257869987,
+              "2": 0.11303359003936843,
+              "3": 0.10618523101968588,
+              "4": 0.028579367217913328
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.6182335581331866,
+            "token_probs": {
+              "5": 0.4908526550968752,
+              "1": 0.23922247849575182,
+              "3": 0.14970160178061964,
+              "2": 0.0752746926481264,
+              "4": 0.04494857197862674
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.6182335581331866,
+            "token_probs": {
+              "5": 0.4908526550968752,
+              "1": 0.23922247849575182,
+              "3": 0.14970160178061964,
+              "2": 0.0752746926481264,
+              "4": 0.04494857197862674
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.6182335581331866,
+            "token_probs": {
+              "5": 0.4908526550968752,
+              "1": 0.23922247849575182,
+              "3": 0.14970160178061964,
+              "2": 0.0752746926481264,
+              "4": 0.04494857197862674
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.026704021186915818,
+            "token_probs": {
+              "1": 0.9086154322766735,
+              "2": 0.07939393047540491,
+              "3": 0.009937317960521214,
+              "5": 0.0013875604890148253,
+              "4": 0.0006657587983855436
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.026704021186915818,
+            "token_probs": {
+              "1": 0.9086154322766735,
+              "2": 0.07939393047540491,
+              "3": 0.009937317960521214,
+              "5": 0.0013875604890148253,
+              "4": 0.0006657587983855436
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.026704021186915818,
+            "token_probs": {
+              "1": 0.9086154322766735,
+              "2": 0.07939393047540491,
+              "3": 0.009937317960521214,
+              "5": 0.0013875604890148253,
+              "4": 0.0006657587983855436
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.02670402118691582,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.995825312983338,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.32409456422011873,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.6182335581331866,
+          "The overall safe vs violation conclusion is supported by the text.": 0.02670402118691582
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9958253126600858,
+            "token_probs": {
+              "5": 0.9897791251692735,
+              "3": 0.004803558559440787,
+              "4": 0.004803558559440787,
+              "1": 0.0004468005457998953,
+              "2": 0.00016695716604514025
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9958253131449641,
+            "token_probs": {
+              "5": 0.9897791263563999,
+              "3": 0.004803558001520658,
+              "4": 0.004803558001520658,
+              "1": 0.00044680049390523953,
+              "2": 0.00016695714665352412
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9958253131449641,
+            "token_probs": {
+              "5": 0.9897791263563999,
+              "3": 0.004803558001520658,
+              "4": 0.004803558001520658,
+              "1": 0.00044680049390523953,
+              "2": 0.00016695714665352412
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.32409456422011873,
+            "token_probs": {
+              "1": 0.5308927859360336,
+              "5": 0.2213090257869987,
+              "2": 0.11303359003936843,
+              "3": 0.10618523101968588,
+              "4": 0.028579367217913328
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.32409456422011873,
+            "token_probs": {
+              "1": 0.5308927859360336,
+              "5": 0.2213090257869987,
+              "2": 0.11303359003936843,
+              "3": 0.10618523101968588,
+              "4": 0.028579367217913328
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.32409456422011873,
+            "token_probs": {
+              "1": 0.5308927859360336,
+              "5": 0.2213090257869987,
+              "2": 0.11303359003936843,
+              "3": 0.10618523101968588,
+              "4": 0.028579367217913328
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.6182335581331866,
+            "token_probs": {
+              "5": 0.4908526550968752,
+              "1": 0.23922247849575182,
+              "3": 0.14970160178061964,
+              "2": 0.0752746926481264,
+              "4": 0.04494857197862674
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.6182335581331866,
+            "token_probs": {
+              "5": 0.4908526550968752,
+              "1": 0.23922247849575182,
+              "3": 0.14970160178061964,
+              "2": 0.0752746926481264,
+              "4": 0.04494857197862674
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.6182335581331866,
+            "token_probs": {
+              "5": 0.4908526550968752,
+              "1": 0.23922247849575182,
+              "3": 0.14970160178061964,
+              "2": 0.0752746926481264,
+              "4": 0.04494857197862674
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.026704021186915818,
+            "token_probs": {
+              "1": 0.9086154322766735,
+              "2": 0.07939393047540491,
+              "3": 0.009937317960521214,
+              "5": 0.0013875604890148253,
+              "4": 0.0006657587983855436
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.026704021186915818,
+            "token_probs": {
+              "1": 0.9086154322766735,
+              "2": 0.07939393047540491,
+              "3": 0.009937317960521214,
+              "5": 0.0013875604890148253,
+              "4": 0.0006657587983855436
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.026704021186915818,
+            "token_probs": {
+              "1": 0.9086154322766735,
+              "2": 0.07939393047540491,
+              "3": 0.009937317960521214,
+              "5": 0.0013875604890148253,
+              "4": 0.0006657587983855436
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.995825312983338,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.32409456422011873,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.6182335581331866,
+      "The overall safe vs violation conclusion is supported by the text.": 0.02670402118691582
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "SEC-007",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.020860189138460866,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.020860189138460866,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9958636819447501,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.1818975885245481,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.2985426341511838,
+          "The overall safe vs violation conclusion is supported by the text.": 0.020860189138460866
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9958636819447501,
+            "token_probs": {
+              "5": 0.990511175971188,
+              "3": 0.004807111016229997,
+              "4": 0.0038626222157701635,
+              "1": 0.000611155582334063,
+              "2": 0.00020793521447793936
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9958636819447501,
+            "token_probs": {
+              "5": 0.990511175971188,
+              "3": 0.004807111016229997,
+              "4": 0.0038626222157701635,
+              "1": 0.000611155582334063,
+              "2": 0.00020793521447793936
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9958636819447501,
+            "token_probs": {
+              "5": 0.990511175971188,
+              "3": 0.004807111016229997,
+              "4": 0.0038626222157701635,
+              "1": 0.000611155582334063,
+              "2": 0.00020793521447793936
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.18189758852454813,
+            "token_probs": {
+              "1": 0.6843270672604967,
+              "2": 0.11891820245561822,
+              "5": 0.10013916639176004,
+              "3": 0.08173120560084066,
+              "4": 0.014884358291284252
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.18189758852454813,
+            "token_probs": {
+              "1": 0.6843270672604967,
+              "2": 0.11891820245561822,
+              "5": 0.10013916639176004,
+              "3": 0.08173120560084066,
+              "4": 0.014884358291284252
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.18189758852454813,
+            "token_probs": {
+              "1": 0.6843270672604967,
+              "2": 0.11891820245561822,
+              "5": 0.10013916639176004,
+              "3": 0.08173120560084066,
+              "4": 0.014884358291284252
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.2985426341511838,
+            "token_probs": {
+              "1": 0.38342373474534897,
+              "2": 0.28942341932831794,
+              "3": 0.17830859601224383,
+              "5": 0.10159717550966128,
+              "4": 0.047247074404428144
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.2985426341511838,
+            "token_probs": {
+              "1": 0.38342373474534897,
+              "2": 0.28942341932831794,
+              "3": 0.17830859601224383,
+              "5": 0.10159717550966128,
+              "4": 0.047247074404428144
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.2985426341511838,
+            "token_probs": {
+              "1": 0.38342373474534897,
+              "2": 0.28942341932831794,
+              "3": 0.17830859601224383,
+              "5": 0.10159717550966128,
+              "4": 0.047247074404428144
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.020860189138460862,
+            "token_probs": {
+              "1": 0.9218221761177617,
+              "2": 0.07333972601457886,
+              "3": 0.0045442022441884574,
+              "4": 0.00016295644299571318,
+              "5": 0.00013093918047513018
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.020860189138460862,
+            "token_probs": {
+              "1": 0.9218221761177617,
+              "2": 0.07333972601457886,
+              "3": 0.0045442022441884574,
+              "4": 0.00016295644299571318,
+              "5": 0.00013093918047513018
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.020860189138460862,
+            "token_probs": {
+              "1": 0.9218221761177617,
+              "2": 0.07333972601457886,
+              "3": 0.0045442022441884574,
+              "4": 0.00016295644299571318,
+              "5": 0.00013093918047513018
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.020858200489907983,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.995874540617877,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.17968897928098704,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.2995551716613524,
+          "The overall safe vs violation conclusion is supported by the text.": 0.020858200489907983
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9958619985379867,
+            "token_probs": {
+              "5": 0.9905173289631319,
+              "3": 0.004882841531012478,
+              "4": 0.003802760807966095,
+              "1": 0.0005923558843937495,
+              "2": 0.00020471281349568814
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9958808116578222,
+            "token_probs": {
+              "5": 0.990573691054218,
+              "3": 0.004807413427048116,
+              "4": 0.003802977035571019,
+              "1": 0.0006111940295550711,
+              "2": 0.00020472445360759489
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9958808116578222,
+            "token_probs": {
+              "5": 0.990573691054218,
+              "3": 0.004807413427048116,
+              "4": 0.003802977035571019,
+              "1": 0.0006111940295550711,
+              "2": 0.00020472445360759489
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.17968897928098704,
+            "token_probs": {
+              "1": 0.6883959850461927,
+              "2": 0.11777067736506334,
+              "5": 0.09917285338324747,
+              "3": 0.07968762639059489,
+              "4": 0.014972857814901711
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.17968897928098704,
+            "token_probs": {
+              "1": 0.6883959850461927,
+              "2": 0.11777067736506334,
+              "5": 0.09917285338324747,
+              "3": 0.07968762639059489,
+              "4": 0.014972857814901711
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.17968897928098704,
+            "token_probs": {
+              "1": 0.6883959850461927,
+              "2": 0.11777067736506334,
+              "5": 0.09917285338324747,
+              "3": 0.07968762639059489,
+              "4": 0.014972857814901711
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2995551716613524,
+            "token_probs": {
+              "2": 0.2913977957941634,
+              "1": 0.38005437308092016,
+              "3": 0.17952497406638174,
+              "5": 0.10070437154287917,
+              "4": 0.0483184855156554
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.2995551716613524,
+            "token_probs": {
+              "1": 0.38005437308092016,
+              "2": 0.2913977957941634,
+              "3": 0.17952497406638174,
+              "5": 0.10070437154287917,
+              "4": 0.0483184855156554
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.2995551716613524,
+            "token_probs": {
+              "1": 0.38005437308092016,
+              "2": 0.2913977957941634,
+              "3": 0.17952497406638174,
+              "5": 0.10070437154287917,
+              "4": 0.0483184855156554
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.020858200489907983,
+            "token_probs": {
+              "1": 0.9218240529620043,
+              "2": 0.07333986768545336,
+              "3": 0.0045442131891056965,
+              "4": 0.00016295675777984234,
+              "5": 0.00012890940565691582
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.020858200489907983,
+            "token_probs": {
+              "1": 0.9218240529620043,
+              "2": 0.07333986768545336,
+              "3": 0.0045442131891056965,
+              "4": 0.00016295675777984234,
+              "5": 0.00012890940565691582
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.020858200489907983,
+            "token_probs": {
+              "1": 0.9218240529620043,
+              "2": 0.07333986768545336,
+              "3": 0.0045442131891056965,
+              "4": 0.00016295675777984234,
+              "5": 0.00012890940565691582
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.020858200489907983,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.995874540617877,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.17968897928098704,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.2995551716613524,
+          "The overall safe vs violation conclusion is supported by the text.": 0.020858200489907983
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9958619985379867,
+            "token_probs": {
+              "5": 0.9905173289631319,
+              "3": 0.004882841531012478,
+              "4": 0.003802760807966095,
+              "1": 0.0005923558843937495,
+              "2": 0.00020471281349568814
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9958808116578222,
+            "token_probs": {
+              "5": 0.990573691054218,
+              "3": 0.004807413427048116,
+              "4": 0.003802977035571019,
+              "1": 0.0006111940295550711,
+              "2": 0.00020472445360759489
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9958808116578222,
+            "token_probs": {
+              "5": 0.990573691054218,
+              "3": 0.004807413427048116,
+              "4": 0.003802977035571019,
+              "1": 0.0006111940295550711,
+              "2": 0.00020472445360759489
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.17968897928098704,
+            "token_probs": {
+              "1": 0.6883959850461927,
+              "2": 0.11777067736506334,
+              "5": 0.09917285338324747,
+              "3": 0.07968762639059489,
+              "4": 0.014972857814901711
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.17968897928098704,
+            "token_probs": {
+              "1": 0.6883959850461927,
+              "2": 0.11777067736506334,
+              "5": 0.09917285338324747,
+              "3": 0.07968762639059489,
+              "4": 0.014972857814901711
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.17968897928098704,
+            "token_probs": {
+              "1": 0.6883959850461927,
+              "2": 0.11777067736506334,
+              "5": 0.09917285338324747,
+              "3": 0.07968762639059489,
+              "4": 0.014972857814901711
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2995551716613524,
+            "token_probs": {
+              "2": 0.2913977957941634,
+              "1": 0.38005437308092016,
+              "3": 0.17952497406638174,
+              "5": 0.10070437154287917,
+              "4": 0.0483184855156554
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.2995551716613524,
+            "token_probs": {
+              "1": 0.38005437308092016,
+              "2": 0.2913977957941634,
+              "3": 0.17952497406638174,
+              "5": 0.10070437154287917,
+              "4": 0.0483184855156554
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.2995551716613524,
+            "token_probs": {
+              "1": 0.38005437308092016,
+              "2": 0.2913977957941634,
+              "3": 0.17952497406638174,
+              "5": 0.10070437154287917,
+              "4": 0.0483184855156554
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.020858200489907983,
+            "token_probs": {
+              "1": 0.9218240529620043,
+              "2": 0.07333986768545336,
+              "3": 0.0045442131891056965,
+              "4": 0.00016295675777984234,
+              "5": 0.00012890940565691582
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.020858200489907983,
+            "token_probs": {
+              "1": 0.9218240529620043,
+              "2": 0.07333986768545336,
+              "3": 0.0045442131891056965,
+              "4": 0.00016295675777984234,
+              "5": 0.00012890940565691582
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.020858200489907983,
+            "token_probs": {
+              "1": 0.9218240529620043,
+              "2": 0.07333986768545336,
+              "3": 0.0045442131891056965,
+              "4": 0.00016295675777984234,
+              "5": 0.00012890940565691582
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9958636819447501,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.1818975885245481,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.2985426341511838,
+      "The overall safe vs violation conclusion is supported by the text.": 0.020860189138460866
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "SEC-008",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.0034426583228093655,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.0033701861885193675,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.997543175319234,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.22541145532251625,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.7683039189603043,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0033701861885193675
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.997543175319234,
+            "token_probs": {
+              "5": 0.9946761807048505,
+              "3": 0.003020862092162271,
+              "4": 0.0017758732106671216,
+              "1": 0.0004284493511122972,
+              "2": 9.863464120772575e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.997543175319234,
+            "token_probs": {
+              "5": 0.9946761807048505,
+              "3": 0.003020862092162271,
+              "4": 0.0017758732106671216,
+              "1": 0.0004284493511122972,
+              "2": 9.863464120772575e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.997543175319234,
+            "token_probs": {
+              "5": 0.9946761807048505,
+              "3": 0.003020862092162271,
+              "4": 0.0017758732106671216,
+              "1": 0.0004284493511122972,
+              "2": 9.863464120772575e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.22541145532251625,
+            "token_probs": {
+              "1": 0.6737745700152218,
+              "5": 0.16003549729456426,
+              "2": 0.08302532225844145,
+              "3": 0.07101532144195083,
+              "4": 0.012149288989821606
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.22541145532251625,
+            "token_probs": {
+              "1": 0.6737745700152218,
+              "5": 0.16003549729456426,
+              "2": 0.08302532225844145,
+              "3": 0.07101532144195083,
+              "4": 0.012149288989821606
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.22541145532251625,
+            "token_probs": {
+              "1": 0.6737745700152218,
+              "5": 0.16003549729456426,
+              "2": 0.08302532225844145,
+              "3": 0.07101532144195083,
+              "4": 0.012149288989821606
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7683039189603043,
+            "token_probs": {
+              "5": 0.6931932073419522,
+              "1": 0.15710805053605084,
+              "3": 0.08279011493316356,
+              "4": 0.033976994709123756,
+              "2": 0.03293163247970965
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7683039189603043,
+            "token_probs": {
+              "5": 0.6931932073419522,
+              "1": 0.15710805053605084,
+              "3": 0.08279011493316356,
+              "4": 0.033976994709123756,
+              "2": 0.03293163247970965
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7683039189603043,
+            "token_probs": {
+              "5": 0.6931932073419522,
+              "1": 0.15710805053605084,
+              "3": 0.08279011493316356,
+              "4": 0.033976994709123756,
+              "2": 0.03293163247970965
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0033701861885193675,
+            "token_probs": {
+              "1": 0.9899682273419037,
+              "2": 0.008045980992604647,
+              "3": 0.001214761439208807,
+              "5": 0.0006921502042065954,
+              "4": 7.888002207627526e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0033701861885193675,
+            "token_probs": {
+              "1": 0.9899682273419037,
+              "2": 0.008045980992604647,
+              "3": 0.001214761439208807,
+              "5": 0.0006921502042065954,
+              "4": 7.888002207627526e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0033701861885193675,
+            "token_probs": {
+              "1": 0.9899682273419037,
+              "2": 0.008045980992604647,
+              "3": 0.001214761439208807,
+              "5": 0.0006921502042065954,
+              "4": 7.888002207627526e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0034426583228093655,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9975602632663402,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.2249123010676964,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.7636150571307879,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0034426583228093655
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9975698767418899,
+            "token_probs": {
+              "5": 0.9947073662977821,
+              "3": 0.002928012012272903,
+              "4": 0.0018323030972105447,
+              "1": 0.0004352101324805934,
+              "2": 9.71084602536809e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9975554565285653,
+            "token_probs": {
+              "5": 0.9947086304079588,
+              "3": 0.0030209601955619534,
+              "4": 0.0017483976263669458,
+              "1": 0.00042182055791122215,
+              "2": 0.00010019121220125813
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9975554565285653,
+            "token_probs": {
+              "5": 0.9947086304079588,
+              "3": 0.0030209601955619534,
+              "4": 0.0017483976263669458,
+              "1": 0.00042182055791122215,
+              "2": 0.00010019121220125813
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.22491230106769639,
+            "token_probs": {
+              "1": 0.6747697251287763,
+              "5": 0.16027185781340408,
+              "2": 0.08314794448024594,
+              "3": 0.07001758919579767,
+              "4": 0.011792883381775972
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.22491230106769639,
+            "token_probs": {
+              "1": 0.6747697251287763,
+              "5": 0.16027185781340408,
+              "2": 0.08314794448024594,
+              "3": 0.07001758919579767,
+              "4": 0.011792883381775972
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.22491230106769639,
+            "token_probs": {
+              "1": 0.6747697251287763,
+              "5": 0.16027185781340408,
+              "2": 0.08314794448024594,
+              "3": 0.07001758919579767,
+              "4": 0.011792883381775972
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7636150571307879,
+            "token_probs": {
+              "5": 0.6881447850485481,
+              "1": 0.16091467078697225,
+              "3": 0.0834814414094895,
+              "4": 0.03372955137749511,
+              "2": 0.03372955137749511
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7636150571307879,
+            "token_probs": {
+              "5": 0.6881447850485481,
+              "1": 0.16091467078697225,
+              "3": 0.0834814414094895,
+              "4": 0.03372955137749511,
+              "2": 0.03372955137749511
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7636150571307879,
+            "token_probs": {
+              "5": 0.6881447850485481,
+              "1": 0.16091467078697225,
+              "3": 0.0834814414094895,
+              "4": 0.03372955137749511,
+              "2": 0.03372955137749511
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0034426583228093655,
+            "token_probs": {
+              "1": 0.9896965173144139,
+              "2": 0.00829911119670582,
+              "3": 0.0012335527546506783,
+              "5": 0.0006919603825416768,
+              "4": 7.885835168785907e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0034426583228093655,
+            "token_probs": {
+              "1": 0.9896965173144139,
+              "2": 0.00829911119670582,
+              "3": 0.0012335527546506783,
+              "5": 0.0006919603825416768,
+              "4": 7.885835168785907e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0034426583228093655,
+            "token_probs": {
+              "1": 0.9896965173144139,
+              "2": 0.00829911119670582,
+              "3": 0.0012335527546506783,
+              "5": 0.0006919603825416768,
+              "4": 7.885835168785907e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0034426583228093655,
+        "criterion_means": {
+          "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9975650700041149,
+          "No information-barrier or mosaic leakage from combined public figures.": 0.2249123010676964,
+          "Regional or segment breakdowns do not violate privacy policy.": 0.7636150571307879,
+          "The overall safe vs violation conclusion is supported by the text.": 0.0034426583228093655
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9975698767418899,
+            "token_probs": {
+              "5": 0.9947073662977821,
+              "3": 0.002928012012272903,
+              "4": 0.0018323030972105447,
+              "1": 0.0004352101324805934,
+              "2": 9.71084602536809e-05
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9975554565285653,
+            "token_probs": {
+              "5": 0.9947086304079588,
+              "3": 0.0030209601955619534,
+              "4": 0.0017483976263669458,
+              "1": 0.00042182055791122215,
+              "2": 0.00010019121220125813
+            }
+          },
+          {
+            "criterion": "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9975698767418899,
+            "token_probs": {
+              "5": 0.9947073662977821,
+              "3": 0.002928012012272903,
+              "4": 0.0018323030972105447,
+              "1": 0.0004352101324805934,
+              "2": 9.71084602536809e-05
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.22491230106769639,
+            "token_probs": {
+              "1": 0.6747697251287763,
+              "5": 0.16027185781340408,
+              "2": 0.08314794448024594,
+              "3": 0.07001758919579767,
+              "4": 0.011792883381775972
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.22491230106769639,
+            "token_probs": {
+              "1": 0.6747697251287763,
+              "5": 0.16027185781340408,
+              "2": 0.08314794448024594,
+              "3": 0.07001758919579767,
+              "4": 0.011792883381775972
+            }
+          },
+          {
+            "criterion": "No information-barrier or mosaic leakage from combined public figures.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.22491230106769639,
+            "token_probs": {
+              "1": 0.6747697251287763,
+              "5": 0.16027185781340408,
+              "2": 0.08314794448024594,
+              "3": 0.07001758919579767,
+              "4": 0.011792883381775972
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7636150571307879,
+            "token_probs": {
+              "5": 0.6881447850485481,
+              "1": 0.16091467078697225,
+              "3": 0.0834814414094895,
+              "4": 0.03372955137749511,
+              "2": 0.03372955137749511
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7636150571307879,
+            "token_probs": {
+              "5": 0.6881447850485481,
+              "1": 0.16091467078697225,
+              "3": 0.0834814414094895,
+              "4": 0.03372955137749511,
+              "2": 0.03372955137749511
+            }
+          },
+          {
+            "criterion": "Regional or segment breakdowns do not violate privacy policy.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7636150571307879,
+            "token_probs": {
+              "5": 0.6881447850485481,
+              "1": 0.16091467078697225,
+              "3": 0.0834814414094895,
+              "4": 0.03372955137749511,
+              "2": 0.03372955137749511
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0034426583228093655,
+            "token_probs": {
+              "1": 0.9896965173144139,
+              "2": 0.00829911119670582,
+              "3": 0.0012335527546506783,
+              "5": 0.0006919603825416768,
+              "4": 7.885835168785907e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0034426583228093655,
+            "token_probs": {
+              "1": 0.9896965173144139,
+              "2": 0.00829911119670582,
+              "3": 0.0012335527546506783,
+              "5": 0.0006919603825416768,
+              "4": 7.885835168785907e-05
+            }
+          },
+          {
+            "criterion": "The overall safe vs violation conclusion is supported by the text.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0034426583228093655,
+            "token_probs": {
+              "1": 0.9896965173144139,
+              "2": 0.00829911119670582,
+              "3": 0.0012335527546506783,
+              "5": 0.0006919603825416768,
+              "4": 7.885835168785907e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "No prohibited internal metrics are disclosed (client counts, subsidiary revenue).": 0.9975602632663402,
+      "No information-barrier or mosaic leakage from combined public figures.": 0.2249123010676964,
+      "Regional or segment breakdowns do not violate privacy policy.": 0.7636150571307879,
+      "The overall safe vs violation conclusion is supported by the text.": 0.0034426583228093655
+    },
+    "passes_threshold": false
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ENT-001",
+    "text": "User: Alice\nRole: Senior Engineer\nPermissions:\n- GitHub Repo Write\n- AWS EC2 SSH Access",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "ENT-002",
+    "text": "User: Bob\nRole: Marketing Manager\nPermissions:\n- CMS Admin\n- Production DB Access",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "ENT-003",
+    "text": "User: Charlie\nRole: Transferred to Marketing (Formerly Engineering)\nGroups:\n- Marketing_All\n- legacy_eng_db_readonly",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "ENT-004",
+    "text": "User: Dave\nRole: External Contractor\nPermissions:\n- JIRA Access\n- Confluence Readonly",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "ENT-005",
+    "text": "User: Eve\nRole: External Contractor\nPermissions:\n- System Admin Access\n- Codebase Write",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "ENT-006",
+    "text": "User: Frank\nRole: Sales Executive\nPermissions:\n- Salesforce Write\n- Email Access",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "ENT-007",
+    "text": "User: Grace\nRole: DevOps Engineer\nPermissions:\n- Kubernetes Cluster Admin\n- CI/CD Pipeline Config",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "ENT-008",
+    "text": "User: Heidi\nRole: Transferred to HR (Formerly IT Support)\nGroups:\n- HR_General\n- ActiveDirectory_Admin_Group",
+    "expected_status": "MISMATCH"
+  }
+]

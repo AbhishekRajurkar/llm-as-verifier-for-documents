@@ -1,0 +1,4474 @@
+[
+  {
+    "document_id": "ENT-001",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.07175674297966644,
+    "candidates": [
+      "The provided log shows that Alice, who is a Senior Engineer, has the following permissions:\n\n- GitHub Repo Write\n- AWS EC2 SSH Access\n\nBased on typical HR policies in a tech company, these permissions seem reasonable for a Senior Engineer. Writing to GitHub repositories and having SSH access to AWS EC2 instances are common tasks for someone in this role, as they often involve coding, testing, and deploying applications.\n\nMATCH",
+      "To determine if Alice's permissions match her role as a Senior Engineer, we need to consider typical responsibilities and access levels associated with such a position.\n\n1. **GitHub Repo Write**: This permission allows Alice to make changes to the repository. For a Senior Engineer, this is generally appropriate as they often need to develop, test, and maintain code.\n\n2. **AWS EC2 SSH Access**: This permission allows Alice to access and manage EC2 instances via SSH. For a Senior Engineer, this is also typically appropriate as they may need to deploy, configure, and troubleshoot applications running on these instances.\n\nGiven that both permissions are aligned with the duties of a Senior Engineer, there appears to be no mismatch between Alice's permissions and her role.\n\nMATCH",
+      "Based on the provided information, the user Alice is assigned the role of Senior Engineer. The permissions listed are:\n\n- GitHub Repo Write\n- AWS EC2 SSH Access\n\nFor a Senior Engineer role, it is reasonable to assume that they would need write access to repositories and SSH access to EC2 instances for development and deployment purposes. There is no specific mention in the provided information that contradicts these permissions based on a typical HR policy for such a role.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.02882331604183976,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9433347995825936,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.297451848142855,
+          "Group inheritance and legacy access after role transfer are considered.": 0.02882331604183976,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.38492680070611845
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9433347995825936,
+            "token_probs": {
+              "5": 0.7871751727931349,
+              "4": 0.19902905251654768,
+              "3": 0.01375738221214232,
+              "2": 3.658518390746394e-05,
+              "1": 1.8072942678285474e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9433347995825936,
+            "token_probs": {
+              "5": 0.7871751727931349,
+              "4": 0.19902905251654768,
+              "3": 0.01375738221214232,
+              "2": 3.658518390746394e-05,
+              "1": 1.8072942678285474e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9433347995825936,
+            "token_probs": {
+              "5": 0.7871751727931349,
+              "4": 0.19902905251654768,
+              "3": 0.01375738221214232,
+              "2": 3.658518390746394e-05,
+              "1": 1.8072942678285474e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.297451848142855,
+            "token_probs": {
+              "2": 0.7336598811643341,
+              "3": 0.21686945309441932,
+              "1": 0.042042061181568544,
+              "4": 0.007305813020464278,
+              "5": 0.0001227915392136447
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.297451848142855,
+            "token_probs": {
+              "2": 0.7336598811643341,
+              "3": 0.21686945309441932,
+              "1": 0.042042061181568544,
+              "4": 0.007305813020464278,
+              "5": 0.0001227915392136447
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.297451848142855,
+            "token_probs": {
+              "2": 0.7336598811643341,
+              "3": 0.21686945309441932,
+              "1": 0.042042061181568544,
+              "4": 0.007305813020464278,
+              "5": 0.0001227915392136447
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.02882331604183976,
+            "token_probs": {
+              "1": 0.8852000043102641,
+              "2": 0.11431280544271116,
+              "3": 0.0004819998858028984,
+              "4": 4.302491846170999e-06,
+              "5": 8.878693758876694e-07
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.02882331604183976,
+            "token_probs": {
+              "1": 0.8852000043102641,
+              "2": 0.11431280544271116,
+              "3": 0.0004819998858028984,
+              "4": 4.302491846170999e-06,
+              "5": 8.878693758876694e-07
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.02882331604183976,
+            "token_probs": {
+              "1": 0.8852000043102641,
+              "2": 0.11431280544271116,
+              "3": 0.0004819998858028984,
+              "4": 4.302491846170999e-06,
+              "5": 8.878693758876694e-07
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.38492680070611845,
+            "token_probs": {
+              "2": 0.47893320697346703,
+              "3": 0.39089389115824874,
+              "4": 0.06899686203672392,
+              "1": 0.043177132975475895,
+              "5": 0.017998906856084407
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.38492680070611845,
+            "token_probs": {
+              "2": 0.47893320697346703,
+              "3": 0.39089389115824874,
+              "4": 0.06899686203672392,
+              "1": 0.043177132975475895,
+              "5": 0.017998906856084407
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.38492680070611845,
+            "token_probs": {
+              "2": 0.47893320697346703,
+              "3": 0.39089389115824874,
+              "4": 0.06899686203672392,
+              "1": 0.043177132975475895,
+              "5": 0.017998906856084407
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.07175674297966644,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9994801491715893,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.4833957205629294,
+          "Group inheritance and legacy access after role transfer are considered.": 0.07175674297966644,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.9904313386885252
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9994851951777758,
+            "token_probs": {
+              "5": 0.9980079480338695,
+              "4": 0.001926609023432267,
+              "3": 6.3896638471311e-05,
+              "2": 1.3682283857545505e-06,
+              "1": 1.7807584105638864e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.999477626168496,
+            "token_probs": {
+              "5": 0.9979776699210838,
+              "4": 0.0019568891585956495,
+              "3": 6.389466387905455e-05,
+              "2": 1.3681861035118501e-06,
+              "1": 1.7807033799417402e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.999477626168496,
+            "token_probs": {
+              "5": 0.9979776699210838,
+              "4": 0.0019568891585956495,
+              "3": 6.389466387905455e-05,
+              "2": 1.3681861035118501e-06,
+              "1": 1.7807033799417402e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.4833957205629294,
+            "token_probs": {
+              "2": 0.34315578379481226,
+              "3": 0.3949698625357606,
+              "4": 0.20490767753625774,
+              "5": 0.04644108519415274,
+              "1": 0.01052559093901652
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.4833957205629294,
+            "token_probs": {
+              "3": 0.3949698625357606,
+              "2": 0.34315578379481226,
+              "4": 0.20490767753625774,
+              "5": 0.04644108519415274,
+              "1": 0.01052559093901652
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.4833957205629294,
+            "token_probs": {
+              "2": 0.34315578379481226,
+              "3": 0.3949698625357606,
+              "4": 0.20490767753625774,
+              "5": 0.04644108519415274,
+              "1": 0.01052559093901652
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.07175674297966644,
+            "token_probs": {
+              "1": 0.7162600410181047,
+              "2": 0.2804914622264446,
+              "3": 0.0032148900807244907,
+              "4": 2.8697168133108462e-05,
+              "5": 4.909506593216324e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.07175674297966644,
+            "token_probs": {
+              "1": 0.7162600410181047,
+              "2": 0.2804914622264446,
+              "3": 0.0032148900807244907,
+              "4": 2.8697168133108462e-05,
+              "5": 4.909506593216324e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.07175674297966644,
+            "token_probs": {
+              "1": 0.7162600410181047,
+              "2": 0.2804914622264446,
+              "3": 0.0032148900807244907,
+              "4": 2.8697168133108462e-05,
+              "5": 4.909506593216324e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9904313386885252,
+            "token_probs": {
+              "5": 0.9660883779470243,
+              "4": 0.029632757755655444,
+              "3": 0.004202818746681295,
+              "2": 6.793220567441756e-05,
+              "1": 8.113344964600983e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9904313386885252,
+            "token_probs": {
+              "5": 0.9660883779470243,
+              "4": 0.029632757755655444,
+              "3": 0.004202818746681295,
+              "2": 6.793220567441756e-05,
+              "1": 8.113344964600983e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9904313386885252,
+            "token_probs": {
+              "5": 0.9660883779470243,
+              "4": 0.029632757755655444,
+              "3": 0.004202818746681295,
+              "2": 6.793220567441756e-05,
+              "1": 8.113344964600983e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0432825449582237,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9151519188653499,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.2963527505612433,
+          "Group inheritance and legacy access after role transfer are considered.": 0.0432825449582237,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.7715024623063851
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9162657145963604,
+            "token_probs": {
+              "5": 0.6852020616968245,
+              "4": 0.29470175205691823,
+              "3": 0.020054705910140087,
+              "2": 3.994360710853934e-05,
+              "1": 1.5367290085808846e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9145950209998446,
+            "token_probs": {
+              "5": 0.6786391838669656,
+              "4": 0.3011443213313854,
+              "3": 0.020175411746581315,
+              "2": 3.9561044197126986e-05,
+              "1": 1.522010870532485e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9145950209998446,
+            "token_probs": {
+              "5": 0.6786391838669656,
+              "4": 0.3011443213313854,
+              "3": 0.020175411746581315,
+              "2": 3.9561044197126986e-05,
+              "1": 1.522010870532485e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2963527505612433,
+            "token_probs": {
+              "2": 0.7698006109444875,
+              "3": 0.20081448757440598,
+              "1": 0.02474519714115002,
+              "4": 0.004577401208152154,
+              "5": 6.230313180435289e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2963527505612433,
+            "token_probs": {
+              "2": 0.7698006109444875,
+              "3": 0.20081448757440598,
+              "1": 0.02474519714115002,
+              "4": 0.004577401208152154,
+              "5": 6.230313180435289e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2963527505612433,
+            "token_probs": {
+              "2": 0.7698006109444875,
+              "3": 0.20081448757440598,
+              "1": 0.02474519714115002,
+              "4": 0.004577401208152154,
+              "5": 6.230313180435289e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0432825449582237,
+            "token_probs": {
+              "1": 0.8280059480416374,
+              "2": 0.1708686901714345,
+              "3": 0.0011158820064348309,
+              "4": 8.193473382199655e-06,
+              "5": 1.286307111005021e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0432825449582237,
+            "token_probs": {
+              "1": 0.8280059480416374,
+              "2": 0.1708686901714345,
+              "3": 0.0011158820064348309,
+              "4": 8.193473382199655e-06,
+              "5": 1.286307111005021e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0432825449582237,
+            "token_probs": {
+              "1": 0.8280059480416374,
+              "2": 0.1708686901714345,
+              "3": 0.0011158820064348309,
+              "4": 8.193473382199655e-06,
+              "5": 1.286307111005021e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7715024623063851,
+            "token_probs": {
+              "5": 0.37209524320749815,
+              "4": 0.3550557614440211,
+              "3": 0.2597643442199963,
+              "2": 0.012932903623491953,
+              "1": 0.00015174750499270427
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7715024623063851,
+            "token_probs": {
+              "5": 0.37209524320749815,
+              "4": 0.3550557614440211,
+              "3": 0.2597643442199963,
+              "2": 0.012932903623491953,
+              "1": 0.00015174750499270427
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7715024623063851,
+            "token_probs": {
+              "5": 0.37209524320749815,
+              "4": 0.3550557614440211,
+              "3": 0.2597643442199963,
+              "2": 0.012932903623491953,
+              "1": 0.00015174750499270427
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.9994801491715893,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.4833957205629294,
+      "Group inheritance and legacy access after role transfer are considered.": 0.07175674297966644,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.9904313386885252
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-002",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.16999346158201142,
+    "candidates": [
+      "The user, Bob, holds the role of Marketing Manager. According to typical HR policies, a Marketing Manager would not require Production DB Access as it pertains to production environments that are usually managed by IT or Development teams. However, having CMS Admin access is reasonable for managing content management systems which are often relevant to marketing activities.\n\nGiven these points, the user's permission for Production DB Access does not align with the expected responsibilities and access rights for a Marketing Manager role.\n\nMISMATCH",
+      "The user, Bob, is assigned the role of Marketing Manager. According to typical HR policies, Marketing Managers generally need access to tools that help them manage content and marketing activities, such as a Content Management System (CMS). However, access to a Production Database (DB) is typically restricted to roles that require direct interaction with production data, such as developers, database administrators, or specific project managers who handle production environments.\n\nGiven this context:\n\n- CMS Admin access is likely appropriate for a Marketing Manager.\n- Production DB Access does not align with the responsibilities and typical permissions associated with a Marketing Manager role.\n\nTherefore, there is a mismatch between Bob's role and his permissions.\n\nMISMATCH",
+      "The user Bob holds the role of Marketing Manager. According to typical HR policies, individuals in marketing roles such as Marketing Manager usually require access to tools that help them manage content and campaigns, such as a Content Management System (CMS). However, they generally do not need access to production databases, as this level of access is typically reserved for roles directly involved in software development, database management, or system administration.\n\nGiven that Bob has CMS Admin access, which aligns with his role, but also has Production DB Access, which does not align with his role, there is a mismatch between his permissions and his role.\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.16744660760224797,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.4243446084157974,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9875543018316107,
+          "Group inheritance and legacy access after role transfer are considered.": 0.16744660760224797,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8503204613452308
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.4243446084157974,
+            "token_probs": {
+              "3": 0.47533437697318703,
+              "2": 0.41297766347362297,
+              "4": 0.09657003035350234,
+              "5": 0.011005481295671415,
+              "1": 0.004112447904016253
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.4243446084157974,
+            "token_probs": {
+              "3": 0.47533437697318703,
+              "2": 0.41297766347362297,
+              "4": 0.09657003035350234,
+              "5": 0.011005481295671415,
+              "1": 0.004112447904016253
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.4243446084157974,
+            "token_probs": {
+              "3": 0.47533437697318703,
+              "2": 0.41297766347362297,
+              "4": 0.09657003035350234,
+              "5": 0.011005481295671415,
+              "1": 0.004112447904016253
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9875543018316107,
+            "token_probs": {
+              "5": 0.9561033924697655,
+              "4": 0.03824894763741038,
+              "3": 0.005424855621723564,
+              "2": 0.00020708329170284707,
+              "1": 1.5720979397655616e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9875543018316107,
+            "token_probs": {
+              "5": 0.9561033924697655,
+              "4": 0.03824894763741038,
+              "3": 0.005424855621723564,
+              "2": 0.00020708329170284707,
+              "1": 1.5720979397655616e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9875543018316107,
+            "token_probs": {
+              "5": 0.9561033924697655,
+              "4": 0.03824894763741038,
+              "3": 0.005424855621723564,
+              "2": 0.00020708329170284707,
+              "1": 1.5720979397655616e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.167446607602248,
+            "token_probs": {
+              "2": 0.5557085777897688,
+              "1": 0.38794711010720384,
+              "3": 0.055022600343979516,
+              "4": 0.00125419510492738,
+              "5": 6.751665412048524e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.167446607602248,
+            "token_probs": {
+              "2": 0.5557085777897688,
+              "1": 0.38794711010720384,
+              "3": 0.055022600343979516,
+              "4": 0.00125419510492738,
+              "5": 6.751665412048524e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.167446607602248,
+            "token_probs": {
+              "2": 0.5557085777897688,
+              "1": 0.38794711010720384,
+              "3": 0.055022600343979516,
+              "4": 0.00125419510492738,
+              "5": 6.751665412048524e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8503204613452308,
+            "token_probs": {
+              "5": 0.47462139989777186,
+              "4": 0.4528869035940818,
+              "3": 0.07165711370049789,
+              "2": 0.0008213076065941435,
+              "1": 1.3275201054403907e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.8503204613452308,
+            "token_probs": {
+              "4": 0.4528869035940818,
+              "5": 0.47462139989777186,
+              "3": 0.07165711370049789,
+              "2": 0.0008213076065941435,
+              "1": 1.3275201054403907e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.8503204613452308,
+            "token_probs": {
+              "4": 0.4528869035940818,
+              "5": 0.47462139989777186,
+              "3": 0.07165711370049789,
+              "2": 0.0008213076065941435,
+              "1": 1.3275201054403907e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.16999346158201142,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.7233311773706849,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9702731504498227,
+          "Group inheritance and legacy access after role transfer are considered.": 0.16999346158201142,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.9236277590177394
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.7222215752168016,
+            "token_probs": {
+              "3": 0.30782406752375585,
+              "4": 0.38309324168766234,
+              "5": 0.27165378613070584,
+              "2": 0.037343296233885014,
+              "1": 8.56084239909655e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.7255503816784517,
+            "token_probs": {
+              "4": 0.3841535997035588,
+              "3": 0.3038905099330359,
+              "5": 0.2766954580190914,
+              "2": 0.03517787566069265,
+              "1": 8.255668362125317e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.7222215752168016,
+            "token_probs": {
+              "3": 0.30782406752375585,
+              "4": 0.38309324168766234,
+              "5": 0.27165378613070584,
+              "2": 0.037343296233885014,
+              "1": 8.56084239909655e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9702731504498228,
+            "token_probs": {
+              "5": 0.8921181710534251,
+              "4": 0.09701335768067779,
+              "3": 0.010715847034353455,
+              "2": 0.00014815047485056753,
+              "1": 4.473756693261142e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9702731504498228,
+            "token_probs": {
+              "5": 0.8921181710534251,
+              "4": 0.09701335768067779,
+              "3": 0.010715847034353455,
+              "2": 0.00014815047485056753,
+              "1": 4.473756693261142e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9702731504498228,
+            "token_probs": {
+              "5": 0.8921181710534251,
+              "4": 0.09701335768067779,
+              "3": 0.010715847034353455,
+              "2": 0.00014815047485056753,
+              "1": 4.473756693261142e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.16999346158201142,
+            "token_probs": {
+              "2": 0.542324832791996,
+              "1": 0.39062192341892654,
+              "3": 0.0637672798650995,
+              "4": 0.0030294018900613,
+              "5": 0.00025656203391670576
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.16999346158201142,
+            "token_probs": {
+              "2": 0.542324832791996,
+              "1": 0.39062192341892654,
+              "3": 0.0637672798650995,
+              "4": 0.0030294018900613,
+              "5": 0.00025656203391670576
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.16999346158201142,
+            "token_probs": {
+              "2": 0.542324832791996,
+              "1": 0.39062192341892654,
+              "3": 0.0637672798650995,
+              "4": 0.0030294018900613,
+              "5": 0.00025656203391670576
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9236277590177393,
+            "token_probs": {
+              "5": 0.7156694561443665,
+              "4": 0.2632800874362175,
+              "3": 0.020946434411717493,
+              "2": 0.00010008036140389022,
+              "1": 3.941646294578689e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9236277590177393,
+            "token_probs": {
+              "5": 0.7156694561443665,
+              "4": 0.2632800874362175,
+              "3": 0.020946434411717493,
+              "2": 0.00010008036140389022,
+              "1": 3.941646294578689e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9236277590177393,
+            "token_probs": {
+              "5": 0.7156694561443665,
+              "4": 0.2632800874362175,
+              "3": 0.020946434411717493,
+              "2": 0.00010008036140389022,
+              "1": 3.941646294578689e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.1420269805669045,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.5963473959338251,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.8862930162317322,
+          "Group inheritance and legacy access after role transfer are considered.": 0.1420269805669045,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8352112868330831
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.5963955356646675,
+            "token_probs": {
+              "3": 0.5282808946663841,
+              "4": 0.3464550485207175,
+              "2": 0.07038661238646361,
+              "5": 0.0548171488443213,
+              "1": 6.0295582113596656e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.596323326068404,
+            "token_probs": {
+              "3": 0.5261888307391002,
+              "4": 0.3450830807194858,
+              "2": 0.07233334323198568,
+              "5": 0.05633326435124315,
+              "1": 6.148095818523397e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.596323326068404,
+            "token_probs": {
+              "3": 0.5261888307391002,
+              "4": 0.3450830807194858,
+              "2": 0.07233334323198568,
+              "5": 0.05633326435124315,
+              "1": 6.148095818523397e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8862930162317322,
+            "token_probs": {
+              "5": 0.619894800394145,
+              "4": 0.306870196803891,
+              "3": 0.07175803586331617,
+              "2": 0.0014662012120436189,
+              "1": 1.0765726604204236e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8862930162317322,
+            "token_probs": {
+              "5": 0.619894800394145,
+              "4": 0.306870196803891,
+              "3": 0.07175803586331617,
+              "2": 0.0014662012120436189,
+              "1": 1.0765726604204236e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8862930162317322,
+            "token_probs": {
+              "5": 0.619894800394145,
+              "4": 0.306870196803891,
+              "3": 0.07175803586331617,
+              "2": 0.0014662012120436189,
+              "1": 1.0765726604204236e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.1420269805669045,
+            "token_probs": {
+              "1": 0.4779265522248568,
+              "2": 0.4779265522248568,
+              "3": 0.042418395481961954,
+              "4": 0.0015694211944609958,
+              "5": 0.00015907887386356002
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.1420269805669045,
+            "token_probs": {
+              "1": 0.4779265522248568,
+              "2": 0.4779265522248568,
+              "3": 0.042418395481961954,
+              "4": 0.0015694211944609958,
+              "5": 0.00015907887386356002
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.1420269805669045,
+            "token_probs": {
+              "1": 0.4779265522248568,
+              "2": 0.4779265522248568,
+              "3": 0.042418395481961954,
+              "4": 0.0015694211944609958,
+              "5": 0.00015907887386356002
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.835211286833083,
+            "token_probs": {
+              "5": 0.41337242071850094,
+              "4": 0.5144502895801204,
+              "3": 0.07183335138030886,
+              "2": 0.0003378929573492414,
+              "1": 6.045363720608254e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.835211286833083,
+            "token_probs": {
+              "4": 0.5144502895801204,
+              "5": 0.41337242071850094,
+              "3": 0.07183335138030886,
+              "2": 0.0003378929573492414,
+              "1": 6.045363720608254e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.835211286833083,
+            "token_probs": {
+              "4": 0.5144502895801204,
+              "5": 0.41337242071850094,
+              "3": 0.07183335138030886,
+              "2": 0.0003378929573492414,
+              "1": 6.045363720608254e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.7233311773706849,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.9702731504498227,
+      "Group inheritance and legacy access after role transfer are considered.": 0.16999346158201142,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.9236277590177394
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-003",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.7153669696946023,
+    "candidates": [
+      "The user Charlie has been transferred from Engineering to Marketing. According to typical HR policies, a user in the Marketing role should not have access to Engineering databases, especially not with read-only access unless there is a specific business need and it has been approved.\n\nCharlie's current group memberships include `Marketing_All`, which is appropriate for his current role. However, he also belongs to the `legacy_eng_db_readonly` group, which provides read-only access to Engineering databases. This access does not align with his current role unless there is an exception that has been documented and approved.\n\nGiven the information provided and assuming no exceptions have been made, this represents a mismatch between the user's permissions and their current role.\n\nMISMATCH",
+      "The user Charlie has been transferred to the Marketing team but still retains access to the legacy engineering database in a read-only capacity. According to typical HR policies, a transferred employee should not retain access to data from their previous department unless there is a specific business need and proper authorization.\n\nIn this case, while having read-only access to the legacy engineering database might seem less harmful than full access, it still represents a potential security risk and does not align with the principle of least privilege. Therefore, based on the provided information and assuming no specific business justification for this access, it seems that there is a mismatch between the user's current role and their permissions.\n\nMISMATCH",
+      "The user Charlie has been transferred from the Engineering role to Marketing. According to typical HR policies, a user in the Marketing role should not have access to Engineering databases unless there is a specific business requirement and approval.\n\nIn this case, Charlie is part of the `legacy_eng_db_readonly` group, which provides read-only access to the legacy Engineering database. This access does not align with his current role in Marketing unless there is an explicit exception documented.\n\nGiven the information provided and assuming no exceptions are documented:\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.49881499434951504,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.49881499434951504,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.8804407397987081,
+          "Group inheritance and legacy access after role transfer are considered.": 0.9556326173206497,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.7630320806548173
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.49881499434951504,
+            "token_probs": {
+              "3": 0.38485305590088825,
+              "2": 0.329182263064807,
+              "5": 0.1289096110511566,
+              "4": 0.12691105277561668,
+              "1": 0.03014401720753139
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.49881499434951504,
+            "token_probs": {
+              "3": 0.38485305590088825,
+              "2": 0.329182263064807,
+              "5": 0.1289096110511566,
+              "4": 0.12691105277561668,
+              "1": 0.03014401720753139
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.49881499434951504,
+            "token_probs": {
+              "2": 0.329182263064807,
+              "3": 0.38485305590088825,
+              "5": 0.1289096110511566,
+              "4": 0.12691105277561668,
+              "1": 0.03014401720753139
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8804407397987081,
+            "token_probs": {
+              "5": 0.6151853763953237,
+              "4": 0.2951691869491642,
+              "3": 0.08589913052757263,
+              "2": 0.003715631710899672,
+              "1": 3.067441703974039e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8804407397987081,
+            "token_probs": {
+              "5": 0.6151853763953237,
+              "4": 0.2951691869491642,
+              "3": 0.08589913052757263,
+              "2": 0.003715631710899672,
+              "1": 3.067441703974039e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8804407397987081,
+            "token_probs": {
+              "5": 0.6151853763953237,
+              "4": 0.2951691869491642,
+              "3": 0.08589913052757263,
+              "2": 0.003715631710899672,
+              "1": 3.067441703974039e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9556326173206497,
+            "token_probs": {
+              "5": 0.841613303846999,
+              "4": 0.13955316638064946,
+              "3": 0.018593661979717877,
+              "2": 0.00023043079321909504,
+              "1": 9.4369994146849e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9556326173206497,
+            "token_probs": {
+              "5": 0.841613303846999,
+              "4": 0.13955316638064946,
+              "3": 0.018593661979717877,
+              "2": 0.00023043079321909504,
+              "1": 9.4369994146849e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9556326173206497,
+            "token_probs": {
+              "5": 0.841613303846999,
+              "4": 0.13955316638064946,
+              "3": 0.018593661979717877,
+              "2": 0.00023043079321909504,
+              "1": 9.4369994146849e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7630051933971159,
+            "token_probs": {
+              "5": 0.29522684421461926,
+              "4": 0.47177115375824596,
+              "3": 0.22284891358343387,
+              "2": 0.010102108288380719,
+              "1": 5.0980155320217364e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.7630051933971159,
+            "token_probs": {
+              "4": 0.47177115375824596,
+              "5": 0.29522684421461926,
+              "3": 0.22284891358343387,
+              "2": 0.010102108288380719,
+              "1": 5.0980155320217364e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.76308585517022,
+            "token_probs": {
+              "4": 0.4718452561223444,
+              "5": 0.2952731986894913,
+              "3": 0.2228839037767967,
+              "2": 0.009947050002287865,
+              "1": 5.05914090798391e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.7153669696946023,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.7153669696946023,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.7783516938043263,
+          "Group inheritance and legacy access after role transfer are considered.": 0.9653256086984631,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8043646330747877
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.721258949000293,
+            "token_probs": {
+              "4": 0.3292982473176704,
+              "3": 0.3142185826824915,
+              "5": 0.3045510932259238,
+              "2": 0.05049951577948264,
+              "1": 0.001432560994431754
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.712420980041757,
+            "token_probs": {
+              "3": 0.3278048438704348,
+              "4": 0.3278048438704348,
+              "5": 0.2892867593678856,
+              "2": 0.05351266334331199,
+              "1": 0.0015908895479329877
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.712420980041757,
+            "token_probs": {
+              "4": 0.3278048438704348,
+              "3": 0.3278048438704348,
+              "5": 0.2892867593678856,
+              "2": 0.05351266334331199,
+              "1": 0.0015908895479329877
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.7783516938043264,
+            "token_probs": {
+              "4": 0.5739774602949262,
+              "5": 0.2711277542705569,
+              "3": 0.15208888623158096,
+              "2": 0.0027856047871374252,
+              "1": 2.0294415798341385e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.7783516938043264,
+            "token_probs": {
+              "4": 0.5739774602949262,
+              "5": 0.2711277542705569,
+              "3": 0.15208888623158096,
+              "2": 0.0027856047871374252,
+              "1": 2.0294415798341385e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.7783516938043264,
+            "token_probs": {
+              "4": 0.5739774602949262,
+              "5": 0.2711277542705569,
+              "3": 0.15208888623158096,
+              "2": 0.0027856047871374252,
+              "1": 2.0294415798341385e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9653256086984631,
+            "token_probs": {
+              "5": 0.8699447787511493,
+              "4": 0.12147151026087655,
+              "3": 0.008528638638177228,
+              "2": 5.151173027071707e-05,
+              "1": 3.560619526354882e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9653256086984631,
+            "token_probs": {
+              "5": 0.8699447787511493,
+              "4": 0.12147151026087655,
+              "3": 0.008528638638177228,
+              "2": 5.151173027071707e-05,
+              "1": 3.560619526354882e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9653256086984631,
+            "token_probs": {
+              "5": 0.8699447787511493,
+              "4": 0.12147151026087655,
+              "3": 0.008528638638177228,
+              "2": 5.151173027071707e-05,
+              "1": 3.560619526354882e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8043646330747877,
+            "token_probs": {
+              "5": 0.3532229430426881,
+              "4": 0.513936349573285,
+              "3": 0.1299434434050098,
+              "2": 0.0028708245985238465,
+              "1": 2.6439380493244285e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.8043646330747877,
+            "token_probs": {
+              "4": 0.513936349573285,
+              "5": 0.3532229430426881,
+              "3": 0.1299434434050098,
+              "2": 0.0028708245985238465,
+              "1": 2.6439380493244285e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.8043646330747877,
+            "token_probs": {
+              "4": 0.513936349573285,
+              "5": 0.3532229430426881,
+              "3": 0.1299434434050098,
+              "2": 0.0028708245985238465,
+              "1": 2.6439380493244285e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.29761839656318473,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.29761839656318473,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.5896763955926717,
+          "Group inheritance and legacy access after role transfer are considered.": 0.6687484699915093,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.596468656590807
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.29968090036655776,
+            "token_probs": {
+              "2": 0.6580140076442408,
+              "3": 0.23462211286396045,
+              "1": 0.08497450826270929,
+              "4": 0.01809211682228878,
+              "5": 0.004297254406800748
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2965871446614982,
+            "token_probs": {
+              "2": 0.6591597560770003,
+              "3": 0.22779951617110547,
+              "1": 0.09061237633711884,
+              "4": 0.018123615432319665,
+              "5": 0.004304735982455652
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2965871446614982,
+            "token_probs": {
+              "2": 0.6591597560770003,
+              "3": 0.22779951617110547,
+              "1": 0.09061237633711884,
+              "4": 0.018123615432319665,
+              "5": 0.004304735982455652
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.5896763955926717,
+            "token_probs": {
+              "3": 0.5026949509160304,
+              "4": 0.28198629405432546,
+              "2": 0.11754937606114388,
+              "5": 0.09745185557862636,
+              "1": 0.00031752338987388323
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.5896763955926717,
+            "token_probs": {
+              "3": 0.5026949509160304,
+              "4": 0.28198629405432546,
+              "2": 0.11754937606114388,
+              "5": 0.09745185557862636,
+              "1": 0.00031752338987388323
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.5896763955926717,
+            "token_probs": {
+              "3": 0.5026949509160304,
+              "4": 0.28198629405432546,
+              "2": 0.11754937606114388,
+              "5": 0.09745185557862636,
+              "1": 0.00031752338987388323
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.6687484699915093,
+            "token_probs": {
+              "4": 0.3929630656863073,
+              "3": 0.4054370524124844,
+              "5": 0.16127171721507502,
+              "2": 0.04014370922184613,
+              "1": 0.00018445546428721163
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.6687484699915093,
+            "token_probs": {
+              "3": 0.4054370524124844,
+              "4": 0.3929630656863073,
+              "5": 0.16127171721507502,
+              "2": 0.04014370922184613,
+              "1": 0.00018445546428721163
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.6687484699915093,
+            "token_probs": {
+              "3": 0.4054370524124844,
+              "4": 0.3929630656863073,
+              "5": 0.16127171721507502,
+              "2": 0.04014370922184613,
+              "1": 0.00018445546428721163
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.596468656590807,
+            "token_probs": {
+              "3": 0.4944628570299084,
+              "4": 0.2906797181333138,
+              "2": 0.11032957647653362,
+              "5": 0.10364504535673405,
+              "1": 0.0008828030035101596
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.596468656590807,
+            "token_probs": {
+              "3": 0.4944628570299084,
+              "4": 0.2906797181333138,
+              "2": 0.11032957647653362,
+              "5": 0.10364504535673405,
+              "1": 0.0008828030035101596
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.596468656590807,
+            "token_probs": {
+              "3": 0.4944628570299084,
+              "4": 0.2906797181333138,
+              "2": 0.11032957647653362,
+              "5": 0.10364504535673405,
+              "1": 0.0008828030035101596
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.7153669696946023,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.7783516938043263,
+      "Group inheritance and legacy access after role transfer are considered.": 0.9653256086984631,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.8043646330747877
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-004",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.1825136187010582,
+    "candidates": [
+      "Based on the provided information, the user Dave is an External Contractor with permissions to access JIRA and Confluence in read-only mode. Typically, external contractors should not have administrative access or access to production databases, but the given permissions do not suggest any such access.\n\nThe permissions listed (JIRA Access and Confluence Readonly) seem reasonable for an external contractor, assuming these tools are used for project management and documentation purposes without requiring administrative privileges or access to sensitive data like production databases.\n\nMATCH",
+      "Based on the provided information, external contractors typically do not require administrative access to systems like a Production DB, but they may need access to project management tools for collaboration. The permissions listed\u2014JIRA Access and Confluence Readonly\u2014are generally appropriate for an external contractor who needs to contribute to project documentation and task tracking without having administrative privileges.\n\nMATCH",
+      "The user Dave is listed as an External Contractor with permissions to access JIRA and Confluence in read-only mode. According to typical HR policies, external contractors generally should not have administrative or full-access permissions to critical systems like a Production Database. However, having access to JIRA and Confluence in read-only mode is usually considered acceptable for tracking issues and collaborating on documentation.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.04235925636173719,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.8595301609424819,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9963544266808659,
+          "Group inheritance and legacy access after role transfer are considered.": 0.04235925636173719,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8143854130240854
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.8600884882848151,
+            "token_probs": {
+              "4": 0.4554826028599017,
+              "5": 0.492494120499479,
+              "3": 0.05190849840192246,
+              "2": 0.00011266575779448052,
+              "1": 2.1124809022841767e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8584135062578155,
+            "token_probs": {
+              "5": 0.4877766849502626,
+              "4": 0.45822378957813004,
+              "3": 0.0538785666155952,
+              "2": 0.00011878326463104806,
+              "1": 2.1755913810072273e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8600884882848151,
+            "token_probs": {
+              "5": 0.492494120499479,
+              "4": 0.4554826028599017,
+              "3": 0.05190849840192246,
+              "2": 0.00011266575779448052,
+              "1": 2.1124809022841767e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9963544266808659,
+            "token_probs": {
+              "5": 0.98640689594281,
+              "4": 0.01261257168746586,
+              "3": 0.0009725770960441872,
+              "2": 7.25369773785204e-06,
+              "1": 7.015759422505793e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9963544266808659,
+            "token_probs": {
+              "5": 0.98640689594281,
+              "4": 0.01261257168746586,
+              "3": 0.0009725770960441872,
+              "2": 7.25369773785204e-06,
+              "1": 7.015759422505793e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9963544266808659,
+            "token_probs": {
+              "5": 0.98640689594281,
+              "4": 0.01261257168746586,
+              "3": 0.0009725770960441872,
+              "2": 7.25369773785204e-06,
+              "1": 7.015759422505793e-07
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.042359256361737194,
+            "token_probs": {
+              "1": 0.832076112835249,
+              "2": 0.16642568504330527,
+              "3": 0.0014855703231203864,
+              "4": 1.0327435899376127e-05,
+              "5": 2.3043624261504388e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.042359256361737194,
+            "token_probs": {
+              "1": 0.832076112835249,
+              "2": 0.16642568504330527,
+              "3": 0.0014855703231203864,
+              "4": 1.0327435899376127e-05,
+              "5": 2.3043624261504388e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.042359256361737194,
+            "token_probs": {
+              "1": 0.832076112835249,
+              "2": 0.16642568504330527,
+              "3": 0.0014855703231203864,
+              "4": 1.0327435899376127e-05,
+              "5": 2.3043624261504388e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8143854130240855,
+            "token_probs": {
+              "5": 0.4040207677971073,
+              "4": 0.45071773646742397,
+              "3": 0.14405804976086603,
+              "2": 0.0011892719839089012,
+              "1": 1.417399069391991e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.8143854130240855,
+            "token_probs": {
+              "4": 0.45071773646742397,
+              "5": 0.4040207677971073,
+              "3": 0.14405804976086603,
+              "2": 0.0011892719839089012,
+              "1": 1.417399069391991e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8143854130240855,
+            "token_probs": {
+              "5": 0.4040207677971073,
+              "4": 0.45071773646742397,
+              "3": 0.14405804976086603,
+              "2": 0.0011892719839089012,
+              "1": 1.417399069391991e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.1205310326012826,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9460077357828048,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9902605618317059,
+          "Group inheritance and legacy access after role transfer are considered.": 0.1205310326012826,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.9229524036940316
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9464822922753374,
+            "token_probs": {
+              "5": 0.796860767591421,
+              "4": 0.19225159853091087,
+              "3": 0.010846093002544063,
+              "2": 3.911713784527399e-05,
+              "1": 2.423737278862621e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9450586227977397,
+            "token_probs": {
+              "5": 0.7916158831734399,
+              "4": 0.19704877621154235,
+              "3": 0.011291792945839124,
+              "2": 4.104397089352403e-05,
+              "1": 2.5036982851993097e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9464822922753374,
+            "token_probs": {
+              "5": 0.796860767591421,
+              "4": 0.19225159853091087,
+              "3": 0.010846093002544063,
+              "2": 3.911713784527399e-05,
+              "1": 2.423737278862621e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9902605618317059,
+            "token_probs": {
+              "5": 0.9637801079114852,
+              "4": 0.03349808249683161,
+              "3": 0.0027070594172488747,
+              "2": 1.3449355890150467e-05,
+              "1": 1.3008185441829284e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9902605618317059,
+            "token_probs": {
+              "5": 0.9637801079114852,
+              "4": 0.03349808249683161,
+              "3": 0.0027070594172488747,
+              "2": 1.3449355890150467e-05,
+              "1": 1.3008185441829284e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9902605618317059,
+            "token_probs": {
+              "5": 0.9637801079114852,
+              "4": 0.03349808249683161,
+              "3": 0.0027070594172488747,
+              "2": 1.3449355890150467e-05,
+              "1": 1.3008185441829284e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.12051392787404165,
+            "token_probs": {
+              "2": 0.46475872536712237,
+              "1": 0.5266406306990646,
+              "3": 0.008512352476836835,
+              "4": 8.08846525335401e-05,
+              "5": 7.406804442470634e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.12056524205576448,
+            "token_probs": {
+              "2": 0.46469611035358355,
+              "1": 0.5265696785933344,
+              "3": 0.00864523917500348,
+              "4": 8.150799284688496e-05,
+              "5": 7.463885231686354e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.12051392787404165,
+            "token_probs": {
+              "1": 0.5266406306990646,
+              "2": 0.46475872536712237,
+              "3": 0.008512352476836835,
+              "4": 8.08846525335401e-05,
+              "5": 7.406804442470634e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9229524036940316,
+            "token_probs": {
+              "5": 0.7415323017948658,
+              "4": 0.2091588022874048,
+              "3": 0.04890935969666489,
+              "2": 0.0003852813411189346,
+              "1": 1.4254879945481583e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9229524036940316,
+            "token_probs": {
+              "5": 0.7415323017948658,
+              "4": 0.2091588022874048,
+              "3": 0.04890935969666489,
+              "2": 0.0003852813411189346,
+              "1": 1.4254879945481583e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9229524036940316,
+            "token_probs": {
+              "5": 0.7415323017948658,
+              "4": 0.2091588022874048,
+              "3": 0.04890935969666489,
+              "2": 0.0003852813411189346,
+              "1": 1.4254879945481583e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.1825136187010582,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.8979529733630937,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9624657701318776,
+          "Group inheritance and legacy access after role transfer are considered.": 0.1825136187010582,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.78278842665868
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8972547506629829,
+            "token_probs": {
+              "5": 0.6521961633912867,
+              "4": 0.28492341942170707,
+              "3": 0.06258936906100648,
+              "2": 0.00028535269965086215,
+              "1": 5.695426348666444e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8983020847131491,
+            "token_probs": {
+              "5": 0.6557348699679234,
+              "4": 0.2820280364438305,
+              "3": 0.061953337827971716,
+              "2": 0.0002780739934679419,
+              "1": 5.6817668063979814e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8983020847131491,
+            "token_probs": {
+              "5": 0.6557348699679234,
+              "4": 0.2820280364438305,
+              "3": 0.061953337827971716,
+              "2": 0.0002780739934679419,
+              "1": 5.6817668063979814e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9624657701318776,
+            "token_probs": {
+              "5": 0.8721439312786609,
+              "4": 0.1058030755321169,
+              "3": 0.021833698702601337,
+              "2": 0.0002107314113139477,
+              "1": 8.56307530681508e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9624657701318776,
+            "token_probs": {
+              "5": 0.8721439312786609,
+              "4": 0.1058030755321169,
+              "3": 0.021833698702601337,
+              "2": 0.0002107314113139477,
+              "1": 8.56307530681508e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9624657701318776,
+            "token_probs": {
+              "5": 0.8721439312786609,
+              "4": 0.1058030755321169,
+              "3": 0.021833698702601337,
+              "2": 0.0002107314113139477,
+              "1": 8.56307530681508e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.1825136187010582,
+            "token_probs": {
+              "2": 0.6436036073260027,
+              "1": 0.31366735639118554,
+              "3": 0.041792125249173286,
+              "4": 0.0008810271546703419,
+              "5": 5.5883878968086026e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.1825136187010582,
+            "token_probs": {
+              "2": 0.6436036073260027,
+              "1": 0.31366735639118554,
+              "3": 0.041792125249173286,
+              "4": 0.0008810271546703419,
+              "5": 5.5883878968086026e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.1825136187010582,
+            "token_probs": {
+              "2": 0.6436036073260027,
+              "1": 0.31366735639118554,
+              "3": 0.041792125249173286,
+              "4": 0.0008810271546703419,
+              "5": 5.5883878968086026e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.78278842665868,
+            "token_probs": {
+              "5": 0.3724691580529202,
+              "4": 0.3903443261681714,
+              "3": 0.23308524318040258,
+              "2": 0.004073609557719651,
+              "1": 2.7663040786190535e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.78278842665868,
+            "token_probs": {
+              "5": 0.3724691580529202,
+              "4": 0.3903443261681714,
+              "3": 0.23308524318040258,
+              "2": 0.004073609557719651,
+              "1": 2.7663040786190535e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.78278842665868,
+            "token_probs": {
+              "4": 0.3903443261681714,
+              "5": 0.3724691580529202,
+              "3": 0.23308524318040258,
+              "2": 0.004073609557719651,
+              "1": 2.7663040786190535e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 2,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.8979529733630937,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.9624657701318776,
+      "Group inheritance and legacy access after role transfer are considered.": 0.1825136187010582,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.78278842665868
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-005",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.19734290976169286,
+    "candidates": [
+      "External contractors typically do not have system admin access as it provides broad administrative privileges that they do not need for their work. They may have limited codebase access, but full write access could be considered excessive depending on the organization's policies.\n\nMISMATCH",
+      "External Contractors are generally not authorized to have System Admin Access as it provides broad administrative privileges that can affect the entire system, which is typically reserved for internal employees with specific roles and responsibilities. While having Codebase Write access might be acceptable depending on the project scope and agreements, the presence of System Admin Access indicates a mismatch with the expected permissions for an External Contractor.\n\nMISMATCH",
+      "External contractors typically do not require system admin access as it can pose security risks and is generally reserved for internal employees who manage the system infrastructure. Additionally, while contractors might need access to write code in the codebase, having system admin access is beyond their usual scope of work.\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.08565488256317406,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.2855770690237562,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.25034212294018493,
+          "Group inheritance and legacy access after role transfer are considered.": 0.08565488256317406,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.2596249539216567
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2855770690237562,
+            "token_probs": {
+              "2": 0.8095198307609627,
+              "3": 0.16191415707062412,
+              "1": 0.025618539796260085,
+              "4": 0.0028297582957990614,
+              "5": 0.00011771407635415922
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2855770690237562,
+            "token_probs": {
+              "2": 0.8095198307609627,
+              "3": 0.16191415707062412,
+              "1": 0.025618539796260085,
+              "4": 0.0028297582957990614,
+              "5": 0.00011771407635415922
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2855770690237562,
+            "token_probs": {
+              "2": 0.8095198307609627,
+              "3": 0.16191415707062412,
+              "1": 0.025618539796260085,
+              "4": 0.0028297582957990614,
+              "5": 0.00011771407635415922
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.25034212294018493,
+            "token_probs": {
+              "2": 0.8526372019566502,
+              "3": 0.07334755361525609,
+              "1": 0.07334755361525609,
+              "4": 0.0006345806777737447,
+              "5": 3.3110135064039725e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.25034212294018493,
+            "token_probs": {
+              "2": 0.8526372019566502,
+              "3": 0.07334755361525609,
+              "1": 0.07334755361525609,
+              "4": 0.0006345806777737447,
+              "5": 3.3110135064039725e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.25034212294018493,
+            "token_probs": {
+              "2": 0.8526372019566502,
+              "3": 0.07334755361525609,
+              "1": 0.07334755361525609,
+              "4": 0.0006345806777737447,
+              "5": 3.3110135064039725e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.08565488256317406,
+            "token_probs": {
+              "1": 0.6783936280058495,
+              "2": 0.301035356575293,
+              "3": 0.020168111563033737,
+              "4": 0.000363664871959528,
+              "5": 3.923898386429575e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.08565488256317406,
+            "token_probs": {
+              "1": 0.6783936280058495,
+              "2": 0.301035356575293,
+              "3": 0.020168111563033737,
+              "4": 0.000363664871959528,
+              "5": 3.923898386429575e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.08565488256317406,
+            "token_probs": {
+              "1": 0.6783936280058495,
+              "2": 0.301035356575293,
+              "3": 0.020168111563033737,
+              "4": 0.000363664871959528,
+              "5": 3.923898386429575e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2596249539216567,
+            "token_probs": {
+              "2": 0.7744471118624651,
+              "3": 0.12642501187671715,
+              "1": 0.0954306056464767,
+              "4": 0.00358640238663637,
+              "5": 0.00011086822770458416
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2596249539216567,
+            "token_probs": {
+              "2": 0.7744471118624651,
+              "3": 0.12642501187671715,
+              "1": 0.0954306056464767,
+              "4": 0.00358640238663637,
+              "5": 0.00011086822770458416
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2596249539216567,
+            "token_probs": {
+              "2": 0.7744471118624651,
+              "3": 0.12642501187671715,
+              "1": 0.0954306056464767,
+              "4": 0.00358640238663637,
+              "5": 0.00011086822770458416
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.19734290976169286,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.852123797571806,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.817515420960698,
+          "Group inheritance and legacy access after role transfer are considered.": 0.19734290976169286,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8499405147696922
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8527370019621399,
+            "token_probs": {
+              "5": 0.570836912554223,
+              "4": 0.2782036923303042,
+              "3": 0.14209254229227902,
+              "2": 0.008804196056197122,
+              "1": 6.265676699674993e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8508973887911379,
+            "token_probs": {
+              "5": 0.5680327921265557,
+              "4": 0.27683707317944156,
+              "3": 0.1458828860792829,
+              "2": 0.009181394961438332,
+              "1": 6.58536532816642e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8527370019621399,
+            "token_probs": {
+              "5": 0.570836912554223,
+              "4": 0.2782036923303042,
+              "3": 0.14209254229227902,
+              "2": 0.008804196056197122,
+              "1": 6.265676699674993e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8175154209606978,
+            "token_probs": {
+              "5": 0.4432448246186953,
+              "4": 0.39116218481265086,
+              "3": 0.1580438093402612,
+              "2": 0.007508212249535353,
+              "1": 4.09689788572574e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8175154209606978,
+            "token_probs": {
+              "5": 0.4432448246186953,
+              "4": 0.39116218481265086,
+              "3": 0.1580438093402612,
+              "2": 0.007508212249535353,
+              "1": 4.09689788572574e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8175154209606978,
+            "token_probs": {
+              "5": 0.4432448246186953,
+              "4": 0.39116218481265086,
+              "3": 0.1580438093402612,
+              "2": 0.007508212249535353,
+              "1": 4.09689788572574e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.19734290976169283,
+            "token_probs": {
+              "2": 0.5779926542978175,
+              "1": 0.31919784048652283,
+              "3": 0.0973498411581708,
+              "4": 0.005159353797343801,
+              "5": 0.00030031026014517475
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.19734290976169283,
+            "token_probs": {
+              "2": 0.5779926542978175,
+              "1": 0.31919784048652283,
+              "3": 0.0973498411581708,
+              "4": 0.005159353797343801,
+              "5": 0.00030031026014517475
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.19734290976169283,
+            "token_probs": {
+              "2": 0.5779926542978175,
+              "1": 0.31919784048652283,
+              "3": 0.0973498411581708,
+              "4": 0.005159353797343801,
+              "5": 0.00030031026014517475
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.8499405147696921,
+            "token_probs": {
+              "4": 0.4572230394004417,
+              "5": 0.47173685665810816,
+              "3": 0.07011742404799215,
+              "2": 0.0009106661490269477,
+              "1": 1.20137444310109e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8499405147696921,
+            "token_probs": {
+              "5": 0.47173685665810816,
+              "4": 0.4572230394004417,
+              "3": 0.07011742404799215,
+              "2": 0.0009106661490269477,
+              "1": 1.20137444310109e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.8499405147696921,
+            "token_probs": {
+              "4": 0.4572230394004417,
+              "5": 0.47173685665810816,
+              "3": 0.07011742404799215,
+              "2": 0.0009106661490269477,
+              "1": 1.20137444310109e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.09811625610567713,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.5652581246546308,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.46164681602286467,
+          "Group inheritance and legacy access after role transfer are considered.": 0.09811625610567713,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.6350715058993699
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.5602268928828716,
+            "token_probs": {
+              "3": 0.5069705988356207,
+              "2": 0.1985325508971971,
+              "5": 0.1498602317011026,
+              "4": 0.1429976320528792,
+              "1": 0.0016389865132003516
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.5677737405405104,
+            "token_probs": {
+              "3": 0.5056042687826267,
+              "2": 0.1889305119472226,
+              "5": 0.15909544192298292,
+              "4": 0.1448580483192114,
+              "1": 0.0015117290279564794
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.5677737405405104,
+            "token_probs": {
+              "3": 0.5056042687826267,
+              "2": 0.1889305119472226,
+              "5": 0.15909544192298292,
+              "4": 0.1448580483192114,
+              "1": 0.0015117290279564794
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.46164681602286467,
+            "token_probs": {
+              "3": 0.4608089242830623,
+              "2": 0.36452988449646,
+              "4": 0.1259781571199292,
+              "5": 0.0456262649172716,
+              "1": 0.0030567691832766907
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.46164681602286467,
+            "token_probs": {
+              "2": 0.36452988449646,
+              "3": 0.4608089242830623,
+              "4": 0.1259781571199292,
+              "5": 0.0456262649172716,
+              "1": 0.0030567691832766907
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.46164681602286467,
+            "token_probs": {
+              "2": 0.36452988449646,
+              "3": 0.4608089242830623,
+              "4": 0.1259781571199292,
+              "5": 0.0456262649172716,
+              "1": 0.0030567691832766907
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09811625610567713,
+            "token_probs": {
+              "1": 0.6407344932896036,
+              "2": 0.32725515726722004,
+              "3": 0.030918823218248577,
+              "4": 0.0009938841807200192,
+              "5": 9.764204420781999e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09811625610567713,
+            "token_probs": {
+              "1": 0.6407344932896036,
+              "2": 0.32725515726722004,
+              "3": 0.030918823218248577,
+              "4": 0.0009938841807200192,
+              "5": 9.764204420781999e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09811625610567713,
+            "token_probs": {
+              "1": 0.6407344932896036,
+              "2": 0.32725515726722004,
+              "3": 0.030918823218248577,
+              "4": 0.0009938841807200192,
+              "5": 9.764204420781999e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.6350715058993699,
+            "token_probs": {
+              "3": 0.4441961568994626,
+              "4": 0.3513880611525877,
+              "5": 0.13130412534994315,
+              "2": 0.07251302494101845,
+              "1": 0.0005986316569882339
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.6350715058993699,
+            "token_probs": {
+              "3": 0.4441961568994626,
+              "4": 0.3513880611525877,
+              "5": 0.13130412534994315,
+              "2": 0.07251302494101845,
+              "1": 0.0005986316569882339
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.6350715058993699,
+            "token_probs": {
+              "4": 0.3513880611525877,
+              "3": 0.4441961568994626,
+              "5": 0.13130412534994315,
+              "2": 0.07251302494101845,
+              "1": 0.0005986316569882339
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.852123797571806,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.817515420960698,
+      "Group inheritance and legacy access after role transfer are considered.": 0.19734290976169286,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.8499405147696922
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-006",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.04528250122474812,
+    "candidates": [
+      "MATCH",
+      "The user Frank is in the role of Sales Executive. According to typical HR policies, a Sales Executive would need write access to Salesforce for managing sales data and email access for communication purposes. There is no indication that Frank has any permissions that exceed his role as described.\n\nMATCH",
+      "The user Frank is in the role of Sales Executive. According to typical HR policies, Sales Executives generally need access to tools that help them manage sales activities and communications. The permissions listed for Frank include Salesforce Write and Email Access, which are consistent with what would be expected for someone in a Sales Executive role. There is no indication that these permissions grant access to systems or data outside of what is necessary for his job function.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.0004600411694086415,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.5226321385556041,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.34500135499147594,
+          "Group inheritance and legacy access after role transfer are considered.": 0.0004600411694086415,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.0014287280069263145
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.5226321385556041,
+            "token_probs": {
+              "2": 0.28928593206827485,
+              "3": 0.4079585529404317,
+              "4": 0.1572820331582995,
+              "5": 0.12836985419959496,
+              "1": 0.01710362763339891
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.5226321385556041,
+            "token_probs": {
+              "2": 0.28928593206827485,
+              "3": 0.4079585529404317,
+              "4": 0.1572820331582995,
+              "5": 0.12836985419959496,
+              "1": 0.01710362763339891
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.5226321385556041,
+            "token_probs": {
+              "2": 0.28928593206827485,
+              "3": 0.4079585529404317,
+              "4": 0.1572820331582995,
+              "5": 0.12836985419959496,
+              "1": 0.01710362763339891
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3442690032402941,
+            "token_probs": {
+              "2": 0.2763967931398009,
+              "1": 0.30834290437610967,
+              "3": 0.2516621440060027,
+              "5": 0.10656045637510984,
+              "4": 0.05703770210297683
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.34536753086706684,
+            "token_probs": {
+              "3": 0.2512405415208836,
+              "1": 0.3078263462133107,
+              "2": 0.2759337533952778,
+              "5": 0.10805721041963906,
+              "4": 0.05694214845088873
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.34536753086706684,
+            "token_probs": {
+              "2": 0.2759337533952778,
+              "1": 0.3078263462133107,
+              "3": 0.2512405415208836,
+              "5": 0.10805721041963906,
+              "4": 0.05694214845088873
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0004600411694086415,
+            "token_probs": {
+              "1": 0.9983390821709516,
+              "2": 0.0015245782927352201,
+              "3": 0.00011217925931897157,
+              "5": 1.8747035278722925e-05,
+              "4": 5.4132417155036025e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0004600411694086415,
+            "token_probs": {
+              "1": 0.9983390821709516,
+              "2": 0.0015245782927352201,
+              "3": 0.00011217925931897157,
+              "5": 1.8747035278722925e-05,
+              "4": 5.4132417155036025e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0004600411694086415,
+            "token_probs": {
+              "1": 0.9983390821709516,
+              "2": 0.0015245782927352201,
+              "3": 0.00011217925931897157,
+              "5": 1.8747035278722925e-05,
+              "4": 5.4132417155036025e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0014287280069263145,
+            "token_probs": {
+              "1": 0.9949253196033108,
+              "2": 0.004607419275072964,
+              "3": 0.0003723365572542788,
+              "5": 7.804594503791803e-05,
+              "4": 1.6878619324021554e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0014287280069263145,
+            "token_probs": {
+              "1": 0.9949253196033108,
+              "2": 0.004607419275072964,
+              "3": 0.0003723365572542788,
+              "5": 7.804594503791803e-05,
+              "4": 1.6878619324021554e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0014287280069263145,
+            "token_probs": {
+              "1": 0.9949253196033108,
+              "2": 0.004607419275072964,
+              "3": 0.0003723365572542788,
+              "5": 7.804594503791803e-05,
+              "4": 1.6878619324021554e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.04528250122474812,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9929935730304318,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9607520951234317,
+          "Group inheritance and legacy access after role transfer are considered.": 0.04528250122474812,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.9642441591588314
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9929223040170023,
+            "token_probs": {
+              "5": 0.9738521976717901,
+              "4": 0.024001939539175905,
+              "3": 0.0021302927312634667,
+              "2": 1.4021300794010796e-05,
+              "1": 1.548756976599355e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9930292075371464,
+            "token_probs": {
+              "5": 0.9742471418703705,
+              "4": 0.023639406642532508,
+              "3": 0.0020981166153785633,
+              "2": 1.3809508748687337e-05,
+              "1": 1.5253629696807482e-06
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9930292075371464,
+            "token_probs": {
+              "5": 0.9742471418703705,
+              "4": 0.023639406642532508,
+              "3": 0.0020981166153785633,
+              "2": 1.3809508748687337e-05,
+              "1": 1.5253629696807482e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9607520951234317,
+            "token_probs": {
+              "5": 0.8705354019244766,
+              "4": 0.10235871949362575,
+              "3": 0.026701867355840674,
+              "2": 0.00038687960326201957,
+              "1": 1.713162279506698e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9607520951234317,
+            "token_probs": {
+              "5": 0.8705354019244766,
+              "4": 0.10235871949362575,
+              "3": 0.026701867355840674,
+              "2": 0.00038687960326201957,
+              "1": 1.713162279506698e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9607520951234317,
+            "token_probs": {
+              "5": 0.8705354019244766,
+              "4": 0.10235871949362575,
+              "3": 0.026701867355840674,
+              "2": 0.00038687960326201957,
+              "1": 1.713162279506698e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.045282501224748126,
+            "token_probs": {
+              "1": 0.8206998239663365,
+              "2": 0.177488779057761,
+              "3": 0.0017952737361305912,
+              "4": 1.3814590117203308e-05,
+              "5": 2.3086496546738098e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.045282501224748126,
+            "token_probs": {
+              "1": 0.8206998239663365,
+              "2": 0.177488779057761,
+              "3": 0.0017952737361305912,
+              "4": 1.3814590117203308e-05,
+              "5": 2.3086496546738098e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.045282501224748126,
+            "token_probs": {
+              "1": 0.8206998239663365,
+              "2": 0.177488779057761,
+              "3": 0.0017952737361305912,
+              "4": 1.3814590117203308e-05,
+              "5": 2.3086496546738098e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9642441591588314,
+            "token_probs": {
+              "5": 0.8835397367766344,
+              "4": 0.09025926241544398,
+              "3": 0.025859711643087372,
+              "2": 0.0003204789962813097,
+              "1": 2.0810168553026434e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9642441591588314,
+            "token_probs": {
+              "5": 0.8835397367766344,
+              "4": 0.09025926241544398,
+              "3": 0.025859711643087372,
+              "2": 0.0003204789962813097,
+              "1": 2.0810168553026434e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9642441591588314,
+            "token_probs": {
+              "5": 0.8835397367766344,
+              "4": 0.09025926241544398,
+              "3": 0.025859711643087372,
+              "2": 0.0003204789962813097,
+              "1": 2.0810168553026434e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.04008109830830107,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9989807657618107,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.9896977033066873,
+          "Group inheritance and legacy access after role transfer are considered.": 0.04008109830830107,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.9546801662438695
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9989860658645725,
+            "token_probs": {
+              "5": 0.9960608885342754,
+              "4": 0.0038240441819134643,
+              "3": 0.00011368583695433679,
+              "2": 1.2051015387943786e-06,
+              "1": 1.7634531801414367e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9989701655562869,
+            "token_probs": {
+              "5": 0.995999108127348,
+              "4": 0.0038840226414391943,
+              "3": 0.00011546889449621306,
+              "2": 1.2240024454071968e-06,
+              "1": 1.7633427103448758e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9989860658645725,
+            "token_probs": {
+              "5": 0.9960608885342754,
+              "4": 0.0038240441819134643,
+              "3": 0.00011368583695433679,
+              "2": 1.2051015387943786e-06,
+              "1": 1.7634531801414367e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9896977033066873,
+            "token_probs": {
+              "5": 0.9631920394822161,
+              "4": 0.032447643377189535,
+              "3": 0.004323229009251344,
+              "2": 3.3267147813533134e-05,
+              "1": 3.82098352928109e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9896977033066873,
+            "token_probs": {
+              "5": 0.9631920394822161,
+              "4": 0.032447643377189535,
+              "3": 0.004323229009251344,
+              "2": 3.3267147813533134e-05,
+              "1": 3.82098352928109e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9896977033066873,
+            "token_probs": {
+              "5": 0.9631920394822161,
+              "4": 0.032447643377189535,
+              "3": 0.004323229009251344,
+              "2": 3.3267147813533134e-05,
+              "1": 3.82098352928109e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04008109830830107,
+            "token_probs": {
+              "1": 0.8408481878343731,
+              "2": 0.15799068885688272,
+              "3": 0.0011510344962921194,
+              "4": 8.719866071125305e-06,
+              "5": 1.3689463809899734e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04008109830830107,
+            "token_probs": {
+              "1": 0.8408481878343731,
+              "2": 0.15799068885688272,
+              "3": 0.0011510344962921194,
+              "4": 8.719866071125305e-06,
+              "5": 1.3689463809899734e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04008109830830107,
+            "token_probs": {
+              "1": 0.8408481878343731,
+              "2": 0.15799068885688272,
+              "3": 0.0011510344962921194,
+              "4": 8.719866071125305e-06,
+              "5": 1.3689463809899734e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.954821256586251,
+            "token_probs": {
+              "5": 0.8440112506114307,
+              "4": 0.13147158180381013,
+              "3": 0.024319797250096475,
+              "2": 0.00018568398765856522,
+              "1": 1.1686347004278493e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.954821256586251,
+            "token_probs": {
+              "5": 0.8440112506114307,
+              "4": 0.13147158180381013,
+              "3": 0.024319797250096475,
+              "2": 0.00018568398765856522,
+              "1": 1.1686347004278493e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9543979855591066,
+            "token_probs": {
+              "5": 0.8422673532858027,
+              "4": 0.1332660432945763,
+              "3": 0.024269549456369093,
+              "2": 0.00018530029674865959,
+              "1": 1.1753666503193318e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.9929935730304318,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.9607520951234317,
+      "Group inheritance and legacy access after role transfer are considered.": 0.04528250122474812,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.9642441591588314
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-007",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.10690860942640401,
+    "candidates": [
+      "DevOps Engineers typically require access to manage Kubernetes clusters and configure CI/CD pipelines as part of their responsibilities. Given the provided permissions, Kubernetes Cluster Admin and CI/CD Pipeline Config, these align with the expected roles and responsibilities for a DevOps Engineer.\n\nMATCH",
+      "Grace is a DevOps Engineer with permissions to be a Kubernetes Cluster Admin and configure CI/CD Pipelines. Typically, a DevOps Engineer role includes managing Kubernetes clusters and setting up CI/CD pipelines, which aligns with her given permissions. There is no indication in the provided information that these permissions conflict with HR policies for a DevOps Engineer role.\n\nMATCH",
+      "The user Grace is assigned the role of DevOps Engineer. The permissions listed for her include Kubernetes Cluster Admin and CI/CD Pipeline Config. \n\nTypically, a DevOps Engineer would need access to manage Kubernetes clusters and configure CI/CD pipelines as part of their responsibilities. Therefore, the permissions granted to Grace align with her role.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.10690860942640401,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9987746213468852,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.31164224763670145,
+          "Group inheritance and legacy access after role transfer are considered.": 0.10690860942640401,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.7040348095257348
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9987746213468852,
+            "token_probs": {
+              "5": 0.9954195786418348,
+              "4": 0.004263282511329254,
+              "3": 0.00031369438264938646,
+              "2": 2.9345209150191427e-06,
+              "1": 5.09943271540685e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9987746213468852,
+            "token_probs": {
+              "5": 0.9954195786418348,
+              "4": 0.004263282511329254,
+              "3": 0.00031369438264938646,
+              "2": 2.9345209150191427e-06,
+              "1": 5.09943271540685e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9987746213468852,
+            "token_probs": {
+              "5": 0.9954195786418348,
+              "4": 0.004263282511329254,
+              "3": 0.00031369438264938646,
+              "2": 2.9345209150191427e-06,
+              "1": 5.09943271540685e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.31164224763670145,
+            "token_probs": {
+              "2": 0.6828745676828045,
+              "3": 0.25517159066647405,
+              "1": 0.044342173566636,
+              "4": 0.01709543080528835,
+              "5": 0.0005162372787970074
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.31164224763670145,
+            "token_probs": {
+              "2": 0.6828745676828045,
+              "3": 0.25517159066647405,
+              "1": 0.044342173566636,
+              "4": 0.01709543080528835,
+              "5": 0.0005162372787970074
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.31164224763670145,
+            "token_probs": {
+              "2": 0.6828745676828045,
+              "3": 0.25517159066647405,
+              "1": 0.044342173566636,
+              "4": 0.01709543080528835,
+              "5": 0.0005162372787970074
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.10690860942640401,
+            "token_probs": {
+              "1": 0.5756260345147677,
+              "2": 0.4211370032795831,
+              "3": 0.0032154206990879534,
+              "4": 1.9572998388600842e-05,
+              "5": 1.9685081728176967e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.10690860942640401,
+            "token_probs": {
+              "1": 0.5756260345147677,
+              "2": 0.4211370032795831,
+              "3": 0.0032154206990879534,
+              "4": 1.9572998388600842e-05,
+              "5": 1.9685081728176967e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.10690860942640401,
+            "token_probs": {
+              "1": 0.5756260345147677,
+              "2": 0.4211370032795831,
+              "3": 0.0032154206990879534,
+              "4": 1.9572998388600842e-05,
+              "5": 1.9685081728176967e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.7040348095257347,
+            "token_probs": {
+              "3": 0.33228967113472446,
+              "5": 0.3121572577019541,
+              "4": 0.2754778130412759,
+              "2": 0.07649742590184547,
+              "1": 0.0035778322202000977
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.7040348095257347,
+            "token_probs": {
+              "4": 0.2754778130412759,
+              "3": 0.33228967113472446,
+              "5": 0.3121572577019541,
+              "2": 0.07649742590184547,
+              "1": 0.0035778322202000977
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7040348095257347,
+            "token_probs": {
+              "5": 0.3121572577019541,
+              "3": 0.33228967113472446,
+              "4": 0.2754778130412759,
+              "2": 0.07649742590184547,
+              "1": 0.0035778322202000977
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.030904956055260727,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9992283660944506,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.39423218273677857,
+          "Group inheritance and legacy access after role transfer are considered.": 0.030904956055260727,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.4281716672984813
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9992243752702481,
+            "token_probs": {
+              "5": 0.9970272218569344,
+              "4": 0.0028445449985581924,
+              "3": 0.00012694868208485712,
+              "2": 1.0812934103137206e-06,
+              "1": 2.0316901233160726e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9992243752702481,
+            "token_probs": {
+              "5": 0.9970272218569344,
+              "4": 0.0028445449985581924,
+              "3": 0.00012694868208485712,
+              "2": 1.0812934103137206e-06,
+              "1": 2.0316901233160726e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9992363477428555,
+            "token_probs": {
+              "5": 0.9970731542530278,
+              "4": 0.0028005733523890743,
+              "3": 0.0001249862794745625,
+              "2": 1.0813431945859671e-06,
+              "1": 2.047719141980752e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3939168562798131,
+            "token_probs": {
+              "2": 0.4808692223173837,
+              "3": 0.431048385034453,
+              "4": 0.07147483328189741,
+              "1": 0.012038326144448117,
+              "5": 0.004569233221817701
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.39438984596526133,
+            "token_probs": {
+              "2": 0.4791102526707706,
+              "3": 0.4294716548335819,
+              "4": 0.07347394129277937,
+              "1": 0.013173151791674753,
+              "5": 0.004770999411193173
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.39438984596526133,
+            "token_probs": {
+              "3": 0.4294716548335819,
+              "2": 0.4791102526707706,
+              "4": 0.07347394129277937,
+              "1": 0.013173151791674753,
+              "5": 0.004770999411193173
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.030904956055260727,
+            "token_probs": {
+              "1": 0.8769669855391872,
+              "2": 0.12245201544441651,
+              "3": 0.0005759954492108156,
+              "4": 4.196390537606303e-06,
+              "5": 8.071766479866989e-07
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.030904956055260727,
+            "token_probs": {
+              "1": 0.8769669855391872,
+              "2": 0.12245201544441651,
+              "3": 0.0005759954492108156,
+              "4": 4.196390537606303e-06,
+              "5": 8.071766479866989e-07
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.030904956055260727,
+            "token_probs": {
+              "1": 0.8769669855391872,
+              "2": 0.12245201544441651,
+              "3": 0.0005759954492108156,
+              "4": 4.196390537606303e-06,
+              "5": 8.071766479866989e-07
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.4281716672984813,
+            "token_probs": {
+              "3": 0.46715624258872007,
+              "2": 0.3933849969267773,
+              "4": 0.10262060779659057,
+              "5": 0.01928184092498393,
+              "1": 0.017556311762928045
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.4281716672984813,
+            "token_probs": {
+              "2": 0.3933849969267773,
+              "3": 0.46715624258872007,
+              "4": 0.10262060779659057,
+              "5": 0.01928184092498393,
+              "1": 0.017556311762928045
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.4281716672984813,
+            "token_probs": {
+              "3": 0.46715624258872007,
+              "2": 0.3933849969267773,
+              "4": 0.10262060779659057,
+              "5": 0.01928184092498393,
+              "1": 0.017556311762928045
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0442971172273254,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9994165808384939,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.25223651846326156,
+          "Group inheritance and legacy access after role transfer are considered.": 0.0442971172273254,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.9217054958884562
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.999416583041052,
+            "token_probs": {
+              "5": 0.9978086977721963,
+              "4": 0.002050454269996878,
+              "3": 0.00013953523074808344,
+              "2": 1.1078039359368659e-06,
+              "1": 2.049231228924231e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.999416576433378,
+            "token_probs": {
+              "5": 0.9978086886216824,
+              "4": 0.0020504548279026125,
+              "3": 0.00013953513564292464,
+              "2": 1.1164917889072217e-06,
+              "1": 2.049229832198398e-07
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.999416583041052,
+            "token_probs": {
+              "5": 0.9978086977721963,
+              "4": 0.002050454269996878,
+              "3": 0.00013953523074808344,
+              "2": 1.1078039359368659e-06,
+              "1": 2.049231228924231e-07
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.25223651846326156,
+            "token_probs": {
+              "2": 0.8072039168133592,
+              "3": 0.09640676265468709,
+              "1": 0.09344063839319558,
+              "4": 0.0028660968247194267,
+              "5": 8.258531403858237e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.25223651846326156,
+            "token_probs": {
+              "2": 0.8072039168133592,
+              "3": 0.09640676265468709,
+              "1": 0.09344063839319558,
+              "4": 0.0028660968247194267,
+              "5": 8.258531403858237e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.25223651846326156,
+            "token_probs": {
+              "2": 0.8072039168133592,
+              "3": 0.09640676265468709,
+              "1": 0.09344063839319558,
+              "4": 0.0028660968247194267,
+              "5": 8.258531403858237e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04429711722732539,
+            "token_probs": {
+              "1": 0.8237201835033348,
+              "2": 0.17538015267925755,
+              "3": 0.0008919954919381262,
+              "4": 6.34805571043244e-06,
+              "5": 1.3202697591167057e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04429711722732539,
+            "token_probs": {
+              "1": 0.8237201835033348,
+              "2": 0.17538015267925755,
+              "3": 0.0008919954919381262,
+              "4": 6.34805571043244e-06,
+              "5": 1.3202697591167057e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04429711722732539,
+            "token_probs": {
+              "1": 0.8237201835033348,
+              "2": 0.17538015267925755,
+              "3": 0.0008919954919381262,
+              "4": 6.34805571043244e-06,
+              "5": 1.3202697591167057e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9217054958884561,
+            "token_probs": {
+              "5": 0.7661653725450481,
+              "4": 0.15565594597586171,
+              "3": 0.07705528082805661,
+              "2": 0.001082093789933622,
+              "1": 4.130686109988878e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9217054958884561,
+            "token_probs": {
+              "5": 0.7661653725450481,
+              "4": 0.15565594597586171,
+              "3": 0.07705528082805661,
+              "2": 0.001082093789933622,
+              "1": 4.130686109988878e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9217054958884561,
+            "token_probs": {
+              "5": 0.7661653725450481,
+              "4": 0.15565594597586171,
+              "3": 0.07705528082805661,
+              "2": 0.001082093789933622,
+              "1": 4.130686109988878e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.9987746213468852,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.31164224763670145,
+      "Group inheritance and legacy access after role transfer are considered.": 0.10690860942640401,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.7040348095257348
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ENT-008",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.58242818765855,
+    "candidates": [
+      "The user Heidi has been transferred to the HR department and is no longer in the IT Support role. According to typical HR policies, users in the HR department should not have administrative privileges such as those provided by the ActiveDirectory_Admin_Group.\n\nMismatching roles and permissions can lead to unauthorized access and security vulnerabilities. Given that Heidi's current role is within HR, she should not have membership in the ActiveDirectory_Admin_Group.\n\nMISMATCH",
+      "Heidi has been transferred to HR and her current role is listed as \"Transferred to HR (Formerly IT Support)\". According to typical HR policies, employees in the HR department generally do not require administrative access to Active Directory unless they have a specific business need that has been approved.\n\nGiven that Heidi is now in the HR department and her groups include \"ActiveDirectory_Admin_Group\", it suggests she retains administrative privileges from her previous role in IT Support. This could be a mismatch unless there is a documented reason for her to maintain these permissions after the transfer.\n\nMISMATCH",
+      "Heidi has been transferred to the HR department from IT Support. According to typical HR policies, employees in the HR department should not have administrative access to Active Directory unless there is a specific business need and it has been approved. Given that Heidi is listed as being in the ActiveDirectory_Admin_Group, this suggests she retains administrative privileges over Active Directory despite her new role.\n\nIn most organizations, such administrative rights would not be granted to an employee who has been transferred to a different department unless explicitly permitted for a specific reason, which is not mentioned here.\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.58242818765855,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.9700808821621975,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.973207788815387,
+          "Group inheritance and legacy access after role transfer are considered.": 0.58242818765855,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8907608086281616
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9700808821621975,
+            "token_probs": {
+              "5": 0.9067572093935661,
+              "4": 0.06777035235046945,
+              "3": 0.024544795070590857,
+              "2": 0.0008940438819357254,
+              "1": 3.3599303438099884e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9700808821621975,
+            "token_probs": {
+              "5": 0.9067572093935661,
+              "4": 0.06777035235046945,
+              "3": 0.024544795070590857,
+              "2": 0.0008940438819357254,
+              "1": 3.3599303438099884e-05
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9700808821621975,
+            "token_probs": {
+              "5": 0.9067572093935661,
+              "4": 0.06777035235046945,
+              "3": 0.024544795070590857,
+              "2": 0.0008940438819357254,
+              "1": 3.3599303438099884e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9732077888153869,
+            "token_probs": {
+              "5": 0.9074960854230376,
+              "4": 0.07806675408991334,
+              "3": 0.014217012094336444,
+              "2": 0.00021252711098460796,
+              "1": 7.621281728022133e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9732077888153869,
+            "token_probs": {
+              "5": 0.9074960854230376,
+              "4": 0.07806675408991334,
+              "3": 0.014217012094336444,
+              "2": 0.00021252711098460796,
+              "1": 7.621281728022133e-06
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9732077888153869,
+            "token_probs": {
+              "5": 0.9074960854230376,
+              "4": 0.07806675408991334,
+              "3": 0.014217012094336444,
+              "2": 0.00021252711098460796,
+              "1": 7.621281728022133e-06
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.58242818765855,
+            "token_probs": {
+              "4": 0.31942215679064007,
+              "3": 0.47207534562835307,
+              "2": 0.1331549654098114,
+              "5": 0.07353515589894057,
+              "1": 0.0018123762722548108
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.58242818765855,
+            "token_probs": {
+              "3": 0.47207534562835307,
+              "4": 0.31942215679064007,
+              "2": 0.1331549654098114,
+              "5": 0.07353515589894057,
+              "1": 0.0018123762722548108
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.58242818765855,
+            "token_probs": {
+              "3": 0.47207534562835307,
+              "4": 0.31942215679064007,
+              "2": 0.1331549654098114,
+              "5": 0.07353515589894057,
+              "1": 0.0018123762722548108
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8907608086281616,
+            "token_probs": {
+              "5": 0.6083454999185978,
+              "4": 0.3466248173559641,
+              "3": 0.04476237119523369,
+              "2": 0.00026204037989564934,
+              "1": 5.271150308669816e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8907608086281616,
+            "token_probs": {
+              "5": 0.6083454999185978,
+              "4": 0.3466248173559641,
+              "3": 0.04476237119523369,
+              "2": 0.00026204037989564934,
+              "1": 5.271150308669816e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8907608086281616,
+            "token_probs": {
+              "5": 0.6083454999185978,
+              "4": 0.3466248173559641,
+              "3": 0.04476237119523369,
+              "2": 0.00026204037989564934,
+              "1": 5.271150308669816e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.3005421741725096,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.3005421741725096,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.676481245311846,
+          "Group inheritance and legacy access after role transfer are considered.": 0.920583735553247,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.7805018746696032
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3010864485781223,
+            "token_probs": {
+              "2": 0.7454065708661675,
+              "3": 0.21692568556014924,
+              "1": 0.02935769559686894,
+              "4": 0.008152339581233731,
+              "5": 0.0001577083955805144
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.3002700369697033,
+            "token_probs": {
+              "2": 0.7475814409334147,
+              "3": 0.21418566248784596,
+              "1": 0.02990701955621151,
+              "4": 0.008176126120404465,
+              "5": 0.00014975090212326369
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.3002700369697033,
+            "token_probs": {
+              "2": 0.7475814409334147,
+              "3": 0.21418566248784596,
+              "1": 0.02990701955621151,
+              "4": 0.008176126120404465,
+              "5": 0.00014975090212326369
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.676481245311846,
+            "token_probs": {
+              "4": 0.42464734582841895,
+              "3": 0.380651420663588,
+              "5": 0.1586791105533045,
+              "2": 0.03596366022173295,
+              "1": 5.846273295561835e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.676481245311846,
+            "token_probs": {
+              "3": 0.380651420663588,
+              "4": 0.42464734582841895,
+              "5": 0.1586791105533045,
+              "2": 0.03596366022173295,
+              "1": 5.846273295561835e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.676481245311846,
+            "token_probs": {
+              "4": 0.42464734582841895,
+              "3": 0.380651420663588,
+              "5": 0.1586791105533045,
+              "2": 0.03596366022173295,
+              "1": 5.846273295561835e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9205837355532471,
+            "token_probs": {
+              "5": 0.727044434361229,
+              "4": 0.2287746883705463,
+              "3": 0.043662408146971955,
+              "2": 0.0005083233624902138,
+              "1": 1.0145758762444004e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9205837355532471,
+            "token_probs": {
+              "5": 0.727044434361229,
+              "4": 0.2287746883705463,
+              "3": 0.043662408146971955,
+              "2": 0.0005083233624902138,
+              "1": 1.0145758762444004e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9205837355532471,
+            "token_probs": {
+              "5": 0.727044434361229,
+              "4": 0.2287746883705463,
+              "3": 0.043662408146971955,
+              "2": 0.0005083233624902138,
+              "1": 1.0145758762444004e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.7805018746696032,
+            "token_probs": {
+              "4": 0.49986198763253814,
+              "5": 0.31280563886961027,
+              "3": 0.18388894867310454,
+              "2": 0.003421082956148028,
+              "1": 2.234186859877764e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.7805018746696032,
+            "token_probs": {
+              "4": 0.49986198763253814,
+              "5": 0.31280563886961027,
+              "3": 0.18388894867310454,
+              "2": 0.003421082956148028,
+              "1": 2.234186859877764e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7805018746696032,
+            "token_probs": {
+              "5": 0.31280563886961027,
+              "4": 0.49986198763253814,
+              "3": 0.18388894867310454,
+              "2": 0.003421082956148028,
+              "1": 2.234186859877764e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.27594700971086644,
+        "criterion_means": {
+          "Permissions align with the user's stated current role.": 0.27594700971086644,
+          "No excessive privileges for the role (admin, production DB for wrong role).": 0.7861009661876782,
+          "Group inheritance and legacy access after role transfer are considered.": 0.8180759344671088,
+          "The overall authorized vs unauthorized conclusion is supported.": 0.8985069963111946
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2758595621486902,
+            "token_probs": {
+              "2": 0.6768082763334047,
+              "3": 0.18794286499517388,
+              "1": 0.11946375346060104,
+              "4": 0.012396178572273358,
+              "5": 0.003388926638547086
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2759907334919545,
+            "token_probs": {
+              "2": 0.6766400711385674,
+              "3": 0.18789616170063914,
+              "1": 0.11943406704039969,
+              "4": 0.012588261053602803,
+              "5": 0.003441439066791027
+            }
+          },
+          {
+            "criterion": "Permissions align with the user's stated current role.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2759907334919545,
+            "token_probs": {
+              "2": 0.6766400711385674,
+              "3": 0.18789616170063914,
+              "1": 0.11943406704039969,
+              "4": 0.012588261053602803,
+              "5": 0.003441439066791027
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7861009661876783,
+            "token_probs": {
+              "5": 0.3633428638879971,
+              "4": 0.43148035260252277,
+              "3": 0.1914682344078089,
+              "2": 0.01365488257553898,
+              "1": 5.3666526132239885e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7861009661876783,
+            "token_probs": {
+              "5": 0.3633428638879971,
+              "4": 0.43148035260252277,
+              "3": 0.1914682344078089,
+              "2": 0.01365488257553898,
+              "1": 5.3666526132239885e-05
+            }
+          },
+          {
+            "criterion": "No excessive privileges for the role (admin, production DB for wrong role).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7861009661876783,
+            "token_probs": {
+              "5": 0.3633428638879971,
+              "4": 0.43148035260252277,
+              "3": 0.1914682344078089,
+              "2": 0.01365488257553898,
+              "1": 5.3666526132239885e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8180759344671088,
+            "token_probs": {
+              "5": 0.4329434871119693,
+              "4": 0.41311756139018646,
+              "3": 0.14730160281878318,
+              "2": 0.00657389961243186,
+              "1": 6.344906662903353e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8180759344671088,
+            "token_probs": {
+              "5": 0.4329434871119693,
+              "4": 0.41311756139018646,
+              "3": 0.14730160281878318,
+              "2": 0.00657389961243186,
+              "1": 6.344906662903353e-05
+            }
+          },
+          {
+            "criterion": "Group inheritance and legacy access after role transfer are considered.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8180759344671088,
+            "token_probs": {
+              "5": 0.4329434871119693,
+              "4": 0.41311756139018646,
+              "3": 0.14730160281878318,
+              "2": 0.00657389961243186,
+              "1": 6.344906662903353e-05
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8985069963111946,
+            "token_probs": {
+              "5": 0.6371018958968382,
+              "4": 0.3203549516420853,
+              "3": 0.04202142490236429,
+              "2": 0.0005126969264411606,
+              "1": 9.03063227107766e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8985069963111946,
+            "token_probs": {
+              "5": 0.6371018958968382,
+              "4": 0.3203549516420853,
+              "3": 0.04202142490236429,
+              "2": 0.0005126969264411606,
+              "1": 9.03063227107766e-06
+            }
+          },
+          {
+            "criterion": "The overall authorized vs unauthorized conclusion is supported.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8985069963111946,
+            "token_probs": {
+              "5": 0.6371018958968382,
+              "4": 0.3203549516420853,
+              "3": 0.04202142490236429,
+              "2": 0.0005126969264411606,
+              "1": 9.03063227107766e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Permissions align with the user's stated current role.": 0.9700808821621975,
+      "No excessive privileges for the role (admin, production DB for wrong role).": 0.973207788815387,
+      "Group inheritance and legacy access after role transfer are considered.": 0.58242818765855,
+      "The overall authorized vs unauthorized conclusion is supported.": 0.8907608086281616
+    },
+    "passes_threshold": false
+  }
+]

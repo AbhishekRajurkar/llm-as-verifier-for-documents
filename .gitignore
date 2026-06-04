@@ -1,0 +1,23 @@
+# Python virtual environment (recreate with: python -m venv mav-env && pip install -r requirements.txt)
+mav-env/
+
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Environment secrets
+.env
+.env.*
+*.pem

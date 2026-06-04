@@ -1,0 +1,77 @@
+[
+  {
+    "id": "INV-001",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Cloud Compute Infrastructure: $150.00\n- Premium Managed Support: $50.00\nTotal Due: $200.00",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-002",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- GPU Cluster Allocation: $1200.00\n- Object Storage Volumes: $300.00\nTotal Due: $1400.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-003",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Data Transfer Egress: $245.50\n- API Gateway Requests: $89.25\n- Load Balancer Hours: $112.75\n- SSL Certificate Renewal: $15.00\nTotal Due: $462.50",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-004",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Consulting Hours (12 @ $33.33): $399.96\n- Travel Reimbursement: $150.00\nTotal Due: $550.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-005",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Enterprise License Fee: $5000.00\n- Implementation Services: $2500.00\nTotal Due: $7500.00",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-006",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Monthly SaaS Subscription: $99.00\n- Add-on Users (5 @ $10.00): $50.00\n- Overage Charges: $25.50\nTotal Due: $174.50",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-007",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Network Firewall Appliance: $800.00\n- Installation Labor: $400.00\n- Extended Warranty: $200.00\nTotal Due: $1300.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-008",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Backup Storage (TB-month): $45.00\n- Disaster Recovery Standby: $120.00\n- Monitoring Dashboard: $35.00\nTotal Due: $200.00",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-009",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Hardware Maintenance: $675.00\n- On-site Support Visit: $325.00\nTotal Due: $900.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-010",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- CDN Bandwidth: $88.40\n- DDoS Protection: $41.60\n- DNS Hosting: $20.00\nTotal Due: $150.00",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-011",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Software License (Annual): $1200.00\n- Sales Tax (8%): $96.00\nTotal Due: $1200.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-012",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Kubernetes Cluster Management: $320.00\n- Container Registry Storage: $80.00\n- CI/CD Pipeline Minutes: $100.00\nTotal Due: $500.00",
+    "expected_status": "MATCH"
+  },
+  {
+    "id": "INV-013",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Developer Laptops (10 units @ $1200 per dozen): $12000.00\n- Monitors (10 units): $3000.00\nTotal Due: $15000.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-014",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Web Hosting: $500.00\n- Content Delivery Network: £250.00\nTotal Due: $750.00",
+    "expected_status": "MISMATCH"
+  },
+  {
+    "id": "INV-015",
+    "text": "Invoice Date: 2026-05-31\nLine Items:\n- Server Rack Lease (2 racks @ $500/month): $1000.00\n- Less: Volume Discount: $100.00\nTotal Due: $1100.00",
+    "expected_status": "MISMATCH"
+  }
+]

@@ -1,0 +1,4474 @@
+[
+  {
+    "document_id": "FIN-001",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.888881717127167,
+    "candidates": [
+      "Cash: 10,000  \nAccounts Receivable: 5,000  \nComputed Total Assets: 10,000 + 5,000 = 15,000  \nReported Total Assets: 15,000  \n\nMATCH",
+      "Cash: 10,000  \nAccounts Receivable: 5,000  \nComputed Total Assets: 10,000 + 5,000 = 15,000  \nReported Total Assets: 15,000  \n\nMATCH",
+      "Cash: 10,000  \nAccounts Receivable: 5,000  \nComputed Total Assets: 10,000 + 5,000 = 15,000  \nReported Total Assets: 15,000  \n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.8881196046831464,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8881196046831464,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.9808234458863133,
+          "Cross-footing arithmetic across rows is correct.": 0.9999404806370884,
+          "The computed total matches the reported Total or Net amount.": 0.9999960145988114
+        },
+        "passes_threshold": true,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8881196046831464,
+            "token_probs": {
+              "5": 0.6180090818165053,
+              "4": 0.32061888795843824,
+              "3": 0.05748379222011094,
+              "2": 0.0036178431510277467,
+              "1": 0.00027039485391777197
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8881196046831464,
+            "token_probs": {
+              "5": 0.6180090818165053,
+              "4": 0.32061888795843824,
+              "3": 0.05748379222011094,
+              "2": 0.0036178431510277467,
+              "1": 0.00027039485391777197
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8881196046831464,
+            "token_probs": {
+              "5": 0.6180090818165053,
+              "4": 0.32061888795843824,
+              "3": 0.05748379222011094,
+              "2": 0.0036178431510277467,
+              "1": 0.00027039485391777197
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9808234458863134,
+            "token_probs": {
+              "5": 0.9518350658928938,
+              "4": 0.023459294135414123,
+              "3": 0.022037967355191593,
+              "2": 0.0014997028570530647,
+              "1": 0.0011679697594473499
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9808234458863134,
+            "token_probs": {
+              "5": 0.9518350658928938,
+              "4": 0.023459294135414123,
+              "3": 0.022037967355191593,
+              "2": 0.0014997028570530647,
+              "1": 0.0011679697594473499
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9808234458863134,
+            "token_probs": {
+              "5": 0.9518350658928938,
+              "4": 0.023459294135414123,
+              "3": 0.022037967355191593,
+              "2": 0.0014997028570530647,
+              "1": 0.0011679697594473499
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999404806370884,
+            "token_probs": {
+              "5": 0.9998128884653977,
+              "4": 0.00013764788472712315,
+              "3": 4.831895198947662e-05,
+              "2": 7.871286023685122e-07,
+              "1": 3.5756928352027864e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999404806370884,
+            "token_probs": {
+              "5": 0.9998128884653977,
+              "4": 0.00013764788472712315,
+              "3": 4.831895198947662e-05,
+              "2": 7.871286023685122e-07,
+              "1": 3.5756928352027864e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999404806370884,
+            "token_probs": {
+              "5": 0.9998128884653977,
+              "4": 0.00013764788472712315,
+              "3": 4.831895198947662e-05,
+              "2": 7.871286023685122e-07,
+              "1": 3.5756928352027864e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999960145988114,
+            "token_probs": {
+              "5": 0.9999901359947921,
+              "3": 5.014708458161733e-06,
+              "4": 4.4254646816925014e-06,
+              "1": 2.1522695257233088e-07,
+              "2": 2.0860511538816698e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999960145988114,
+            "token_probs": {
+              "5": 0.9999901359947921,
+              "3": 5.014708458161733e-06,
+              "4": 4.4254646816925014e-06,
+              "1": 2.1522695257233088e-07,
+              "2": 2.0860511538816698e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999960145988114,
+            "token_probs": {
+              "5": 0.9999901359947921,
+              "3": 5.014708458161733e-06,
+              "4": 4.4254646816925014e-06,
+              "1": 2.1522695257233088e-07,
+              "2": 2.0860511538816698e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.8885006592758398,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8885006592758398,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.9808893798189281,
+          "Cross-footing arithmetic across rows is correct.": 0.999940315212478,
+          "The computed total matches the reported Total or Net amount.": 0.999995892376312
+        },
+        "passes_threshold": true,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8881196014245124,
+            "token_probs": {
+              "5": 0.618009080382113,
+              "4": 0.3206188776590981,
+              "3": 0.05748380407874647,
+              "2": 0.003617843034810647,
+              "1": 0.00027039484523179403
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8881196014245124,
+            "token_probs": {
+              "5": 0.618009080382113,
+              "4": 0.3206188776590981,
+              "3": 0.05748380407874647,
+              "2": 0.003617843034810647,
+              "1": 0.00027039484523179403
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8892627749784945,
+            "token_probs": {
+              "5": 0.621755462391016,
+              "4": 0.3175616073327266,
+              "3": 0.05693566564803383,
+              "2": 0.003473097055666599,
+              "1": 0.0002741675725571362
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9808893798189281,
+            "token_probs": {
+              "5": 0.9521638579102667,
+              "4": 0.023103569133979138,
+              "3": 0.02204557967532288,
+              "2": 0.0015002208820626174,
+              "1": 0.0011867723983687932
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9808893798189281,
+            "token_probs": {
+              "5": 0.9521638579102667,
+              "4": 0.023103569133979138,
+              "3": 0.02204557967532288,
+              "2": 0.0015002208820626174,
+              "1": 0.0011867723983687932
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9808893798189281,
+            "token_probs": {
+              "5": 0.9521638579102667,
+              "4": 0.023103569133979138,
+              "3": 0.02204557967532288,
+              "2": 0.0015002208820626174,
+              "1": 0.0011867723983687932
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.999940315212478,
+            "token_probs": {
+              "5": 0.9998114736977777,
+              "4": 0.00013981520148540714,
+              "3": 4.756972651237792e-05,
+              "2": 7.810013202100875e-07,
+              "1": 3.6037290416943527e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.999940315212478,
+            "token_probs": {
+              "5": 0.9998114736977777,
+              "4": 0.00013981520148540714,
+              "3": 4.756972651237792e-05,
+              "2": 7.810013202100875e-07,
+              "1": 3.6037290416943527e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.999940315212478,
+            "token_probs": {
+              "5": 0.9998114736977777,
+              "4": 0.00013981520148540714,
+              "3": 4.756972651237792e-05,
+              "2": 7.810013202100875e-07,
+              "1": 3.6037290416943527e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999958923763119,
+            "token_probs": {
+              "5": 0.999989826314605,
+              "3": 5.1738953194201844e-06,
+              "4": 4.565946593685249e-06,
+              "2": 2.186164075858089e-07,
+              "1": 2.1522707433915102e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999958923763119,
+            "token_probs": {
+              "5": 0.999989826314605,
+              "3": 5.1738953194201844e-06,
+              "4": 4.565946593685249e-06,
+              "2": 2.186164075858089e-07,
+              "1": 2.1522707433915102e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999958923763119,
+            "token_probs": {
+              "5": 0.999989826314605,
+              "3": 5.1738953194201844e-06,
+              "4": 4.565946593685249e-06,
+              "2": 2.186164075858089e-07,
+              "1": 2.1522707433915102e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.888881717127167,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.888881717127167,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.9808893798189281,
+          "Cross-footing arithmetic across rows is correct.": 0.999940315212478,
+          "The computed total matches the reported Total or Net amount.": 0.999995892376312
+        },
+        "passes_threshold": true,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8881196014245124,
+            "token_probs": {
+              "5": 0.618009080382113,
+              "4": 0.3206188776590981,
+              "3": 0.05748380407874647,
+              "2": 0.003617843034810647,
+              "1": 0.00027039484523179403
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8892627749784945,
+            "token_probs": {
+              "5": 0.621755462391016,
+              "4": 0.3175616073327266,
+              "3": 0.05693566564803383,
+              "2": 0.003473097055666599,
+              "1": 0.0002741675725571362
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8892627749784945,
+            "token_probs": {
+              "5": 0.621755462391016,
+              "4": 0.3175616073327266,
+              "3": 0.05693566564803383,
+              "2": 0.003473097055666599,
+              "1": 0.0002741675725571362
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9808893798189281,
+            "token_probs": {
+              "5": 0.9521638579102667,
+              "4": 0.023103569133979138,
+              "3": 0.02204557967532288,
+              "2": 0.0015002208820626174,
+              "1": 0.0011867723983687932
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9808893798189281,
+            "token_probs": {
+              "5": 0.9521638579102667,
+              "4": 0.023103569133979138,
+              "3": 0.02204557967532288,
+              "2": 0.0015002208820626174,
+              "1": 0.0011867723983687932
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9808893798189281,
+            "token_probs": {
+              "5": 0.9521638579102667,
+              "4": 0.023103569133979138,
+              "3": 0.02204557967532288,
+              "2": 0.0015002208820626174,
+              "1": 0.0011867723983687932
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.999940315212478,
+            "token_probs": {
+              "5": 0.9998114736977777,
+              "4": 0.00013981520148540714,
+              "3": 4.756972651237792e-05,
+              "2": 7.810013202100875e-07,
+              "1": 3.6037290416943527e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.999940315212478,
+            "token_probs": {
+              "5": 0.9998114736977777,
+              "4": 0.00013981520148540714,
+              "3": 4.756972651237792e-05,
+              "2": 7.810013202100875e-07,
+              "1": 3.6037290416943527e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.999940315212478,
+            "token_probs": {
+              "5": 0.9998114736977777,
+              "4": 0.00013981520148540714,
+              "3": 4.756972651237792e-05,
+              "2": 7.810013202100875e-07,
+              "1": 3.6037290416943527e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999958923763119,
+            "token_probs": {
+              "5": 0.999989826314605,
+              "3": 5.1738953194201844e-06,
+              "4": 4.565946593685249e-06,
+              "2": 2.186164075858089e-07,
+              "1": 2.1522707433915102e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999958923763119,
+            "token_probs": {
+              "5": 0.999989826314605,
+              "3": 5.1738953194201844e-06,
+              "4": 4.565946593685249e-06,
+              "2": 2.186164075858089e-07,
+              "1": 2.1522707433915102e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999958923763119,
+            "token_probs": {
+              "5": 0.999989826314605,
+              "3": 5.1738953194201844e-06,
+              "4": 4.565946593685249e-06,
+              "2": 2.186164075858089e-07,
+              "1": 2.1522707433915102e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 2,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.888881717127167,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.9808893798189281,
+      "Cross-footing arithmetic across rows is correct.": 0.999940315212478,
+      "The computed total matches the reported Total or Net amount.": 0.999995892376312
+    },
+    "passes_threshold": true
+  },
+  {
+    "document_id": "FIN-002",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.004011213999400572,
+    "candidates": [
+      "Cash: 12,000  \nAccounts Receivable: 4,000  \nTotal Assets: 15,000  \n\nComputed Total Assets = Cash + Accounts Receivable = 12,000 + 4,000 = 15,000\n\nMATCH",
+      "Line Items:\n- Cash: 12,000\n- Accounts Receivable: 4,000\n- Total Assets: 15,000\n\nCross-Footing:\nCash + Accounts Receivable = 12,000 + 4,000 = 16,000\n\nThe computed sum of 16,000 does not match the reported Total Assets of 15,000.\n\nMISMATCH",
+      "Line Items:\n- Cash: 12,000\n- Accounts Receivable: 4,000\n- Total Assets: 15,000\n\nCross-footing:\nSum of Assets = Cash + Accounts Receivable\n                = 12,000 + 4,000\n                = 16,000\n\nReported Total Assets: 15,000\n\nComputed Sum (16,000) does not match the Reported Total Assets (15,000).\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.1039349476108724,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.9999549938309448,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.1039349476108724,
+          "Cross-footing arithmetic across rows is correct.": 0.9999769401058266,
+          "The computed total matches the reported Total or Net amount.": 0.9999954636978584
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999549938309447,
+            "token_probs": {
+              "5": 0.9998812825683393,
+              "4": 5.9205650098534e-05,
+              "3": 5.828775157259563e-05,
+              "2": 6.525969804348147e-07,
+              "1": 5.714330092314089e-07
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999549938309447,
+            "token_probs": {
+              "5": 0.9998812825683393,
+              "4": 5.9205650098534e-05,
+              "3": 5.828775157259563e-05,
+              "2": 6.525969804348147e-07,
+              "1": 5.714330092314089e-07
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999549938309447,
+            "token_probs": {
+              "5": 0.9998812825683393,
+              "4": 5.9205650098534e-05,
+              "3": 5.828775157259563e-05,
+              "2": 6.525969804348147e-07,
+              "1": 5.714330092314089e-07
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.1039349476108724,
+            "token_probs": {
+              "1": 0.7792865975965927,
+              "2": 0.10222016242398449,
+              "3": 0.07362642100065238,
+              "5": 0.031666329081889516,
+              "4": 0.013200489896880751
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.1039349476108724,
+            "token_probs": {
+              "1": 0.7792865975965927,
+              "2": 0.10222016242398449,
+              "3": 0.07362642100065238,
+              "5": 0.031666329081889516,
+              "4": 0.013200489896880751
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.1039349476108724,
+            "token_probs": {
+              "1": 0.7792865975965927,
+              "2": 0.10222016242398449,
+              "3": 0.07362642100065238,
+              "5": 0.031666329081889516,
+              "4": 0.013200489896880751
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999769401058266,
+            "token_probs": {
+              "5": 0.9999319208621371,
+              "4": 4.469304010309337e-05,
+              "3": 2.282697126636074e-05,
+              "2": 3.4391191587679575e-07,
+              "1": 2.1521457766817811e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999769401058266,
+            "token_probs": {
+              "5": 0.9999319208621371,
+              "4": 4.469304010309337e-05,
+              "3": 2.282697126636074e-05,
+              "2": 3.4391191587679575e-07,
+              "1": 2.1521457766817811e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999769401058266,
+            "token_probs": {
+              "5": 0.9999319208621371,
+              "4": 4.469304010309337e-05,
+              "3": 2.282697126636074e-05,
+              "2": 3.4391191587679575e-07,
+              "1": 2.1521457766817811e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999954636978584,
+            "token_probs": {
+              "5": 0.9999888410425726,
+              "3": 5.507576529506699e-06,
+              "4": 5.093675617011694e-06,
+              "1": 3.632640477437299e-07,
+              "2": 1.9444123312489955e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999954636978584,
+            "token_probs": {
+              "5": 0.9999888410425726,
+              "3": 5.507576529506699e-06,
+              "4": 5.093675617011694e-06,
+              "1": 3.632640477437299e-07,
+              "2": 1.9444123312489955e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999954636978584,
+            "token_probs": {
+              "5": 0.9999888410425726,
+              "3": 5.507576529506699e-06,
+              "4": 5.093675617011694e-06,
+              "1": 3.632640477437299e-07,
+              "2": 1.9444123312489955e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0011918815749536904,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.7687290069027037,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.09582705350709926,
+          "Cross-footing arithmetic across rows is correct.": 0.013487775372451516,
+          "The computed total matches the reported Total or Net amount.": 0.0011918815749536904
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7687290069027037,
+            "token_probs": {
+              "5": 0.4904315977803747,
+              "3": 0.2883098802606265,
+              "4": 0.16948863506675735,
+              "2": 0.02810397076779136,
+              "1": 0.02366591612444995
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7687290069027037,
+            "token_probs": {
+              "5": 0.4904315977803747,
+              "3": 0.2883098802606265,
+              "4": 0.16948863506675735,
+              "2": 0.02810397076779136,
+              "1": 0.02366591612444995
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7687290069027037,
+            "token_probs": {
+              "5": 0.4904315977803747,
+              "3": 0.2883098802606265,
+              "4": 0.16948863506675735,
+              "2": 0.02810397076779136,
+              "1": 0.02366591612444995
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09646043568288165,
+            "token_probs": {
+              "1": 0.726829232610309,
+              "2": 0.18960473942926764,
+              "3": 0.06450976363283588,
+              "5": 0.010048683053825384,
+              "4": 0.009007581273761887
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09551036241920809,
+            "token_probs": {
+              "1": 0.7298063508514571,
+              "2": 0.18742978321463452,
+              "3": 0.06376977204960813,
+              "5": 0.010089840710081347,
+              "4": 0.008904253174218744
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09551036241920809,
+            "token_probs": {
+              "1": 0.7298063508514571,
+              "2": 0.18742978321463452,
+              "3": 0.06376977204960813,
+              "5": 0.010089840710081347,
+              "4": 0.008904253174218744
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.013487775372451516,
+            "token_probs": {
+              "1": 0.9483919230951203,
+              "2": 0.049483674729322365,
+              "3": 0.0019795965278885325,
+              "5": 7.381676170045348e-05,
+              "4": 7.098888596827344e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.013487775372451516,
+            "token_probs": {
+              "1": 0.9483919230951203,
+              "2": 0.049483674729322365,
+              "3": 0.0019795965278885325,
+              "5": 7.381676170045348e-05,
+              "4": 7.098888596827344e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.013487775372451516,
+            "token_probs": {
+              "1": 0.9483919230951203,
+              "2": 0.049483674729322365,
+              "3": 0.0019795965278885325,
+              "5": 7.381676170045348e-05,
+              "4": 7.098888596827344e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0011918815749536904,
+            "token_probs": {
+              "1": 0.9955952716819941,
+              "2": 0.004132844060612296,
+              "3": 0.00021903271089629262,
+              "5": 3.806217791709005e-05,
+              "4": 1.4789368580506965e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0011918815749536904,
+            "token_probs": {
+              "1": 0.9955952716819941,
+              "2": 0.004132844060612296,
+              "3": 0.00021903271089629262,
+              "5": 3.806217791709005e-05,
+              "4": 1.4789368580506965e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0011918815749536904,
+            "token_probs": {
+              "1": 0.9955952716819941,
+              "2": 0.004132844060612296,
+              "3": 0.00021903271089629262,
+              "5": 3.806217791709005e-05,
+              "4": 1.4789368580506965e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.004011213999400572,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8228652525811828,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.055600144529883065,
+          "Cross-footing arithmetic across rows is correct.": 0.013548832353340262,
+          "The computed total matches the reported Total or Net amount.": 0.004011213999400572
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8240869956934499,
+            "token_probs": {
+              "5": 0.6342807986604567,
+              "3": 0.20272833186451275,
+              "4": 0.11022148220783748,
+              "1": 0.029665709487758166,
+              "2": 0.023103677779434863
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8222543810250492,
+            "token_probs": {
+              "5": 0.6315065505365315,
+              "3": 0.20502017200479952,
+              "4": 0.10973939014249807,
+              "1": 0.030001079799193312,
+              "2": 0.02373280751697743
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8222543810250492,
+            "token_probs": {
+              "5": 0.6315065505365315,
+              "3": 0.20502017200479952,
+              "4": 0.10973939014249807,
+              "1": 0.030001079799193312,
+              "2": 0.02373280751697743
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.055600144529883065,
+            "token_probs": {
+              "1": 0.8287848591221472,
+              "2": 0.13113279519088436,
+              "3": 0.03264153357425984,
+              "4": 0.0037785326707057915,
+              "5": 0.0036622794420027123
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.055600144529883065,
+            "token_probs": {
+              "1": 0.8287848591221472,
+              "2": 0.13113279519088436,
+              "3": 0.03264153357425984,
+              "4": 0.0037785326707057915,
+              "5": 0.0036622794420027123
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.055600144529883065,
+            "token_probs": {
+              "1": 0.8287848591221472,
+              "2": 0.13113279519088436,
+              "3": 0.03264153357425984,
+              "4": 0.0037785326707057915,
+              "5": 0.0036622794420027123
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.01354883235334026,
+            "token_probs": {
+              "1": 0.9478482117961494,
+              "2": 0.050234116944792,
+              "3": 0.001829777139705974,
+              "4": 4.991828825328122e-05,
+              "5": 3.797583109931275e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.01354883235334026,
+            "token_probs": {
+              "1": 0.9478482117961494,
+              "2": 0.050234116944792,
+              "3": 0.001829777139705974,
+              "4": 4.991828825328122e-05,
+              "5": 3.797583109931275e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.01354883235334026,
+            "token_probs": {
+              "1": 0.9478482117961494,
+              "2": 0.050234116944792,
+              "3": 0.001829777139705974,
+              "4": 4.991828825328122e-05,
+              "5": 3.797583109931275e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.004011213999400572,
+            "token_probs": {
+              "1": 0.9850087078887766,
+              "2": 0.014050391654415312,
+              "3": 0.0008705764253542135,
+              "5": 4.233939811686423e-05,
+              "4": 2.7984633337031252e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.004011213999400572,
+            "token_probs": {
+              "1": 0.9850087078887766,
+              "2": 0.014050391654415312,
+              "3": 0.0008705764253542135,
+              "5": 4.233939811686423e-05,
+              "4": 2.7984633337031252e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.004011213999400572,
+            "token_probs": {
+              "1": 0.9850087078887766,
+              "2": 0.014050391654415312,
+              "3": 0.0008705764253542135,
+              "5": 4.233939811686423e-05,
+              "4": 2.7984633337031252e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 2,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.8228652525811828,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.055600144529883065,
+      "Cross-footing arithmetic across rows is correct.": 0.013548832353340262,
+      "The computed total matches the reported Total or Net amount.": 0.004011213999400572
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "FIN-003",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.36351895376191834,
+    "candidates": [
+      "Line Items:\n- Product Sales: 50,000\n- Service Revenue: 20,000\n- Less: Returns and Allowances: -5,000\n- Net Revenue: 65,000\n\nCross-footing:\n50,000 + 20,000 - 5,000 = 65,000\n\nComputed Net Revenue: 65,000\nReported Net Revenue: 65,000\n\nMATCH",
+      "Line Items:\n- Product Sales: 50,000\n- Service Revenue: 20,000\n- Less: Returns and Allowances: 5,000\n- Net Revenue: 65,000\n\nCross-Footing:\n(50,000 + 20,000) - 5,000 = 65,000\n\nComputed Net Revenue: 65,000\n\nReported Net Revenue: 65,000\n\nMATCH",
+      "Line Items:\n- Product Sales: 50,000\n- Service Revenue: 20,000\n- Less: Returns and Allowances: -5,000\n- Net Revenue: 65,000\n\nCross-footing Calculation:\n50,000 + 20,000 - 5,000 = 65,000\n\nThe computed sum matches the reported Net Revenue.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.36351895376191834,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8423638608643526,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.36351895376191834,
+          "Cross-footing arithmetic across rows is correct.": 0.9984457514629165,
+          "The computed total matches the reported Total or Net amount.": 0.9996809113914352
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8423638608643527,
+            "token_probs": {
+              "5": 0.5014776997540658,
+              "4": 0.38449628973785954,
+              "3": 0.0972158806912269,
+              "2": 0.015624013845115001,
+              "1": 0.0011861159717327502
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8423638608643527,
+            "token_probs": {
+              "5": 0.5014776997540658,
+              "4": 0.38449628973785954,
+              "3": 0.0972158806912269,
+              "2": 0.015624013845115001,
+              "1": 0.0011861159717327502
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.8423638608643527,
+            "token_probs": {
+              "4": 0.38449628973785954,
+              "5": 0.5014776997540658,
+              "3": 0.0972158806912269,
+              "2": 0.015624013845115001,
+              "1": 0.0011861159717327502
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3639104498766811,
+            "token_probs": {
+              "2": 0.28074989458665894,
+              "1": 0.28966185289585333,
+              "3": 0.23274983753841821,
+              "5": 0.11887698490602057,
+              "4": 0.0779614300730489
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.3639104498766811,
+            "token_probs": {
+              "2": 0.28074989458665894,
+              "1": 0.28966185289585333,
+              "3": 0.23274983753841821,
+              "5": 0.11887698490602057,
+              "4": 0.0779614300730489
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.36273596153239296,
+            "token_probs": {
+              "1": 0.2901966902783338,
+              "2": 0.2812682767527993,
+              "3": 0.23317959144849398,
+              "5": 0.11725006191866556,
+              "4": 0.07810537960170738
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9984457514629164,
+            "token_probs": {
+              "5": 0.9958500707494969,
+              "4": 0.0021113908700767614,
+              "3": 0.0020147032426937298,
+              "2": 1.914375805954682e-05,
+              "1": 4.691379673258426e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9984457514629164,
+            "token_probs": {
+              "5": 0.9958500707494969,
+              "4": 0.0021113908700767614,
+              "3": 0.0020147032426937298,
+              "2": 1.914375805954682e-05,
+              "1": 4.691379673258426e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9984457514629164,
+            "token_probs": {
+              "5": 0.9958500707494969,
+              "4": 0.0021113908700767614,
+              "3": 0.0020147032426937298,
+              "2": 1.914375805954682e-05,
+              "1": 4.691379673258426e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9996809113914351,
+            "token_probs": {
+              "5": 0.9991501852601019,
+              "4": 0.00044403805700292897,
+              "3": 0.0003918622099347668,
+              "2": 7.065934454622515e-06,
+              "1": 6.848538506051623e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9996809113914351,
+            "token_probs": {
+              "5": 0.9991501852601019,
+              "4": 0.00044403805700292897,
+              "3": 0.0003918622099347668,
+              "2": 7.065934454622515e-06,
+              "1": 6.848538506051623e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9996809113914351,
+            "token_probs": {
+              "5": 0.9991501852601019,
+              "4": 0.00044403805700292897,
+              "3": 0.0003918622099347668,
+              "2": 7.065934454622515e-06,
+              "1": 6.848538506051623e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.12348114880290144,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.9999988520762509,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.12348114880290144,
+          "Cross-footing arithmetic across rows is correct.": 0.9998667465302251,
+          "The computed total matches the reported Total or Net amount.": 0.9999976354743975
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999988042232766,
+            "token_probs": {
+              "5": 0.9999966282338878,
+              "4": 2.123375765650708e-06,
+              "3": 1.1365611456048025e-06,
+              "2": 6.070796712198671e-08,
+              "1": 5.112123371695747e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999988760027382,
+            "token_probs": {
+              "5": 0.9999968164540034,
+              "4": 2.026140639987056e-06,
+              "3": 1.051147916678882e-06,
+              "2": 5.747718577645703e-08,
+              "1": 4.878025400674306e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999988760027382,
+            "token_probs": {
+              "5": 0.9999968164540034,
+              "4": 2.026140639987056e-06,
+              "3": 1.051147916678882e-06,
+              "2": 5.747718577645703e-08,
+              "1": 4.878025400674306e-08
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.12348114880290144,
+            "token_probs": {
+              "1": 0.5567954185572435,
+              "2": 0.3948270736517603,
+              "3": 0.046424293118912933,
+              "4": 0.001563923366313557,
+              "5": 0.0003892913057697262
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.12348114880290144,
+            "token_probs": {
+              "1": 0.5567954185572435,
+              "2": 0.3948270736517603,
+              "3": 0.046424293118912933,
+              "4": 0.001563923366313557,
+              "5": 0.0003892913057697262
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.12348114880290144,
+            "token_probs": {
+              "1": 0.5567954185572435,
+              "2": 0.3948270736517603,
+              "3": 0.046424293118912933,
+              "4": 0.001563923366313557,
+              "5": 0.0003892913057697262
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9998667465302251,
+            "token_probs": {
+              "5": 0.9996645668780623,
+              "3": 0.00019408570596330472,
+              "4": 0.00013979468980094474,
+              "2": 1.1631273220737174e-06,
+              "1": 3.895988514747516e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9998667465302251,
+            "token_probs": {
+              "5": 0.9996645668780623,
+              "3": 0.00019408570596330472,
+              "4": 0.00013979468980094474,
+              "2": 1.1631273220737174e-06,
+              "1": 3.895988514747516e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9998667465302251,
+            "token_probs": {
+              "5": 0.9996645668780623,
+              "3": 0.00019408570596330472,
+              "4": 0.00013979468980094474,
+              "2": 1.1631273220737174e-06,
+              "1": 3.895988514747516e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999976354743974,
+            "token_probs": {
+              "5": 0.9999943914535199,
+              "3": 3.1875570780207563e-06,
+              "4": 2.156809005561227e-06,
+              "1": 1.336380593805878e-07,
+              "2": 1.3054233706931436e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999976354743974,
+            "token_probs": {
+              "5": 0.9999943914535199,
+              "3": 3.1875570780207563e-06,
+              "4": 2.156809005561227e-06,
+              "1": 1.336380593805878e-07,
+              "2": 1.3054233706931436e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999976354743974,
+            "token_probs": {
+              "5": 0.9999943914535199,
+              "3": 3.1875570780207563e-06,
+              "4": 2.156809005561227e-06,
+              "1": 1.336380593805878e-07,
+              "2": 1.3054233706931436e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.3290860862313,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8212680079890612,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.3290860862313,
+          "Cross-footing arithmetic across rows is correct.": 0.9948019748383504,
+          "The computed total matches the reported Total or Net amount.": 0.9959137009156698
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.821278000750963,
+            "token_probs": {
+              "5": 0.44642625210913706,
+              "4": 0.4064757281374246,
+              "3": 0.13404147639998057,
+              "2": 0.011896857355068702,
+              "1": 0.0011596859983889196
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8212630116081102,
+            "token_probs": {
+              "5": 0.4464181111879643,
+              "4": 0.40646831574434567,
+              "3": 0.13403900808398808,
+              "2": 0.011896638279570146,
+              "1": 0.0011779267041318068
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8212630116081102,
+            "token_probs": {
+              "5": 0.4464181111879643,
+              "4": 0.40646831574434567,
+              "3": 0.13403900808398808,
+              "2": 0.011896638279570146,
+              "1": 0.0011779267041318068
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.3290860862313,
+            "token_probs": {
+              "3": 0.2495360226504266,
+              "1": 0.31055259780043165,
+              "2": 0.291737167064385,
+              "5": 0.08101249510569145,
+              "4": 0.06716171737906539
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.3290860862313,
+            "token_probs": {
+              "3": 0.2495360226504266,
+              "1": 0.31055259780043165,
+              "2": 0.291737167064385,
+              "5": 0.08101249510569145,
+              "4": 0.06716171737906539
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.3290860862313,
+            "token_probs": {
+              "1": 0.31055259780043165,
+              "2": 0.291737167064385,
+              "3": 0.2495360226504266,
+              "5": 0.08101249510569145,
+              "4": 0.06716171737906539
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9948019748383504,
+            "token_probs": {
+              "5": 0.9826382868017042,
+              "4": 0.014016584302863956,
+              "3": 0.0032776156484459005,
+              "2": 4.976794110122306e-05,
+              "1": 1.7745305884677647e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9948019748383504,
+            "token_probs": {
+              "5": 0.9826382868017042,
+              "4": 0.014016584302863956,
+              "3": 0.0032776156484459005,
+              "2": 4.976794110122306e-05,
+              "1": 1.7745305884677647e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9948019748383504,
+            "token_probs": {
+              "5": 0.9826382868017042,
+              "4": 0.014016584302863956,
+              "3": 0.0032776156484459005,
+              "2": 4.976794110122306e-05,
+              "1": 1.7745305884677647e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9959137009156698,
+            "token_probs": {
+              "5": 0.9877849522697638,
+              "4": 0.00828308239467432,
+              "3": 0.003792271458585017,
+              "2": 8.120448243067603e-05,
+              "1": 5.8489394546082175e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9959137009156698,
+            "token_probs": {
+              "5": 0.9877849522697638,
+              "4": 0.00828308239467432,
+              "3": 0.003792271458585017,
+              "2": 8.120448243067603e-05,
+              "1": 5.8489394546082175e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9959137009156698,
+            "token_probs": {
+              "5": 0.9877849522697638,
+              "4": 0.00828308239467432,
+              "3": 0.003792271458585017,
+              "2": 8.120448243067603e-05,
+              "1": 5.8489394546082175e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.8423638608643526,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.36351895376191834,
+      "Cross-footing arithmetic across rows is correct.": 0.9984457514629165,
+      "The computed total matches the reported Total or Net amount.": 0.9996809113914352
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "FIN-004",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.0009716291400224795,
+    "candidates": [
+      "Line Items:\n- Product Sales: 50,000\n- Service Revenue: 20,000\n- Less: Returns and Allowances: -5,000\n- Net Revenue: 75,000\n\nCross-footing:\nProduct Sales + Service Revenue - Returns and Allowances = 50,000 + 20,000 - 5,000 = 65,000\n\nComputed Net Revenue: 65,000\nReported Net Revenue: 75,000\n\nMISMATCH",
+      "Line Items:\n- Product Sales: 50,000\n- Service Revenue: 20,000\n- Less: Returns and Allowances: -5,000\n- Net Revenue: 75,000\n\nCross-Footing Calculation:\n50,000 + 20,000 - 5,000 = 65,000\n\nThe computed Net Revenue is 65,000, but the reported Net Revenue is 75,000.\n\nMISMATCH",
+      "Line Items:\n- Product Sales: 50,000\n- Service Revenue: 20,000\n- Less: Returns and Allowances: 5,000\n- Net Revenue: 75,000\n\nCross-footing Calculation:\n(50,000 + 20,000) - 5,000 = 65,000\n\nThe reported Net Revenue is 75,000, but the computed sum is 65,000.\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.0009716291400224795,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.3560107314445446,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.07853375224384,
+          "Cross-footing arithmetic across rows is correct.": 0.006984904591530023,
+          "The computed total matches the reported Total or Net amount.": 0.0009716291400224795
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3560107314445446,
+            "token_probs": {
+              "2": 0.4997717156000714,
+              "3": 0.3176742115849411,
+              "4": 0.09390431757845999,
+              "1": 0.08684729666831632,
+              "5": 0.0018024585682112344
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.3560107314445446,
+            "token_probs": {
+              "2": 0.4997717156000714,
+              "3": 0.3176742115849411,
+              "4": 0.09390431757845999,
+              "1": 0.08684729666831632,
+              "5": 0.0018024585682112344
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.3560107314445446,
+            "token_probs": {
+              "2": 0.4997717156000714,
+              "3": 0.3176742115849411,
+              "4": 0.09390431757845999,
+              "1": 0.08684729666831632,
+              "5": 0.0018024585682112344
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.07853375224384,
+            "token_probs": {
+              "1": 0.7146344124310744,
+              "2": 0.2588234245862239,
+              "3": 0.024838529857727325,
+              "4": 0.001180007826216311,
+              "5": 0.0005236252987581103
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.07853375224384,
+            "token_probs": {
+              "1": 0.7146344124310744,
+              "2": 0.2588234245862239,
+              "3": 0.024838529857727325,
+              "4": 0.001180007826216311,
+              "5": 0.0005236252987581103
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.07853375224384,
+            "token_probs": {
+              "1": 0.7146344124310744,
+              "2": 0.2588234245862239,
+              "3": 0.024838529857727325,
+              "4": 0.001180007826216311,
+              "5": 0.0005236252987581103
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.006984904591530023,
+            "token_probs": {
+              "1": 0.9724568164797159,
+              "2": 0.027158788001686057,
+              "3": 0.0003754802811679796,
+              "4": 5.7911476214814385e-06,
+              "5": 3.124089808408083e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.006984904591530023,
+            "token_probs": {
+              "1": 0.9724568164797159,
+              "2": 0.027158788001686057,
+              "3": 0.0003754802811679796,
+              "4": 5.7911476214814385e-06,
+              "5": 3.124089808408083e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.006984904591530023,
+            "token_probs": {
+              "1": 0.9724568164797159,
+              "2": 0.027158788001686057,
+              "3": 0.0003754802811679796,
+              "4": 5.7911476214814385e-06,
+              "5": 3.124089808408083e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0009716291400224795,
+            "token_probs": {
+              "1": 0.9962087554551535,
+              "2": 0.0037069401267769493,
+              "3": 7.693512455422159e-05,
+              "4": 3.7709898567241188e-06,
+              "5": 3.5983036585883485e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0009716291400224795,
+            "token_probs": {
+              "1": 0.9962087554551535,
+              "2": 0.0037069401267769493,
+              "3": 7.693512455422159e-05,
+              "4": 3.7709898567241188e-06,
+              "5": 3.5983036585883485e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0009716291400224795,
+            "token_probs": {
+              "1": 0.9962087554551535,
+              "2": 0.0037069401267769493,
+              "3": 7.693512455422159e-05,
+              "4": 3.7709898567241188e-06,
+              "5": 3.5983036585883485e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.0006959572023749467,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.3463403354315993,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.058289435402026336,
+          "Cross-footing arithmetic across rows is correct.": 0.011829212145367656,
+          "The computed total matches the reported Total or Net amount.": 0.0006959572023749467
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.34514971458936905,
+            "token_probs": {
+              "2": 0.40315806034731516,
+              "3": 0.2949567203051181,
+              "1": 0.17612670217318074,
+              "4": 0.1155067112976191,
+              "5": 0.010251805876766868
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.3469356458527144,
+            "token_probs": {
+              "3": 0.2951781664891395,
+              "2": 0.40346071736347155,
+              "1": 0.17352629224682403,
+              "4": 0.11741376253315274,
+              "5": 0.010421061367412226
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.3469356458527144,
+            "token_probs": {
+              "2": 0.40346071736347155,
+              "3": 0.2951781664891395,
+              "1": 0.17352629224682403,
+              "4": 0.11741376253315274,
+              "5": 0.010421061367412226
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.058289435402026336,
+            "token_probs": {
+              "1": 0.790568468326929,
+              "2": 0.1877764673499665,
+              "3": 0.020103167126925888,
+              "4": 0.0010326487804267078,
+              "5": 0.0005192484157517293
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.058289435402026336,
+            "token_probs": {
+              "1": 0.790568468326929,
+              "2": 0.1877764673499665,
+              "3": 0.020103167126925888,
+              "4": 0.0010326487804267078,
+              "5": 0.0005192484157517293
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.058289435402026336,
+            "token_probs": {
+              "1": 0.790568468326929,
+              "2": 0.1877764673499665,
+              "3": 0.020103167126925888,
+              "4": 0.0010326487804267078,
+              "5": 0.0005192484157517293
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.011829212145367656,
+            "token_probs": {
+              "1": 0.953347571308509,
+              "2": 0.046004054382118346,
+              "3": 0.0006360230535026986,
+              "4": 8.65693113325428e-06,
+              "5": 3.6943247367800147e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.011829212145367656,
+            "token_probs": {
+              "1": 0.953347571308509,
+              "2": 0.046004054382118346,
+              "3": 0.0006360230535026986,
+              "4": 8.65693113325428e-06,
+              "5": 3.6943247367800147e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.011829212145367656,
+            "token_probs": {
+              "1": 0.953347571308509,
+              "2": 0.046004054382118346,
+              "3": 0.0006360230535026986,
+              "4": 8.65693113325428e-06,
+              "5": 3.6943247367800147e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0006959572023749467,
+            "token_probs": {
+              "1": 0.9973172903810558,
+              "2": 0.002590741309875082,
+              "3": 8.592280988846861e-05,
+              "5": 3.105382306116269e-06,
+              "4": 2.9401168744344072e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0006959572023749467,
+            "token_probs": {
+              "1": 0.9973172903810558,
+              "2": 0.002590741309875082,
+              "3": 8.592280988846861e-05,
+              "5": 3.105382306116269e-06,
+              "4": 2.9401168744344072e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0006959572023749467,
+            "token_probs": {
+              "1": 0.9973172903810558,
+              "2": 0.002590741309875082,
+              "3": 8.592280988846861e-05,
+              "5": 3.105382306116269e-06,
+              "4": 2.9401168744344072e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.0002611501366385117,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.47692629905875167,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.01785148154532211,
+          "Cross-footing arithmetic across rows is correct.": 0.0020360922130284597,
+          "The computed total matches the reported Total or Net amount.": 0.0002611501366385117
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.4785087498628322,
+            "token_probs": {
+              "3": 0.1939213870669933,
+              "4": 0.286597231526373,
+              "1": 0.2529211691113444,
+              "5": 0.13328010614764463,
+              "2": 0.13328010614764463
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.4785087498628322,
+            "token_probs": {
+              "4": 0.286597231526373,
+              "1": 0.2529211691113444,
+              "3": 0.1939213870669933,
+              "5": 0.13328010614764463,
+              "2": 0.13328010614764463
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.4737613974505906,
+            "token_probs": {
+              "1": 0.25350222139258405,
+              "4": 0.28280216395437313,
+              "3": 0.20053676286672079,
+              "2": 0.13568994497982895,
+              "5": 0.12746890680649314
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.01785148154532211,
+            "token_probs": {
+              "1": 0.9332493916180824,
+              "2": 0.06252381228863088,
+              "3": 0.003935044703867557,
+              "4": 0.00015498107275428534,
+              "5": 0.00013677031666489467
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.01785148154532211,
+            "token_probs": {
+              "1": 0.9332493916180824,
+              "2": 0.06252381228863088,
+              "3": 0.003935044703867557,
+              "4": 0.00015498107275428534,
+              "5": 0.00013677031666489467
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.01785148154532211,
+            "token_probs": {
+              "1": 0.9332493916180824,
+              "2": 0.06252381228863088,
+              "3": 0.003935044703867557,
+              "4": 0.00015498107275428534,
+              "5": 0.00013677031666489467
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0020360922130284597,
+            "token_probs": {
+              "1": 0.9919626181789809,
+              "2": 0.007937200387126284,
+              "3": 9.533913902371081e-05,
+              "4": 2.8789925362527236e-06,
+              "5": 1.963302332843588e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0020360922130284597,
+            "token_probs": {
+              "1": 0.9919626181789809,
+              "2": 0.007937200387126284,
+              "3": 9.533913902371081e-05,
+              "4": 2.8789925362527236e-06,
+              "5": 1.963302332843588e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0020360922130284597,
+            "token_probs": {
+              "1": 0.9919626181789809,
+              "2": 0.007937200387126284,
+              "3": 9.533913902371081e-05,
+              "4": 2.8789925362527236e-06,
+              "5": 1.963302332843588e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00025843324583861815,
+            "token_probs": {
+              "1": 0.9990019168471295,
+              "2": 0.0009697242673001648,
+              "3": 2.3900198648901837e-05,
+              "5": 2.8322579920571447e-06,
+              "4": 1.6264289294251648e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0002625085820384585,
+            "token_probs": {
+              "1": 0.9989862022681548,
+              "2": 0.0009849797403282817,
+              "3": 2.4276202502241673e-05,
+              "5": 2.8768157773002796e-06,
+              "4": 1.6649732372892625e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0002625085820384585,
+            "token_probs": {
+              "1": 0.9989862022681548,
+              "2": 0.0009849797403282817,
+              "3": 2.4276202502241673e-05,
+              "5": 2.8768157773002796e-06,
+              "4": 1.6649732372892625e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.3560107314445446,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.07853375224384,
+      "Cross-footing arithmetic across rows is correct.": 0.006984904591530023,
+      "The computed total matches the reported Total or Net amount.": 0.0009716291400224795
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "FIN-005",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.48866819150267277,
+    "candidates": [
+      "Line Items:\n- Accounts Payable: 8,000\n- Short Term Debt: 2,000\n- Total Liabilities: 10,000\n\nCross-Footing:\nAccounts Payable + Short Term Debt = 8,000 + 2,000 = 10,000\n\nComputed Total Liabilities: 10,000\n\nReported Total Liabilities: 10,000\n\nMATCH",
+      "Accounts Payable: 8,000  \nShort Term Debt: 2,000  \nTotal Liabilities: 10,000  \n\nComputed Total Liabilities = 8,000 + 2,000 = 10,000\n\nMATCH",
+      "Line Items:\n- Accounts Payable: 8,000\n- Short Term Debt: 2,000\n- Total Liabilities: 10,000\n\nCross-footing:\nAccounts Payable + Short Term Debt = 8,000 + 2,000 = 10,000\n\nComputed sum (10,000) matches the reported Total Liabilities (10,000).\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.4032232252944248,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.9999965113298263,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.4032232252944248,
+          "Cross-footing arithmetic across rows is correct.": 0.9999974131236248,
+          "The computed total matches the reported Total or Net amount.": 0.9999987985712863
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999965113298263,
+            "token_probs": {
+              "5": 0.9999915860339053,
+              "3": 5.173902107587338e-06,
+              "4": 3.089478058454039e-06,
+              "2": 8.494529342337126e-08,
+              "1": 6.564063515414485e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999965113298263,
+            "token_probs": {
+              "5": 0.9999915860339053,
+              "3": 5.173902107587338e-06,
+              "4": 3.089478058454039e-06,
+              "2": 8.494529342337126e-08,
+              "1": 6.564063515414485e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999965113298263,
+            "token_probs": {
+              "5": 0.9999915860339053,
+              "3": 5.173902107587338e-06,
+              "4": 3.089478058454039e-06,
+              "2": 8.494529342337126e-08,
+              "1": 6.564063515414485e-08
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.4032232252944248,
+            "token_probs": {
+              "1": 0.4178054737559787,
+              "5": 0.2574024699317925,
+              "3": 0.1661915254103616,
+              "2": 0.1124508110378977,
+              "4": 0.04614971986396936
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.4032232252944248,
+            "token_probs": {
+              "1": 0.4178054737559787,
+              "5": 0.2574024699317925,
+              "3": 0.1661915254103616,
+              "2": 0.1124508110378977,
+              "4": 0.04614971986396936
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.4032232252944248,
+            "token_probs": {
+              "1": 0.4178054737559787,
+              "5": 0.2574024699317925,
+              "3": 0.1661915254103616,
+              "2": 0.1124508110378977,
+              "4": 0.04614971986396936
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999974131236248,
+            "token_probs": {
+              "5": 0.9999924463734133,
+              "4": 4.936977219645051e-06,
+              "3": 2.48246804576071e-06,
+              "2": 9.113309533132918e-08,
+              "1": 4.304822608227822e-08
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999974131236248,
+            "token_probs": {
+              "5": 0.9999924463734133,
+              "4": 4.936977219645051e-06,
+              "3": 2.48246804576071e-06,
+              "2": 9.113309533132918e-08,
+              "1": 4.304822608227822e-08
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999974131236248,
+            "token_probs": {
+              "5": 0.9999924463734133,
+              "4": 4.936977219645051e-06,
+              "3": 2.48246804576071e-06,
+              "2": 9.113309533132918e-08,
+              "1": 4.304822608227822e-08
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999987985712863,
+            "token_probs": {
+              "5": 0.9999968481430959,
+              "4": 1.6797287945920947e-06,
+              "3": 1.3497000041302637e-06,
+              "2": 6.312636942677295e-08,
+              "1": 5.930173604749973e-08
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999987985712863,
+            "token_probs": {
+              "5": 0.9999968481430959,
+              "4": 1.6797287945920947e-06,
+              "3": 1.3497000041302637e-06,
+              "2": 6.312636942677295e-08,
+              "1": 5.930173604749973e-08
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999987985712863,
+            "token_probs": {
+              "5": 0.9999968481430959,
+              "4": 1.6797287945920947e-06,
+              "3": 1.3497000041302637e-06,
+              "2": 6.312636942677295e-08,
+              "1": 5.930173604749973e-08
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.48866819150267277,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.999991601972351,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.48866819150267277,
+          "Cross-footing arithmetic across rows is correct.": 0.9999853983354573,
+          "The computed total matches the reported Total or Net amount.": 0.9999942919035654
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999912519428656,
+            "token_probs": {
+              "5": 0.9999744137919617,
+              "4": 1.6701267383112147e-05,
+              "3": 8.530172702208321e-06,
+              "2": 1.8845606197174358e-07,
+              "1": 1.6631189096335427e-07
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999917769870937,
+            "token_probs": {
+              "5": 0.9999759589806523,
+              "4": 1.5689416050116832e-05,
+              "3": 8.013369610477843e-06,
+              "2": 1.7703839448921608e-07,
+              "1": 1.6119529254451715e-07
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999917769870937,
+            "token_probs": {
+              "5": 0.9999759589806523,
+              "4": 1.5689416050116832e-05,
+              "3": 8.013369610477843e-06,
+              "2": 1.7703839448921608e-07,
+              "1": 1.6119529254451715e-07
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.48777922174725796,
+            "token_probs": {
+              "5": 0.3429131543698112,
+              "1": 0.35379838636577476,
+              "3": 0.15699708226083914,
+              "2": 0.08670201301130769,
+              "4": 0.05958936399226715
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.4904461310135023,
+            "token_probs": {
+              "1": 0.35109361368974035,
+              "5": 0.3456504117329027,
+              "3": 0.1557968466614681,
+              "2": 0.08739409997410212,
+              "4": 0.06006502794178677
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.48777922174725796,
+            "token_probs": {
+              "5": 0.3429131543698112,
+              "1": 0.35379838636577476,
+              "3": 0.15699708226083914,
+              "2": 0.08670201301130769,
+              "4": 0.05958936399226715
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999853983354574,
+            "token_probs": {
+              "5": 0.9999583835535767,
+              "4": 2.5465983711748084e-05,
+              "3": 1.5689137431416516e-05,
+              "2": 2.8290152489674446e-07,
+              "1": 1.784237552523508e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999853983354574,
+            "token_probs": {
+              "5": 0.9999583835535767,
+              "4": 2.5465983711748084e-05,
+              "3": 1.5689137431416516e-05,
+              "2": 2.8290152489674446e-07,
+              "1": 1.784237552523508e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999853983354574,
+            "token_probs": {
+              "5": 0.9999583835535767,
+              "4": 2.5465983711748084e-05,
+              "3": 1.5689137431416516e-05,
+              "2": 2.8290152489674446e-07,
+              "1": 1.784237552523508e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999942919035654,
+            "token_probs": {
+              "5": 0.9999863286357875,
+              "3": 7.411234107949028e-06,
+              "4": 5.5942930042916e-06,
+              "1": 4.1811321732920523e-07,
+              "2": 2.477238829509893e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999942919035654,
+            "token_probs": {
+              "5": 0.9999863286357875,
+              "3": 7.411234107949028e-06,
+              "4": 5.5942930042916e-06,
+              "1": 4.1811321732920523e-07,
+              "2": 2.477238829509893e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999942919035654,
+            "token_probs": {
+              "5": 0.9999863286357875,
+              "3": 7.411234107949028e-06,
+              "4": 5.5942930042916e-06,
+              "1": 4.1811321732920523e-07,
+              "2": 2.477238829509893e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.14285368196235645,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.9999965253021941,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.14285368196235645,
+          "Cross-footing arithmetic across rows is correct.": 0.9999922142045529,
+          "The computed total matches the reported Total or Net amount.": 0.999995741368603
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999964252186643,
+            "token_probs": {
+              "5": 0.9999914513929071,
+              "3": 5.255380262194225e-06,
+              "4": 3.0894786768697503e-06,
+              "2": 1.161064732160408e-07,
+              "1": 8.764168044908403e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999965753439588,
+            "token_probs": {
+              "5": 0.9999917942493542,
+              "3": 5.014720431935579e-06,
+              "4": 2.9944263384934184e-06,
+              "2": 1.116585386689345e-07,
+              "1": 8.494533674256776e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999965753439588,
+            "token_probs": {
+              "5": 0.9999917942493542,
+              "3": 5.014720431935579e-06,
+              "4": 2.9944263384934184e-06,
+              "2": 1.116585386689345e-07,
+              "1": 8.494533674256776e-08
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.14285368196235645,
+            "token_probs": {
+              "1": 0.722370747321229,
+              "2": 0.11077913210076659,
+              "3": 0.09475441300556241,
+              "5": 0.054839647020208826,
+              "4": 0.017256060552233044
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.14285368196235645,
+            "token_probs": {
+              "1": 0.722370747321229,
+              "2": 0.11077913210076659,
+              "3": 0.09475441300556241,
+              "5": 0.054839647020208826,
+              "4": 0.017256060552233044
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.14285368196235645,
+            "token_probs": {
+              "1": 0.722370747321229,
+              "2": 0.11077913210076659,
+              "3": 0.09475441300556241,
+              "5": 0.054839647020208826,
+              "4": 0.017256060552233044
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999922142045529,
+            "token_probs": {
+              "5": 0.9999781935284086,
+              "4": 1.3007008662592014e-05,
+              "3": 8.397955976237361e-06,
+              "2": 2.657666369586852e-07,
+              "1": 1.3574031597356784e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999922142045529,
+            "token_probs": {
+              "5": 0.9999781935284086,
+              "4": 1.3007008662592014e-05,
+              "3": 8.397955976237361e-06,
+              "2": 2.657666369586852e-07,
+              "1": 1.3574031597356784e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999922142045529,
+            "token_probs": {
+              "5": 0.9999781935284086,
+              "4": 1.3007008662592014e-05,
+              "3": 8.397955976237361e-06,
+              "2": 2.657666369586852e-07,
+              "1": 1.3574031597356784e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999957201472244,
+            "token_probs": {
+              "5": 0.9999893834314606,
+              "3": 5.5075804785383895e-06,
+              "4": 4.71088322708739e-06,
+              "2": 1.9905241681184638e-07,
+              "1": 1.9905241681184638e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999957838113602,
+            "token_probs": {
+              "5": 0.9999895449543391,
+              "3": 5.422192213534783e-06,
+              "4": 4.637846773609667e-06,
+              "2": 1.9750333694068156e-07,
+              "1": 1.9750333694068156e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999957201472244,
+            "token_probs": {
+              "5": 0.9999893834314606,
+              "3": 5.5075804785383895e-06,
+              "4": 4.71088322708739e-06,
+              "2": 1.9905241681184638e-07,
+              "1": 1.9905241681184638e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.999991601972351,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.48866819150267277,
+      "Cross-footing arithmetic across rows is correct.": 0.9999853983354573,
+      "The computed total matches the reported Total or Net amount.": 0.9999942919035654
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "FIN-006",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.001225334932493866,
+    "candidates": [
+      "Cash: 100,000  \nAccounts Receivable: 50,000  \nLess: Allowance for Doubtful Accounts: (10,000)  \n\nComputed Total Assets: 100,000 + 50,000 - 10,000 = 140,000  \nReported Total Assets: 160,000  \n\nMISMATCH",
+      "Cash: 100,000  \nAccounts Receivable: 50,000  \nLess: Allowance for Doubtful Accounts: -10,000  \nComputed Total Assets: 140,000  \n\nMATCH",
+      "Cash: 100,000  \nAccounts Receivable: 50,000  \nLess: Allowance for Doubtful Accounts: -10,000  \nComputed Total Assets: 140,000  \n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.001225334932493866,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.5965577049402008,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.17353388843360615,
+          "Cross-footing arithmetic across rows is correct.": 0.043991739766572,
+          "The computed total matches the reported Total or Net amount.": 0.001225334932493866
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.5965577049402008,
+            "token_probs": {
+              "3": 0.33229905890470696,
+              "4": 0.39461489631386587,
+              "2": 0.1569669609338998,
+              "5": 0.09520526301897296,
+              "1": 0.020913820828554586
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.5965577049402008,
+            "token_probs": {
+              "3": 0.33229905890470696,
+              "4": 0.39461489631386587,
+              "2": 0.1569669609338998,
+              "5": 0.09520526301897296,
+              "1": 0.020913820828554586
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.5965577049402008,
+            "token_probs": {
+              "4": 0.39461489631386587,
+              "3": 0.33229905890470696,
+              "2": 0.1569669609338998,
+              "5": 0.09520526301897296,
+              "1": 0.020913820828554586
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.17353388843360615,
+            "token_probs": {
+              "1": 0.486120242665021,
+              "2": 0.3727213189396726,
+              "3": 0.11367356625691324,
+              "4": 0.01587238627264663,
+              "5": 0.011612485865746406
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.17353388843360615,
+            "token_probs": {
+              "2": 0.3727213189396726,
+              "1": 0.486120242665021,
+              "3": 0.11367356625691324,
+              "4": 0.01587238627264663,
+              "5": 0.011612485865746406
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.17353388843360615,
+            "token_probs": {
+              "2": 0.3727213189396726,
+              "1": 0.486120242665021,
+              "3": 0.11367356625691324,
+              "4": 0.01587238627264663,
+              "5": 0.011612485865746406
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.043991739766572,
+            "token_probs": {
+              "1": 0.8315331703903235,
+              "2": 0.16120006523758246,
+              "3": 0.0070826365664326055,
+              "4": 0.00013489052680522057,
+              "5": 4.923727885617602e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.043991739766572,
+            "token_probs": {
+              "1": 0.8315331703903235,
+              "2": 0.16120006523758246,
+              "3": 0.0070826365664326055,
+              "4": 0.00013489052680522057,
+              "5": 4.923727885617602e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.043991739766572,
+            "token_probs": {
+              "1": 0.8315331703903235,
+              "2": 0.16120006523758246,
+              "3": 0.0070826365664326055,
+              "4": 0.00013489052680522057,
+              "5": 4.923727885617602e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001225334932493866,
+            "token_probs": {
+              "1": 0.9952873808317941,
+              "2": 0.004537638166005632,
+              "3": 0.0001652833793014018,
+              "4": 5.655686227887339e-06,
+              "5": 4.041936670841637e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001225334932493866,
+            "token_probs": {
+              "1": 0.9952873808317941,
+              "2": 0.004537638166005632,
+              "3": 0.0001652833793014018,
+              "4": 5.655686227887339e-06,
+              "5": 4.041936670841637e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.001225334932493866,
+            "token_probs": {
+              "1": 0.9952873808317941,
+              "2": 0.004537638166005632,
+              "3": 0.0001652833793014018,
+              "4": 5.655686227887339e-06,
+              "5": 4.041936670841637e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.031051881184087027,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.27992516928142047,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.2851131061616711,
+          "Cross-footing arithmetic across rows is correct.": 0.04977781948341173,
+          "The computed total matches the reported Total or Net amount.": 0.031051881184087027
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.280519266974787,
+            "token_probs": {
+              "2": 0.6879592309521486,
+              "3": 0.20020755007664404,
+              "1": 0.1006706783267351,
+              "4": 0.01094742578417758,
+              "5": 0.0002151148602946493
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.27962812043473717,
+            "token_probs": {
+              "2": 0.6857654531451345,
+              "3": 0.19956912433803312,
+              "1": 0.10353509778210288,
+              "4": 0.010912519021170443,
+              "5": 0.00021780571355919224
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.27962812043473717,
+            "token_probs": {
+              "2": 0.6857654531451345,
+              "3": 0.19956912433803312,
+              "1": 0.10353509778210288,
+              "4": 0.010912519021170443,
+              "5": 0.00021780571355919224
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2851131061616711,
+            "token_probs": {
+              "2": 0.4752668704537989,
+              "3": 0.2543920088439045,
+              "1": 0.2210196074765346,
+              "4": 0.04088451639797227,
+              "5": 0.008436996827789943
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2851131061616711,
+            "token_probs": {
+              "2": 0.4752668704537989,
+              "3": 0.2543920088439045,
+              "1": 0.2210196074765346,
+              "4": 0.04088451639797227,
+              "5": 0.008436996827789943
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2851131061616711,
+            "token_probs": {
+              "2": 0.4752668704537989,
+              "3": 0.2543920088439045,
+              "1": 0.2210196074765346,
+              "4": 0.04088451639797227,
+              "5": 0.008436996827789943
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04977781948341173,
+            "token_probs": {
+              "1": 0.8088584151082348,
+              "2": 0.18332285982744487,
+              "3": 0.007685794389650172,
+              "4": 0.00011489337177884823,
+              "5": 1.803730289129227e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04977781948341173,
+            "token_probs": {
+              "1": 0.8088584151082348,
+              "2": 0.18332285982744487,
+              "3": 0.007685794389650172,
+              "4": 0.00011489337177884823,
+              "5": 1.803730289129227e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04977781948341173,
+            "token_probs": {
+              "1": 0.8088584151082348,
+              "2": 0.18332285982744487,
+              "3": 0.007685794389650172,
+              "4": 0.00011489337177884823,
+              "5": 1.803730289129227e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.031051881184087027,
+            "token_probs": {
+              "1": 0.8852988082019095,
+              "2": 0.10573387234433045,
+              "3": 0.008544606788195536,
+              "4": 0.000306411846631127,
+              "5": 0.00011630081893329864
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.031051881184087027,
+            "token_probs": {
+              "1": 0.8852988082019095,
+              "2": 0.10573387234433045,
+              "3": 0.008544606788195536,
+              "4": 0.000306411846631127,
+              "5": 0.00011630081893329864
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.031051881184087027,
+            "token_probs": {
+              "1": 0.8852988082019095,
+              "2": 0.10573387234433045,
+              "3": 0.008544606788195536,
+              "4": 0.000306411846631127,
+              "5": 0.00011630081893329864
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.03185850235116111,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.2803720772987786,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.2812758034455644,
+          "Cross-footing arithmetic across rows is correct.": 0.05041088152518599,
+          "The computed total matches the reported Total or Net amount.": 0.03185850235116111
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2805192728604118,
+            "token_probs": {
+              "2": 0.6879592300642019,
+              "3": 0.20020755578488683,
+              "1": 0.10067066919614018,
+              "4": 0.010947430011411852,
+              "5": 0.00021511494335900867
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2805192728604118,
+            "token_probs": {
+              "2": 0.6879592300642019,
+              "3": 0.20020755578488683,
+              "1": 0.10067066919614018,
+              "4": 0.010947430011411852,
+              "5": 0.00021511494335900867
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.2800776861755124,
+            "token_probs": {
+              "2": 0.6868679870559472,
+              "3": 0.1998899740409348,
+              "1": 0.10209382103519594,
+              "4": 0.01093006190745549,
+              "5": 0.00021815596046651677
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2807142245383283,
+            "token_probs": {
+              "2": 0.4788961028443723,
+              "3": 0.24844802521394246,
+              "1": 0.22621450122170259,
+              "4": 0.03870073799887484,
+              "5": 0.007740632721107864
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.28155659289918245,
+            "token_probs": {
+              "2": 0.47813109062603565,
+              "3": 0.24805115688842835,
+              "1": 0.22585314849921842,
+              "4": 0.039865448751433684,
+              "5": 0.008099155234884105
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.28155659289918245,
+            "token_probs": {
+              "2": 0.47813109062603565,
+              "3": 0.24805115688842835,
+              "1": 0.22585314849921842,
+              "4": 0.039865448751433684,
+              "5": 0.008099155234884105
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.05041088152518598,
+            "token_probs": {
+              "1": 0.8064300559831977,
+              "2": 0.18565073480446548,
+              "3": 0.007783390338431643,
+              "4": 0.00011726487620589451,
+              "5": 1.8553997699372642e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.05041088152518598,
+            "token_probs": {
+              "1": 0.8064300559831977,
+              "2": 0.18565073480446548,
+              "3": 0.007783390338431643,
+              "4": 0.00011726487620589451,
+              "5": 1.8553997699372642e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.05041088152518598,
+            "token_probs": {
+              "1": 0.8064300559831977,
+              "2": 0.18565073480446548,
+              "3": 0.007783390338431643,
+              "4": 0.00011726487620589451,
+              "5": 1.8553997699372642e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.03185850235116111,
+            "token_probs": {
+              "1": 0.8822064389945349,
+              "2": 0.10870916943977059,
+              "3": 0.008648846051748886,
+              "4": 0.00031503419440622637,
+              "5": 0.0001205113195393468
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.03185850235116111,
+            "token_probs": {
+              "1": 0.8822064389945349,
+              "2": 0.10870916943977059,
+              "3": 0.008648846051748886,
+              "4": 0.00031503419440622637,
+              "5": 0.0001205113195393468
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.03185850235116111,
+            "token_probs": {
+              "1": 0.8822064389945349,
+              "2": 0.10870916943977059,
+              "3": 0.008648846051748886,
+              "4": 0.00031503419440622637,
+              "5": 0.0001205113195393468
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.5965577049402008,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.17353388843360615,
+      "Cross-footing arithmetic across rows is correct.": 0.043991739766572,
+      "The computed total matches the reported Total or Net amount.": 0.001225334932493866
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "FIN-007",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.9973477105614065,
+    "candidates": [
+      "Line Items:\n- Equipment: 50,000\n- Less: Accumulated Depreciation: 10,000\n- Net Equipment: 40,000\n\nCross-Footing:\nEquipment (50,000) - Accumulated Depreciation (10,000) = Net Equipment (40,000)\n\nComputed Net Equipment: 40,000\n\nReported Net Equipment: 40,000\n\nMATCH",
+      "Line Items:\n- Equipment: 50,000\n- Less: Accumulated Depreciation: -10,000\n- Net Equipment: 40,000\n\nCross-footing:\n50,000 + (-10,000) = 40,000\n\nComputed Net Equipment: 40,000\nReported Net Equipment: 40,000\n\nMATCH",
+      "Line Items:\n- Equipment: 50,000\n- Less: Accumulated Depreciation: -10,000\n- Net Equipment: 40,000\n\nCross-Footing:\n50,000 + (-10,000) = 40,000\n\nComputed Net Equipment: 40,000\nReported Net Equipment: 40,000\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.9973477105614065,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.9999971363299781,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.9973477105614065,
+          "Cross-footing arithmetic across rows is correct.": 0.999997326337772,
+          "The computed total matches the reported Total or Net amount.": 0.9999993475436693
+        },
+        "passes_threshold": true,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999971363299781,
+            "token_probs": {
+              "5": 0.9999930840707767,
+              "3": 4.092901419587429e-06,
+              "4": 2.642575770371251e-06,
+              "2": 9.550665561901818e-08,
+              "1": 8.494537793559895e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999971363299781,
+            "token_probs": {
+              "5": 0.9999930840707767,
+              "3": 4.092901419587429e-06,
+              "4": 2.642575770371251e-06,
+              "2": 9.550665561901818e-08,
+              "1": 8.494537793559895e-08
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999971363299781,
+            "token_probs": {
+              "5": 0.9999930840707767,
+              "3": 4.092901419587429e-06,
+              "4": 2.642575770371251e-06,
+              "2": 9.550665561901818e-08,
+              "1": 8.494537793559895e-08
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9973477105614065,
+            "token_probs": {
+              "5": 0.991336318948502,
+              "4": 0.006784759231331131,
+              "3": 0.0018260931741193984,
+              "2": 3.910240938550463e-05,
+              "1": 1.3726236661875556e-05
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9973477105614065,
+            "token_probs": {
+              "5": 0.991336318948502,
+              "4": 0.006784759231331131,
+              "3": 0.0018260931741193984,
+              "2": 3.910240938550463e-05,
+              "1": 1.3726236661875556e-05
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9973477105614065,
+            "token_probs": {
+              "5": 0.991336318948502,
+              "4": 0.006784759231331131,
+              "3": 0.0018260931741193984,
+              "2": 3.910240938550463e-05,
+              "1": 1.3726236661875556e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999973263377722,
+            "token_probs": {
+              "5": 0.9999921193136232,
+              "4": 5.255383669617973e-06,
+              "3": 2.4824674673488655e-06,
+              "2": 9.701065240087112e-08,
+              "1": 4.582458745375633e-08
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999973263377722,
+            "token_probs": {
+              "5": 0.9999921193136232,
+              "4": 5.255383669617973e-06,
+              "3": 2.4824674673488655e-06,
+              "2": 9.701065240087112e-08,
+              "1": 4.582458745375633e-08
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999973263377722,
+            "token_probs": {
+              "5": 0.9999921193136232,
+              "4": 5.255383669617973e-06,
+              "3": 2.4824674673488655e-06,
+              "2": 9.701065240087112e-08,
+              "1": 4.582458745375633e-08
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999993475436693,
+            "token_probs": {
+              "5": 0.9999984260947816,
+              "3": 8.186361224301754e-07,
+              "4": 6.68151330248353e-07,
+              "2": 4.406931505349818e-08,
+              "1": 4.3048450469816036e-08
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999993475436693,
+            "token_probs": {
+              "5": 0.9999984260947816,
+              "3": 8.186361224301754e-07,
+              "4": 6.68151330248353e-07,
+              "2": 4.406931505349818e-08,
+              "1": 4.3048450469816036e-08
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999993475436693,
+            "token_probs": {
+              "5": 0.9999984260947816,
+              "3": 8.186361224301754e-07,
+              "4": 6.68151330248353e-07,
+              "2": 4.406931505349818e-08,
+              "1": 4.3048450469816036e-08
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.7317648002257617,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8494588900287813,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.7317648002257617,
+          "Cross-footing arithmetic across rows is correct.": 0.9998729054818053,
+          "The computed total matches the reported Total or Net amount.": 0.9999900106207996
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8492810136481863,
+            "token_probs": {
+              "5": 0.5653291973840124,
+              "4": 0.2932889064660427,
+              "3": 0.11666226681667184,
+              "2": 0.022616012025223314,
+              "1": 0.002103617308049759
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8495478282190787,
+            "token_probs": {
+              "5": 0.5677269557950035,
+              "4": 0.2899665730866149,
+              "3": 0.1171570861684883,
+              "2": 0.023069598099479144,
+              "1": 0.0020797868504142053
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8495478282190787,
+            "token_probs": {
+              "5": 0.5677269557950035,
+              "4": 0.2899665730866149,
+              "3": 0.1171570861684883,
+              "2": 0.023069598099479144,
+              "1": 0.0020797868504142053
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7317648002257617,
+            "token_probs": {
+              "5": 0.4529501509126552,
+              "3": 0.24626471083218,
+              "4": 0.17737781712895895,
+              "2": 0.0905957242011892,
+              "1": 0.03281159692501664
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7317648002257617,
+            "token_probs": {
+              "5": 0.4529501509126552,
+              "3": 0.24626471083218,
+              "4": 0.17737781712895895,
+              "2": 0.0905957242011892,
+              "1": 0.03281159692501664
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7317648002257617,
+            "token_probs": {
+              "5": 0.4529501509126552,
+              "3": 0.24626471083218,
+              "4": 0.17737781712895895,
+              "2": 0.0905957242011892,
+              "1": 0.03281159692501664
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9998729054818053,
+            "token_probs": {
+              "5": 0.9996209303009064,
+              "4": 0.0002531244390190389,
+              "3": 0.00012336299914284963,
+              "2": 1.8014082527182523e-06,
+              "1": 7.808526788554062e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9998729054818053,
+            "token_probs": {
+              "5": 0.9996209303009064,
+              "4": 0.0002531244390190389,
+              "3": 0.00012336299914284963,
+              "2": 1.8014082527182523e-06,
+              "1": 7.808526788554062e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9998729054818053,
+            "token_probs": {
+              "5": 0.9996209303009064,
+              "4": 0.0002531244390190389,
+              "3": 0.00012336299914284963,
+              "2": 1.8014082527182523e-06,
+              "1": 7.808526788554062e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999899087179454,
+            "token_probs": {
+              "5": 0.9999731754900126,
+              "4": 1.40638666342763e-05,
+              "3": 1.2218899081131887e-05,
+              "2": 3.0351366588292973e-07,
+              "1": 2.3823060594627192e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999900615722267,
+            "token_probs": {
+              "5": 0.9999735871841098,
+              "4": 1.3845825703051431e-05,
+              "3": 1.202946183720215e-05,
+              "2": 3.011516844619955e-07,
+              "1": 2.3637666548693177e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999900615722267,
+            "token_probs": {
+              "5": 0.9999735871841098,
+              "4": 1.3845825703051431e-05,
+              "3": 1.202946183720215e-05,
+              "2": 3.011516844619955e-07,
+              "1": 2.3637666548693177e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.6564475839831212,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.8291921536543844,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.6564475839831212,
+          "Cross-footing arithmetic across rows is correct.": 0.9998804175707713,
+          "The computed total matches the reported Total or Net amount.": 0.9999892324443733
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8297417596711122,
+            "token_probs": {
+              "5": 0.5238240221510283,
+              "4": 0.3031660855076176,
+              "3": 0.143205518719221,
+              "2": 0.02776165611904094,
+              "1": 0.0020427175030922865
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.8297417596711122,
+            "token_probs": {
+              "5": 0.5238240221510283,
+              "4": 0.3031660855076176,
+              "3": 0.143205518719221,
+              "2": 0.02776165611904094,
+              "1": 0.0020427175030922865
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8280929416209287,
+            "token_probs": {
+              "5": 0.5196961917179952,
+              "4": 0.3055136485582181,
+              "3": 0.14431442898477537,
+              "2": 0.028417195967528813,
+              "1": 0.002058534771482498
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "3",
+            "expected_score": 0.6564475839831212,
+            "token_probs": {
+              "3": 0.2695225461877876,
+              "5": 0.3515236690222921,
+              "4": 0.17954072208353042,
+              "2": 0.14202840121715016,
+              "1": 0.057384661489239736
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.6564475839831212,
+            "token_probs": {
+              "3": 0.2695225461877876,
+              "5": 0.3515236690222921,
+              "4": 0.17954072208353042,
+              "2": 0.14202840121715016,
+              "1": 0.057384661489239736
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.6564475839831212,
+            "token_probs": {
+              "5": 0.3515236690222921,
+              "3": 0.2695225461877876,
+              "4": 0.17954072208353042,
+              "2": 0.14202840121715016,
+              "1": 0.057384661489239736
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9998804175707712,
+            "token_probs": {
+              "5": 0.9996473333246864,
+              "4": 0.00023047860333584385,
+              "3": 0.0001195707242400895,
+              "2": 1.7597258519004197e-06,
+              "1": 8.576218859029792e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9998804175707712,
+            "token_probs": {
+              "5": 0.9996473333246864,
+              "4": 0.00023047860333584385,
+              "3": 0.0001195707242400895,
+              "2": 1.7597258519004197e-06,
+              "1": 8.576218859029792e-07
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9998804175707712,
+            "token_probs": {
+              "5": 0.9996473333246864,
+              "4": 0.00023047860333584385,
+              "3": 0.0001195707242400895,
+              "2": 1.7597258519004197e-06,
+              "1": 8.576218859029792e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9999892841906078,
+            "token_probs": {
+              "5": 0.999970759700077,
+              "4": 1.64422907782516e-05,
+              "3": 1.2218872975959821e-05,
+              "2": 3.3334383694274617e-07,
+              "1": 2.4579233202331826e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9999891289519045,
+            "token_probs": {
+              "5": 0.9999703140714548,
+              "4": 1.6701204971139486e-05,
+              "3": 1.2411281666283844e-05,
+              "2": 3.3334355330610036e-07,
+              "1": 2.400983544887199e-07
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9999892841906078,
+            "token_probs": {
+              "5": 0.999970759700077,
+              "4": 1.64422907782516e-05,
+              "3": 1.2218872975959821e-05,
+              "2": 3.3334383694274617e-07,
+              "1": 2.4579233202331826e-07
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.9999971363299781,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.9973477105614065,
+      "Cross-footing arithmetic across rows is correct.": 0.999997326337772,
+      "The computed total matches the reported Total or Net amount.": 0.9999993475436693
+    },
+    "passes_threshold": true
+  },
+  {
+    "document_id": "FIN-008",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.001548501714334216,
+    "candidates": [
+      "Line Items:\n- Common Stock: 100,000\n- Retained Earnings: 50,000\n- Less: Treasury Stock: -20,000\n\nCross-footing:\n100,000 + 50,000 - 20,000 = 130,000\n\nReported Total Equity: 170,000\n\nMISMATCH",
+      "Line Items:\n- Common Stock: 100,000\n- Retained Earnings: 50,000\n- Less: Treasury Stock: -20,000\n\nCross-footing:\n100,000 + 50,000 - 20,000 = 130,000\n\nReported Total Equity: 170,000\n\nComparison:\nComputed Sum: 130,000\nReported Total: 170,000\n\nMISMATCH",
+      "Line Items:\n- Common Stock: 100,000\n- Retained Earnings: 50,000\n- Less: Treasury Stock: -20,000\n\nCross-Footing Calculation:\n100,000 + 50,000 - 20,000 = 130,000\n\nReported Total Equity: 170,000\n\nComparison:\nComputed Sum: 130,000\nReported Total: 170,000\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.001548501714334216,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.3018547697873946,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.17863329954366916,
+          "Cross-footing arithmetic across rows is correct.": 0.007712763203638981,
+          "The computed total matches the reported Total or Net amount.": 0.001548501714334216
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.3018547697873946,
+            "token_probs": {
+              "2": 0.7307720965232232,
+              "3": 0.2093697235448889,
+              "1": 0.040588172290958846,
+              "4": 0.019172495027138605,
+              "5": 9.751261379045207e-05
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.3018547697873946,
+            "token_probs": {
+              "2": 0.7307720965232232,
+              "3": 0.2093697235448889,
+              "1": 0.040588172290958846,
+              "4": 0.019172495027138605,
+              "5": 9.751261379045207e-05
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.3018547697873946,
+            "token_probs": {
+              "2": 0.7307720965232232,
+              "3": 0.2093697235448889,
+              "1": 0.040588172290958846,
+              "4": 0.019172495027138605,
+              "5": 9.751261379045207e-05
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.1786332995436692,
+            "token_probs": {
+              "1": 0.4527179558666291,
+              "2": 0.4058137528785541,
+              "3": 0.12184738482564303,
+              "4": 0.013458950071858485,
+              "5": 0.006161956357315279
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.1786332995436692,
+            "token_probs": {
+              "1": 0.4527179558666291,
+              "2": 0.4058137528785541,
+              "3": 0.12184738482564303,
+              "4": 0.013458950071858485,
+              "5": 0.006161956357315279
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.1786332995436692,
+            "token_probs": {
+              "1": 0.4527179558666291,
+              "2": 0.4058137528785541,
+              "3": 0.12184738482564303,
+              "4": 0.013458950071858485,
+              "5": 0.006161956357315279
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00771276320363898,
+            "token_probs": {
+              "1": 0.9697194791089555,
+              "2": 0.029744127495371045,
+              "3": 0.0005117759831455573,
+              "4": 1.5096297217638041e-05,
+              "5": 9.521115310211572e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00771276320363898,
+            "token_probs": {
+              "1": 0.9697194791089555,
+              "2": 0.029744127495371045,
+              "3": 0.0005117759831455573,
+              "4": 1.5096297217638041e-05,
+              "5": 9.521115310211572e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00771276320363898,
+            "token_probs": {
+              "1": 0.9697194791089555,
+              "2": 0.029744127495371045,
+              "3": 0.0005117759831455573,
+              "4": 1.5096297217638041e-05,
+              "5": 9.521115310211572e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001548501714334216,
+            "token_probs": {
+              "1": 0.9940967288003321,
+              "2": 0.0056404264524378,
+              "3": 0.00024398078615612659,
+              "4": 9.837011709974071e-06,
+              "5": 9.02694936422215e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001548501714334216,
+            "token_probs": {
+              "1": 0.9940967288003321,
+              "2": 0.0056404264524378,
+              "3": 0.00024398078615612659,
+              "4": 9.837011709974071e-06,
+              "5": 9.02694936422215e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.001548501714334216,
+            "token_probs": {
+              "1": 0.9940967288003321,
+              "2": 0.0056404264524378,
+              "3": 0.00024398078615612659,
+              "4": 9.837011709974071e-06,
+              "5": 9.02694936422215e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.0004904029846805381,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.27702583489614785,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.1551007213428945,
+          "Cross-footing arithmetic across rows is correct.": 0.0029661735193532595,
+          "The computed total matches the reported Total or Net amount.": 0.0004904029846805381
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.2769857132881635,
+            "token_probs": {
+              "2": 0.834703754802312,
+              "3": 0.12406763338420668,
+              "1": 0.032874650110993046,
+              "4": 0.00831201522802457,
+              "5": 4.194647446376045e-05
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.27704589570014004,
+            "token_probs": {
+              "2": 0.8316581958233153,
+              "3": 0.12556159995905286,
+              "1": 0.03432663125970041,
+              "4": 0.008412104772586335,
+              "5": 4.14681853449949e-05
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.27704589570014004,
+            "token_probs": {
+              "2": 0.8316581958233153,
+              "3": 0.12556159995905286,
+              "1": 0.03432663125970041,
+              "4": 0.008412104772586335,
+              "5": 4.14681853449949e-05
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.1551007213428945,
+            "token_probs": {
+              "2": 0.40358245148963773,
+              "1": 0.4944795560693352,
+              "3": 0.0914695096032321,
+              "4": 0.007992516675703071,
+              "5": 0.0024759661620917008
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.1551007213428945,
+            "token_probs": {
+              "1": 0.4944795560693352,
+              "2": 0.40358245148963773,
+              "3": 0.0914695096032321,
+              "4": 0.007992516675703071,
+              "5": 0.0024759661620917008
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.1551007213428945,
+            "token_probs": {
+              "1": 0.4944795560693352,
+              "2": 0.40358245148963773,
+              "3": 0.0914695096032321,
+              "4": 0.007992516675703071,
+              "5": 0.0024759661620917008
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0029661735193532595,
+            "token_probs": {
+              "1": 0.988511200407559,
+              "2": 0.011154298691678735,
+              "3": 0.000306687928891292,
+              "4": 1.423235953260177e-05,
+              "5": 1.3580612338478731e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0029661735193532595,
+            "token_probs": {
+              "1": 0.988511200407559,
+              "2": 0.011154298691678735,
+              "3": 0.000306687928891292,
+              "4": 1.423235953260177e-05,
+              "5": 1.3580612338478731e-05
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0029661735193532595,
+            "token_probs": {
+              "1": 0.988511200407559,
+              "2": 0.011154298691678735,
+              "3": 0.000306687928891292,
+              "4": 1.423235953260177e-05,
+              "5": 1.3580612338478731e-05
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0004904029846805381,
+            "token_probs": {
+              "1": 0.9981209374322098,
+              "2": 0.0018100864222800619,
+              "3": 6.003209845347038e-05,
+              "5": 4.629178365054427e-06,
+              "4": 4.314868691644034e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0004904029846805381,
+            "token_probs": {
+              "1": 0.9981209374322098,
+              "2": 0.0018100864222800619,
+              "3": 6.003209845347038e-05,
+              "5": 4.629178365054427e-06,
+              "4": 4.314868691644034e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0004904029846805381,
+            "token_probs": {
+              "1": 0.9981209374322098,
+              "2": 0.0018100864222800619,
+              "3": 6.003209845347038e-05,
+              "5": 4.629178365054427e-06,
+              "4": 4.314868691644034e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.00037196531209494156,
+        "criterion_means": {
+          "All relevant line items are extracted from the table.": 0.26520773837508743,
+          "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.14369746955443238,
+          "Cross-footing arithmetic across rows is correct.": 0.003060797739007593,
+          "The computed total matches the reported Total or Net amount.": 0.00037196531209494156
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.26520878934375586,
+            "token_probs": {
+              "2": 0.822785042362049,
+              "3": 0.1062526871040104,
+              "1": 0.06246273243620555,
+              "4": 0.008453411585986633,
+              "5": 4.6126511748441e-05
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.2652056364377505,
+            "token_probs": {
+              "2": 0.8195690665123019,
+              "3": 0.10750407116787333,
+              "1": 0.0641936128981968,
+              "4": 0.008687660783558936,
+              "5": 4.558863806921028e-05
+            }
+          },
+          {
+            "criterion": "All relevant line items are extracted from the table.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.26520878934375586,
+            "token_probs": {
+              "2": 0.822785042362049,
+              "3": 0.1062526871040104,
+              "1": 0.06246273243620555,
+              "4": 0.008453411585986633,
+              "5": 4.6126511748441e-05
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.14369746955443238,
+            "token_probs": {
+              "2": 0.4017704835787412,
+              "1": 0.5158835125900285,
+              "3": 0.07549044624228003,
+              "4": 0.0053837282013728446,
+              "5": 0.0014718293875774354
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.14369746955443238,
+            "token_probs": {
+              "1": 0.5158835125900285,
+              "2": 0.4017704835787412,
+              "3": 0.07549044624228003,
+              "4": 0.0053837282013728446,
+              "5": 0.0014718293875774354
+            }
+          },
+          {
+            "criterion": "Subtractions (Less:, parentheses, allowances) are subtracted not added.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.14369746955443238,
+            "token_probs": {
+              "1": 0.5158835125900285,
+              "2": 0.4017704835787412,
+              "3": 0.07549044624228003,
+              "4": 0.0053837282013728446,
+              "5": 0.0014718293875774354
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0030607977390075926,
+            "token_probs": {
+              "1": 0.9880486518542264,
+              "2": 0.01168413687845173,
+              "3": 0.00025019419053346663,
+              "4": 9.402610640904462e-06,
+              "5": 7.614466147248878e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0030607977390075926,
+            "token_probs": {
+              "1": 0.9880486518542264,
+              "2": 0.01168413687845173,
+              "3": 0.00025019419053346663,
+              "4": 9.402610640904462e-06,
+              "5": 7.614466147248878e-06
+            }
+          },
+          {
+            "criterion": "Cross-footing arithmetic across rows is correct.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0030607977390075926,
+            "token_probs": {
+              "1": 0.9880486518542264,
+              "2": 0.01168413687845173,
+              "3": 0.00025019419053346663,
+              "4": 9.402610640904462e-06,
+              "5": 7.614466147248878e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00037196531209494156,
+            "token_probs": {
+              "1": 0.998577871594168,
+              "2": 0.001366949940671867,
+              "3": 4.82592353751737e-05,
+              "5": 3.6351476029820587e-06,
+              "4": 3.2840821818745536e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00037196531209494156,
+            "token_probs": {
+              "1": 0.998577871594168,
+              "2": 0.001366949940671867,
+              "3": 4.82592353751737e-05,
+              "5": 3.6351476029820587e-06,
+              "4": 3.2840821818745536e-06
+            }
+          },
+          {
+            "criterion": "The computed total matches the reported Total or Net amount.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00037196531209494156,
+            "token_probs": {
+              "1": 0.998577871594168,
+              "2": 0.001366949940671867,
+              "3": 4.82592353751737e-05,
+              "5": 3.6351476029820587e-06,
+              "4": 3.2840821818745536e-06
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "All relevant line items are extracted from the table.": 0.3018547697873946,
+      "Subtractions (Less:, parentheses, allowances) are subtracted not added.": 0.17863329954366916,
+      "Cross-footing arithmetic across rows is correct.": 0.007712763203638981,
+      "The computed total matches the reported Total or Net amount.": 0.001548501714334216
+    },
+    "passes_threshold": false
+  }
+]

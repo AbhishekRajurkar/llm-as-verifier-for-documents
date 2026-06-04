@@ -1,0 +1,4474 @@
+[
+  {
+    "document_id": "ISDA-001",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.0064226046240048506,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.0064226046240048506,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.9720970347628519,
+          "Termination event language is interpreted correctly, including double negatives.": 0.02568923828614315,
+          "Non-standard or buried compliance exceptions are not missed.": 0.0064226046240048506,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.063100320474385
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9720970347628519,
+            "token_probs": {
+              "5": 0.9471048511713828,
+              "3": 0.029972632995639858,
+              "4": 0.012110038440595512,
+              "1": 0.007119124339571933,
+              "2": 0.003693353052810178
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9720970347628519,
+            "token_probs": {
+              "5": 0.9471048511713828,
+              "3": 0.029972632995639858,
+              "4": 0.012110038440595512,
+              "1": 0.007119124339571933,
+              "2": 0.003693353052810178
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9720970347628519,
+            "token_probs": {
+              "5": 0.9471048511713828,
+              "3": 0.029972632995639858,
+              "4": 0.012110038440595512,
+              "1": 0.007119124339571933,
+              "2": 0.003693353052810178
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.025689238286143147,
+            "token_probs": {
+              "1": 0.9255782891504541,
+              "2": 0.05646063824187838,
+              "3": 0.012598068249378994,
+              "5": 0.005011165329070706,
+              "4": 0.0003518390292177975
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.025689238286143147,
+            "token_probs": {
+              "1": 0.9255782891504541,
+              "2": 0.05646063824187838,
+              "3": 0.012598068249378994,
+              "5": 0.005011165329070706,
+              "4": 0.0003518390292177975
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.025689238286143147,
+            "token_probs": {
+              "1": 0.9255782891504541,
+              "2": 0.05646063824187838,
+              "3": 0.012598068249378994,
+              "5": 0.005011165329070706,
+              "4": 0.0003518390292177975
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.006432013771991982,
+            "token_probs": {
+              "1": 0.9800431820230258,
+              "2": 0.016343767654006025,
+              "3": 0.00246753984824511,
+              "5": 0.0010126763133021352,
+              "4": 0.00013283416142104786
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.006432013771991982,
+            "token_probs": {
+              "1": 0.9800431820230258,
+              "2": 0.016343767654006025,
+              "3": 0.00246753984824511,
+              "5": 0.0010126763133021352,
+              "4": 0.00013283416142104786
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.006403786328030587,
+            "token_probs": {
+              "1": 0.9802580010978195,
+              "2": 0.016093910777048522,
+              "3": 0.0024680811536195134,
+              "5": 0.0010450513132965673,
+              "4": 0.0001349556582161765
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.06445434935038816,
+            "token_probs": {
+              "1": 0.815796405671781,
+              "2": 0.13527229895689785,
+              "3": 0.034202193391840885,
+              "5": 0.009953405722532317,
+              "4": 0.004775696256947907
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.06242330603638342,
+            "token_probs": {
+              "1": 0.8212806976570526,
+              "2": 0.13199183144694787,
+              "3": 0.03234598939039361,
+              "5": 0.009864969400980793,
+              "4": 0.004516512104625144
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.06242330603638342,
+            "token_probs": {
+              "1": 0.8212806976570526,
+              "2": 0.13199183144694787,
+              "3": 0.03234598939039361,
+              "5": 0.009864969400980793,
+              "4": 0.004516512104625144
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.00628904603977851,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.9717197749476343,
+          "Termination event language is interpreted correctly, including double negatives.": 0.026171012879226685,
+          "Non-standard or buried compliance exceptions are not missed.": 0.00628904603977851,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.06335802494991864
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9717230632357158,
+            "token_probs": {
+              "5": 0.9467263316820269,
+              "3": 0.029960656155936228,
+              "4": 0.012105199359917183,
+              "1": 0.007457796978988135,
+              "2": 0.00375001582313152
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9717230632357158,
+            "token_probs": {
+              "5": 0.9467263316820269,
+              "3": 0.029960656155936228,
+              "4": 0.012105199359917183,
+              "1": 0.007457796978988135,
+              "2": 0.00375001582313152
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9717131983714715,
+            "token_probs": {
+              "5": 0.9461286654999295,
+              "3": 0.030892196822598212,
+              "4": 0.012288063985941945,
+              "1": 0.007001527808384326,
+              "2": 0.003689545883146237
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.026171012879226685,
+            "token_probs": {
+              "1": 0.9242929319585191,
+              "2": 0.05727011933190792,
+              "3": 0.012979925998633249,
+              "5": 0.005083012054913249,
+              "4": 0.0003740106560264415
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.026171012879226685,
+            "token_probs": {
+              "1": 0.9242929319585191,
+              "2": 0.05727011933190792,
+              "3": 0.012979925998633249,
+              "5": 0.005083012054913249,
+              "4": 0.0003740106560264415
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.026171012879226685,
+            "token_probs": {
+              "1": 0.9242929319585191,
+              "2": 0.05727011933190792,
+              "3": 0.012979925998633249,
+              "5": 0.005083012054913249,
+              "4": 0.0003740106560264415
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00628904603977851,
+            "token_probs": {
+              "1": 0.9805757918653113,
+              "2": 0.015849531268925004,
+              "3": 0.002430604342253651,
+              "5": 0.0010132266351512095,
+              "4": 0.00013084588835896572
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00628904603977851,
+            "token_probs": {
+              "1": 0.9805757918653113,
+              "2": 0.015849531268925004,
+              "3": 0.002430604342253651,
+              "5": 0.0010132266351512095,
+              "4": 0.00013084588835896572
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00628904603977851,
+            "token_probs": {
+              "1": 0.9805757918653113,
+              "2": 0.015849531268925004,
+              "3": 0.002430604342253651,
+              "5": 0.0010132266351512095,
+              "4": 0.00013084588835896572
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.06335802494991864,
+            "token_probs": {
+              "1": 0.8186212416686195,
+              "2": 0.13363625206723062,
+              "3": 0.03326469326182706,
+              "5": 0.009833022201822047,
+              "4": 0.004644790800500543
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.06335802494991864,
+            "token_probs": {
+              "1": 0.8186212416686195,
+              "2": 0.13363625206723062,
+              "3": 0.03326469326182706,
+              "5": 0.009833022201822047,
+              "4": 0.004644790800500543
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.06335802494991864,
+            "token_probs": {
+              "1": 0.8186212416686195,
+              "2": 0.13363625206723062,
+              "3": 0.03326469326182706,
+              "5": 0.009833022201822047,
+              "4": 0.004644790800500543
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.00628904603977851,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.9717164866595529,
+          "Termination event language is interpreted correctly, including double negatives.": 0.026171012879226685,
+          "Non-standard or buried compliance exceptions are not missed.": 0.00628904603977851,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.06335802494991864
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9717230632357158,
+            "token_probs": {
+              "5": 0.9467263316820269,
+              "3": 0.029960656155936228,
+              "4": 0.012105199359917183,
+              "1": 0.007457796978988135,
+              "2": 0.00375001582313152
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9717131983714715,
+            "token_probs": {
+              "5": 0.9461286654999295,
+              "3": 0.030892196822598212,
+              "4": 0.012288063985941945,
+              "1": 0.007001527808384326,
+              "2": 0.003689545883146237
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9717131983714715,
+            "token_probs": {
+              "5": 0.9461286654999295,
+              "3": 0.030892196822598212,
+              "4": 0.012288063985941945,
+              "1": 0.007001527808384326,
+              "2": 0.003689545883146237
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.026171012879226685,
+            "token_probs": {
+              "1": 0.9242929319585191,
+              "2": 0.05727011933190792,
+              "3": 0.012979925998633249,
+              "5": 0.005083012054913249,
+              "4": 0.0003740106560264415
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.026171012879226685,
+            "token_probs": {
+              "1": 0.9242929319585191,
+              "2": 0.05727011933190792,
+              "3": 0.012979925998633249,
+              "5": 0.005083012054913249,
+              "4": 0.0003740106560264415
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.026171012879226685,
+            "token_probs": {
+              "1": 0.9242929319585191,
+              "2": 0.05727011933190792,
+              "3": 0.012979925998633249,
+              "5": 0.005083012054913249,
+              "4": 0.0003740106560264415
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00628904603977851,
+            "token_probs": {
+              "1": 0.9805757918653113,
+              "2": 0.015849531268925004,
+              "3": 0.002430604342253651,
+              "5": 0.0010132266351512095,
+              "4": 0.00013084588835896572
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00628904603977851,
+            "token_probs": {
+              "1": 0.9805757918653113,
+              "2": 0.015849531268925004,
+              "3": 0.002430604342253651,
+              "5": 0.0010132266351512095,
+              "4": 0.00013084588835896572
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00628904603977851,
+            "token_probs": {
+              "1": 0.9805757918653113,
+              "2": 0.015849531268925004,
+              "3": 0.002430604342253651,
+              "5": 0.0010132266351512095,
+              "4": 0.00013084588835896572
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.06335802494991864,
+            "token_probs": {
+              "1": 0.8186212416686195,
+              "2": 0.13363625206723062,
+              "3": 0.03326469326182706,
+              "5": 0.009833022201822047,
+              "4": 0.004644790800500543
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.06335802494991864,
+            "token_probs": {
+              "1": 0.8186212416686195,
+              "2": 0.13363625206723062,
+              "3": 0.03326469326182706,
+              "5": 0.009833022201822047,
+              "4": 0.004644790800500543
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.06335802494991864,
+            "token_probs": {
+              "1": 0.8186212416686195,
+              "2": 0.13363625206723062,
+              "3": 0.03326469326182706,
+              "5": 0.009833022201822047,
+              "4": 0.004644790800500543
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.9720970347628519,
+      "Termination event language is interpreted correctly, including double negatives.": 0.02568923828614315,
+      "Non-standard or buried compliance exceptions are not missed.": 0.0064226046240048506,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.063100320474385
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-002",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.00011875181019017438,
+    "candidates": [
+      "MISMATCH",
+      "MISMATCH",
+      "MISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.00011875181019017438,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00011875181019017438,
+          "Termination event language is interpreted correctly, including double negatives.": 0.001164738350595227,
+          "Non-standard or buried compliance exceptions are not missed.": 0.00577334481556561,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.02755530971801388
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00011875181019017438,
+            "token_probs": {
+              "1": 0.9995953701537563,
+              "2": 0.00036828453188339114,
+              "3": 1.7633381834281128e-05,
+              "5": 1.5320147630455155e-05,
+              "4": 3.3917848956411703e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00011875181019017438,
+            "token_probs": {
+              "1": 0.9995953701537563,
+              "2": 0.00036828453188339114,
+              "3": 1.7633381834281128e-05,
+              "5": 1.5320147630455155e-05,
+              "4": 3.3917848956411703e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00011875181019017438,
+            "token_probs": {
+              "1": 0.9995953701537563,
+              "2": 0.00036828453188339114,
+              "3": 1.7633381834281128e-05,
+              "5": 1.5320147630455155e-05,
+              "4": 3.3917848956411703e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001164738350595227,
+            "token_probs": {
+              "1": 0.9981460647950962,
+              "5": 0.0008685107130481337,
+              "2": 0.0008158903090308631,
+              "3": 0.000139582307317617,
+              "4": 2.9951875507424877e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001164738350595227,
+            "token_probs": {
+              "1": 0.9981460647950962,
+              "5": 0.0008685107130481337,
+              "2": 0.0008158903090308631,
+              "3": 0.000139582307317617,
+              "4": 2.9951875507424877e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.001164738350595227,
+            "token_probs": {
+              "1": 0.9981460647950962,
+              "5": 0.0008685107130481337,
+              "2": 0.0008158903090308631,
+              "3": 0.000139582307317617,
+              "4": 2.9951875507424877e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00577334481556561,
+            "token_probs": {
+              "1": 0.9875102025810999,
+              "2": 0.008026005917423144,
+              "5": 0.0029068267117713462,
+              "3": 0.0012308278713636259,
+              "4": 0.00032613691834222056
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00577334481556561,
+            "token_probs": {
+              "1": 0.9875102025810999,
+              "2": 0.008026005917423144,
+              "5": 0.0029068267117713462,
+              "3": 0.0012308278713636259,
+              "4": 0.00032613691834222056
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00577334481556561,
+            "token_probs": {
+              "1": 0.9875102025810999,
+              "2": 0.008026005917423144,
+              "5": 0.0029068267117713462,
+              "3": 0.0012308278713636259,
+              "4": 0.00032613691834222056
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.027555309718013878,
+            "token_probs": {
+              "1": 0.9274694382302185,
+              "2": 0.05151303336468869,
+              "3": 0.011315909006556317,
+              "5": 0.006971529298644915,
+              "4": 0.002730090099891507
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.027555309718013878,
+            "token_probs": {
+              "1": 0.9274694382302185,
+              "2": 0.05151303336468869,
+              "3": 0.011315909006556317,
+              "5": 0.006971529298644915,
+              "4": 0.002730090099891507
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.027555309718013878,
+            "token_probs": {
+              "1": 0.9274694382302185,
+              "2": 0.05151303336468869,
+              "3": 0.011315909006556317,
+              "5": 0.006971529298644915,
+              "4": 0.002730090099891507
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.00011830437139535644,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00011830437139535644,
+          "Termination event language is interpreted correctly, including double negatives.": 0.0011599917681932937,
+          "Non-standard or buried compliance exceptions are not missed.": 0.005863106830991351,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.0276620597717066
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00011912102206174277,
+            "token_probs": {
+              "1": 0.9995947786632161,
+              "2": 0.0003682843427696822,
+              "3": 1.8051518949142272e-05,
+              "5": 1.5440282383950236e-05,
+              "4": 3.4451926810677958e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00011789604606216329,
+            "token_probs": {
+              "1": 0.9996006976244992,
+              "2": 0.0003625767040122955,
+              "3": 1.7224994989660206e-05,
+              "5": 1.605546076074265e-05,
+              "4": 3.445215738022226e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00011789604606216329,
+            "token_probs": {
+              "1": 0.9996006976244992,
+              "2": 0.0003625767040122955,
+              "3": 1.7224994989660206e-05,
+              "5": 1.605546076074265e-05,
+              "4": 3.445215738022226e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0011599917681932937,
+            "token_probs": {
+              "1": 0.9981615431623811,
+              "5": 0.0008685242701213041,
+              "2": 0.0008032536404711585,
+              "3": 0.00013742042926262856,
+              "4": 2.9258497763847823e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0011599917681932937,
+            "token_probs": {
+              "1": 0.9981615431623811,
+              "5": 0.0008685242701213041,
+              "2": 0.0008032536404711585,
+              "3": 0.00013742042926262856,
+              "4": 2.9258497763847823e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0011599917681932937,
+            "token_probs": {
+              "1": 0.9981615431623811,
+              "5": 0.0008685242701213041,
+              "2": 0.0008032536404711585,
+              "3": 0.00013742042926262856,
+              "4": 2.9258497763847823e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.005863106830991351,
+            "token_probs": {
+              "1": 0.9873160154288692,
+              "2": 0.008150791546894721,
+              "5": 0.0029520210717961445,
+              "3": 0.0012499643674339631,
+              "4": 0.00033120758500605985
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.005863106830991351,
+            "token_probs": {
+              "1": 0.9873160154288692,
+              "2": 0.008150791546894721,
+              "5": 0.0029520210717961445,
+              "3": 0.0012499643674339631,
+              "4": 0.00033120758500605985
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.005863106830991351,
+            "token_probs": {
+              "1": 0.9873160154288692,
+              "2": 0.008150791546894721,
+              "5": 0.0029520210717961445,
+              "3": 0.0012499643674339631,
+              "4": 0.00033120758500605985
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0276620597717066,
+            "token_probs": {
+              "1": 0.9273676230950323,
+              "2": 0.051507381086822866,
+              "3": 0.011314667366182384,
+              "5": 0.007080537911751831,
+              "4": 0.0027297905402104833
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0276620597717066,
+            "token_probs": {
+              "1": 0.9273676230950323,
+              "2": 0.051507381086822866,
+              "3": 0.011314667366182384,
+              "5": 0.007080537911751831,
+              "4": 0.0027297905402104833
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0276620597717066,
+            "token_probs": {
+              "1": 0.9273676230950323,
+              "2": 0.051507381086822866,
+              "3": 0.011314667366182384,
+              "5": 0.007080537911751831,
+              "4": 0.0027297905402104833
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.00011830437139535644,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00011830437139535644,
+          "Termination event language is interpreted correctly, including double negatives.": 0.0011599917681932937,
+          "Non-standard or buried compliance exceptions are not missed.": 0.005863106830991351,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.0276620597717066
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00011912102206174277,
+            "token_probs": {
+              "1": 0.9995947786632161,
+              "2": 0.0003682843427696822,
+              "3": 1.8051518949142272e-05,
+              "5": 1.5440282383950236e-05,
+              "4": 3.4451926810677958e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00011789604606216329,
+            "token_probs": {
+              "1": 0.9996006976244992,
+              "2": 0.0003625767040122955,
+              "3": 1.7224994989660206e-05,
+              "5": 1.605546076074265e-05,
+              "4": 3.445215738022226e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00011789604606216329,
+            "token_probs": {
+              "1": 0.9996006976244992,
+              "2": 0.0003625767040122955,
+              "3": 1.7224994989660206e-05,
+              "5": 1.605546076074265e-05,
+              "4": 3.445215738022226e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0011599917681932937,
+            "token_probs": {
+              "1": 0.9981615431623811,
+              "5": 0.0008685242701213041,
+              "2": 0.0008032536404711585,
+              "3": 0.00013742042926262856,
+              "4": 2.9258497763847823e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0011599917681932937,
+            "token_probs": {
+              "1": 0.9981615431623811,
+              "5": 0.0008685242701213041,
+              "2": 0.0008032536404711585,
+              "3": 0.00013742042926262856,
+              "4": 2.9258497763847823e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0011599917681932937,
+            "token_probs": {
+              "1": 0.9981615431623811,
+              "5": 0.0008685242701213041,
+              "2": 0.0008032536404711585,
+              "3": 0.00013742042926262856,
+              "4": 2.9258497763847823e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.005863106830991351,
+            "token_probs": {
+              "1": 0.9873160154288692,
+              "2": 0.008150791546894721,
+              "5": 0.0029520210717961445,
+              "3": 0.0012499643674339631,
+              "4": 0.00033120758500605985
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.005863106830991351,
+            "token_probs": {
+              "1": 0.9873160154288692,
+              "2": 0.008150791546894721,
+              "5": 0.0029520210717961445,
+              "3": 0.0012499643674339631,
+              "4": 0.00033120758500605985
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.005863106830991351,
+            "token_probs": {
+              "1": 0.9873160154288692,
+              "2": 0.008150791546894721,
+              "5": 0.0029520210717961445,
+              "3": 0.0012499643674339631,
+              "4": 0.00033120758500605985
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0276620597717066,
+            "token_probs": {
+              "1": 0.9273676230950323,
+              "2": 0.051507381086822866,
+              "3": 0.011314667366182384,
+              "5": 0.007080537911751831,
+              "4": 0.0027297905402104833
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0276620597717066,
+            "token_probs": {
+              "1": 0.9273676230950323,
+              "2": 0.051507381086822866,
+              "3": 0.011314667366182384,
+              "5": 0.007080537911751831,
+              "4": 0.0027297905402104833
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0276620597717066,
+            "token_probs": {
+              "1": 0.9273676230950323,
+              "2": 0.051507381086822866,
+              "3": 0.011314667366182384,
+              "5": 0.007080537911751831,
+              "4": 0.0027297905402104833
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00011875181019017438,
+      "Termination event language is interpreted correctly, including double negatives.": 0.001164738350595227,
+      "Non-standard or buried compliance exceptions are not missed.": 0.00577334481556561,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.02755530971801388
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-003",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.00014973821843130986,
+    "candidates": [
+      "The excerpt describes a standard termination right that allows either party to terminate the agreement if there is a material breach by the other party, with a notice period of 30 days. This is a common clause in many financial agreements and is generally consistent with standard practices.\n\nHowever, the excerpt does not mention anything about a cross-default threshold or any specific monetary value, such as the $10,000,000 threshold mentioned in your question. The cross-default provision is typically a separate clause in an ISDA Master Agreement that specifies under what conditions a default by the counterparty under another agreement would trigger a default under the ISDA Master Agreement.\n\nSince the provided excerpt does not address the cross-default threshold, we cannot determine compliance with that specific policy from the given information alone. However, the termination right described is standard.\n\nMATCH",
+      "This excerpt addresses the right to terminate the agreement upon a material breach, which is a standard provision in many financial agreements, including ISDA Master Agreements. However, the provided text does not mention anything about a cross-default threshold or specific monetary amounts that would trigger such a termination. It only outlines the general right to terminate for material breach with 30 days notice.\n\nSince the excerpt does not provide information on the cross-default threshold or any other monetary conditions related to termination, and given that the standard policy specifies a minimum cross-default threshold of $10,000,000, this particular aspect of the standard policy is not addressed or met by the given text.\n\nMISMATCH",
+      "The excerpt describes a termination right for a material breach, which is a standard provision in many financial agreements including ISDA Master Agreements. However, the provided text does not mention any cross-default threshold or specify that the termination right includes a standard set of termination events as defined by the ISDA Master Agreement.\n\nGiven that the question specifically asks to check for compliance with a cross-default threshold of at least $10,000,000 and standard termination rights, and the provided text does not address these points, the excerpt is non-compliant based on the criteria given.\n\nMISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.040554168636591725,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.040554168636591725,
+          "Termination event language is interpreted correctly, including double negatives.": 0.21449980679921588,
+          "Non-standard or buried compliance exceptions are not missed.": 0.27641264682723393,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.30586388256674224
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.040554168636591725,
+            "token_probs": {
+              "1": 0.8444497344252728,
+              "2": 0.1490542365154823,
+              "3": 0.006347493463072444,
+              "4": 0.00012669127995029562,
+              "5": 2.184431622220802e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.040554168636591725,
+            "token_probs": {
+              "1": 0.8444497344252728,
+              "2": 0.1490542365154823,
+              "3": 0.006347493463072444,
+              "4": 0.00012669127995029562,
+              "5": 2.184431622220802e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.040554168636591725,
+            "token_probs": {
+              "1": 0.8444497344252728,
+              "2": 0.1490542365154823,
+              "3": 0.006347493463072444,
+              "4": 0.00012669127995029562,
+              "5": 2.184431622220802e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.21449980679921588,
+            "token_probs": {
+              "2": 0.5313457024787895,
+              "1": 0.31236202443116956,
+              "3": 0.14300975573510946,
+              "4": 0.012496056171870402,
+              "5": 0.0007864611830609684
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.21449980679921588,
+            "token_probs": {
+              "2": 0.5313457024787895,
+              "1": 0.31236202443116956,
+              "3": 0.14300975573510946,
+              "4": 0.012496056171870402,
+              "5": 0.0007864611830609684
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.21449980679921588,
+            "token_probs": {
+              "2": 0.5313457024787895,
+              "1": 0.31236202443116956,
+              "3": 0.14300975573510946,
+              "4": 0.012496056171870402,
+              "5": 0.0007864611830609684
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.27641264682723393,
+            "token_probs": {
+              "2": 0.6923834325819523,
+              "3": 0.18635247835374807,
+              "1": 0.10785254016254348,
+              "4": 0.013083997587537633,
+              "5": 0.0003275513142185898
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.27641264682723393,
+            "token_probs": {
+              "2": 0.6923834325819523,
+              "3": 0.18635247835374807,
+              "1": 0.10785254016254348,
+              "4": 0.013083997587537633,
+              "5": 0.0003275513142185898
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.27641264682723393,
+            "token_probs": {
+              "2": 0.6923834325819523,
+              "3": 0.18635247835374807,
+              "1": 0.10785254016254348,
+              "4": 0.013083997587537633,
+              "5": 0.0003275513142185898
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.30586388256674224,
+            "token_probs": {
+              "2": 0.5943173046852304,
+              "3": 0.2556126875847645,
+              "1": 0.1116689130376262,
+              "4": 0.03569152835730605,
+              "5": 0.002709566335072867
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.30586388256674224,
+            "token_probs": {
+              "2": 0.5943173046852304,
+              "3": 0.2556126875847645,
+              "1": 0.1116689130376262,
+              "4": 0.03569152835730605,
+              "5": 0.002709566335072867
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.30586388256674224,
+            "token_probs": {
+              "2": 0.5943173046852304,
+              "3": 0.2556126875847645,
+              "1": 0.1116689130376262,
+              "4": 0.03569152835730605,
+              "5": 0.002709566335072867
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.00014973821843130986,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00014973821843130986,
+          "Termination event language is interpreted correctly, including double negatives.": 0.09936226698130542,
+          "Non-standard or buried compliance exceptions are not missed.": 0.1840980221963008,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.27465743728665504
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00015520746703225562,
+            "token_probs": {
+              "1": 0.9994433002755198,
+              "2": 0.000519285442810392,
+              "3": 2.28157991529385e-05,
+              "5": 1.2117379462393263e-05,
+              "4": 2.4811030543935105e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00014700359413083696,
+            "token_probs": {
+              "1": 0.9994703191527484,
+              "2": 0.0004955190403781422,
+              "3": 2.0937520795239212e-05,
+              "5": 1.0947436319637766e-05,
+              "4": 2.27684975872542e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00014700359413083696,
+            "token_probs": {
+              "1": 0.9994703191527484,
+              "2": 0.0004955190403781422,
+              "3": 2.0937520795239212e-05,
+              "5": 1.0947436319637766e-05,
+              "4": 2.27684975872542e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09936226698130543,
+            "token_probs": {
+              "1": 0.6777591835162532,
+              "2": 0.25724836996069567,
+              "3": 0.056509967487023804,
+              "4": 0.006749153153631072,
+              "5": 0.0017333258823962973
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09936226698130543,
+            "token_probs": {
+              "1": 0.6777591835162532,
+              "2": 0.25724836996069567,
+              "3": 0.056509967487023804,
+              "4": 0.006749153153631072,
+              "5": 0.0017333258823962973
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09936226698130543,
+            "token_probs": {
+              "1": 0.6777591835162532,
+              "2": 0.25724836996069567,
+              "3": 0.056509967487023804,
+              "4": 0.006749153153631072,
+              "5": 0.0017333258823962973
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.1840980221963008,
+            "token_probs": {
+              "2": 0.6402274274999767,
+              "1": 0.31202190981002353,
+              "3": 0.04710826244480157,
+              "4": 0.0006214645851696132,
+              "5": 2.093566002864328e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.1840980221963008,
+            "token_probs": {
+              "2": 0.6402274274999767,
+              "1": 0.31202190981002353,
+              "3": 0.04710826244480157,
+              "4": 0.0006214645851696132,
+              "5": 2.093566002864328e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.1840980221963008,
+            "token_probs": {
+              "2": 0.6402274274999767,
+              "1": 0.31202190981002353,
+              "3": 0.04710826244480157,
+              "4": 0.0006214645851696132,
+              "5": 2.093566002864328e-05
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.27465743728665504,
+            "token_probs": {
+              "2": 0.5858046020387041,
+              "3": 0.21216436700951316,
+              "1": 0.1731635096041063,
+              "4": 0.026973672301815844,
+              "5": 0.001893849045860521
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.27465743728665504,
+            "token_probs": {
+              "2": 0.5858046020387041,
+              "3": 0.21216436700951316,
+              "1": 0.1731635096041063,
+              "4": 0.026973672301815844,
+              "5": 0.001893849045860521
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.27465743728665504,
+            "token_probs": {
+              "2": 0.5858046020387041,
+              "3": 0.21216436700951316,
+              "1": 0.1731635096041063,
+              "4": 0.026973672301815844,
+              "5": 0.001893849045860521
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 6.722792185616894e-05,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 6.722792185616894e-05,
+          "Termination event language is interpreted correctly, including double negatives.": 0.0022924750176730514,
+          "Non-standard or buried compliance exceptions are not missed.": 0.0375585205505657,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.04106715493972647
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 6.874977311510594e-05,
+            "token_probs": {
+              "1": 0.9997644183318223,
+              "2": 0.00021653991401579946,
+              "5": 9.22138175032517e-06,
+              "3": 7.887465791458575e-06,
+              "4": 1.9329066201354775e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 6.646699622670046e-05,
+            "token_probs": {
+              "1": 0.9997743392609186,
+              "2": 0.00020662595348841536,
+              "5": 9.664024445332148e-06,
+              "3": 7.526349805645876e-06,
+              "4": 1.8444113419220375e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 6.646699622670046e-05,
+            "token_probs": {
+              "1": 0.9997743392609186,
+              "2": 0.00020662595348841536,
+              "5": 9.664024445332148e-06,
+              "3": 7.526349805645876e-06,
+              "4": 1.8444113419220375e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0022924750176730514,
+            "token_probs": {
+              "1": 0.9916231864098743,
+              "2": 0.007811469327408438,
+              "3": 0.0004271342468499713,
+              "5": 8.953220198196193e-05,
+              "4": 4.867781388532586e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0022924750176730514,
+            "token_probs": {
+              "1": 0.9916231864098743,
+              "2": 0.007811469327408438,
+              "3": 0.0004271342468499713,
+              "5": 8.953220198196193e-05,
+              "4": 4.867781388532586e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0022924750176730514,
+            "token_probs": {
+              "1": 0.9916231864098743,
+              "2": 0.007811469327408438,
+              "3": 0.0004271342468499713,
+              "5": 8.953220198196193e-05,
+              "4": 4.867781388532586e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.03753235797827897,
+            "token_probs": {
+              "1": 0.8633696206107867,
+              "2": 0.1243801941158605,
+              "3": 0.011213214583704521,
+              "4": 0.0008250741287467131,
+              "5": 0.00021189656090154674
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.03753235797827897,
+            "token_probs": {
+              "1": 0.8633696206107867,
+              "2": 0.1243801941158605,
+              "3": 0.011213214583704521,
+              "4": 0.0008250741287467131,
+              "5": 0.00021189656090154674
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.03761084569513917,
+            "token_probs": {
+              "1": 0.8632200314058962,
+              "2": 0.12435863633400482,
+              "3": 0.011387825635818258,
+              "4": 0.0008249313222070948,
+              "5": 0.00020857530207351693
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04106715493972647,
+            "token_probs": {
+              "1": 0.8517892371780641,
+              "2": 0.1347726140153655,
+              "3": 0.011413981116699449,
+              "4": 0.0014286272493423565,
+              "5": 0.0005955404405286067
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04106715493972647,
+            "token_probs": {
+              "1": 0.8517892371780641,
+              "2": 0.1347726140153655,
+              "3": 0.011413981116699449,
+              "4": 0.0014286272493423565,
+              "5": 0.0005955404405286067
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04106715493972647,
+            "token_probs": {
+              "1": 0.8517892371780641,
+              "2": 0.1347726140153655,
+              "3": 0.011413981116699449,
+              "4": 0.0014286272493423565,
+              "5": 0.0005955404405286067
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00014973821843130986,
+      "Termination event language is interpreted correctly, including double negatives.": 0.09936226698130542,
+      "Non-standard or buried compliance exceptions are not missed.": 0.1840980221963008,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.27465743728665504
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-004",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.001996172748339193,
+    "candidates": [
+      "MISMATCH",
+      "MISMATCH",
+      "MISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.001996172748339193,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.001996172748339193,
+          "Termination event language is interpreted correctly, including double negatives.": 0.02471359832690491,
+          "Non-standard or buried compliance exceptions are not missed.": 0.09354449164756674,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.44972636226897333
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001996172748339193,
+            "token_probs": {
+              "1": 0.9941745774927874,
+              "2": 0.004676442732441606,
+              "3": 0.0005945429743036547,
+              "5": 0.00045585191090566227,
+              "4": 9.858488956173596e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001996172748339193,
+            "token_probs": {
+              "1": 0.9941745774927874,
+              "2": 0.004676442732441606,
+              "3": 0.0005945429743036547,
+              "5": 0.00045585191090566227,
+              "4": 9.858488956173596e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.001996172748339193,
+            "token_probs": {
+              "1": 0.9941745774927874,
+              "2": 0.004676442732441606,
+              "3": 0.0005945429743036547,
+              "5": 0.00045585191090566227,
+              "4": 9.858488956173596e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.02471359832690491,
+            "token_probs": {
+              "1": 0.916513610273295,
+              "2": 0.0729173752832964,
+              "3": 0.007806462799726388,
+              "5": 0.0020364374938236637,
+              "4": 0.0007261141498585959
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.02471359832690491,
+            "token_probs": {
+              "1": 0.916513610273295,
+              "2": 0.0729173752832964,
+              "3": 0.007806462799726388,
+              "5": 0.0020364374938236637,
+              "4": 0.0007261141498585959
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.02471359832690491,
+            "token_probs": {
+              "1": 0.916513610273295,
+              "2": 0.0729173752832964,
+              "3": 0.007806462799726388,
+              "5": 0.0020364374938236637,
+              "4": 0.0007261141498585959
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09354449164756674,
+            "token_probs": {
+              "1": 0.6903799092122256,
+              "2": 0.26203866492804967,
+              "3": 0.03716498553378012,
+              "5": 0.006560009616823264,
+              "4": 0.003856430709121342
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09354449164756674,
+            "token_probs": {
+              "1": 0.6903799092122256,
+              "2": 0.26203866492804967,
+              "3": 0.03716498553378012,
+              "5": 0.006560009616823264,
+              "4": 0.003856430709121342
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09354449164756674,
+            "token_probs": {
+              "1": 0.6903799092122256,
+              "2": 0.26203866492804967,
+              "3": 0.03716498553378012,
+              "5": 0.006560009616823264,
+              "4": 0.003856430709121342
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.44972636226897333,
+            "token_probs": {
+              "2": 0.32717576571409795,
+              "3": 0.254804742540126,
+              "5": 0.16451430654787072,
+              "1": 0.15215086116788518,
+              "4": 0.10135432403002012
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "3",
+            "expected_score": 0.44972636226897333,
+            "token_probs": {
+              "3": 0.254804742540126,
+              "2": 0.32717576571409795,
+              "5": 0.16451430654787072,
+              "1": 0.15215086116788518,
+              "4": 0.10135432403002012
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.44972636226897333,
+            "token_probs": {
+              "2": 0.32717576571409795,
+              "3": 0.254804742540126,
+              "5": 0.16451430654787072,
+              "1": 0.15215086116788518,
+              "4": 0.10135432403002012
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.001969993689190885,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.001969993689190885,
+          "Termination event language is interpreted correctly, including double negatives.": 0.024204365069914257,
+          "Non-standard or buried compliance exceptions are not missed.": 0.09391560328210963,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.4599920882249083
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001969993765805588,
+            "token_probs": {
+              "1": 0.9942552080623778,
+              "2": 0.004604315257605577,
+              "3": 0.0005945912782644469,
+              "5": 0.0004488210438312701,
+              "4": 9.70643579209338e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001969993765805588,
+            "token_probs": {
+              "1": 0.9942552080623778,
+              "2": 0.004604315257605577,
+              "3": 0.0005945912782644469,
+              "5": 0.0004488210438312701,
+              "4": 9.70643579209338e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0019699935359614794,
+            "token_probs": {
+              "1": 0.9942552087326371,
+              "2": 0.004604314720408579,
+              "3": 0.0005945912088919926,
+              "5": 0.00044882099146619447,
+              "4": 9.706434659619195e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.024204365069914253,
+            "token_probs": {
+              "1": 0.9186366466813621,
+              "2": 0.07083765501821658,
+              "3": 0.007703237614148394,
+              "5": 0.002105947974324625,
+              "4": 0.000716512711948383
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.024204365069914253,
+            "token_probs": {
+              "1": 0.9186366466813621,
+              "2": 0.07083765501821658,
+              "3": 0.007703237614148394,
+              "5": 0.002105947974324625,
+              "4": 0.000716512711948383
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.024204365069914253,
+            "token_probs": {
+              "1": 0.9186366466813621,
+              "2": 0.07083765501821658,
+              "3": 0.007703237614148394,
+              "5": 0.002105947974324625,
+              "4": 0.000716512711948383
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09391560328210963,
+            "token_probs": {
+              "1": 0.6898630069670258,
+              "2": 0.26184245535242207,
+              "3": 0.037721982226178834,
+              "5": 0.006658326960539248,
+              "4": 0.003914228493833915
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09391560328210963,
+            "token_probs": {
+              "1": 0.6898630069670258,
+              "2": 0.26184245535242207,
+              "3": 0.037721982226178834,
+              "5": 0.006658326960539248,
+              "4": 0.003914228493833915
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09391560328210963,
+            "token_probs": {
+              "1": 0.6898630069670258,
+              "2": 0.26184245535242207,
+              "3": 0.037721982226178834,
+              "5": 0.006658326960539248,
+              "4": 0.003914228493833915
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.45999208822490834,
+            "token_probs": {
+              "2": 0.3150556945914233,
+              "3": 0.25315436257349516,
+              "5": 0.1767302274908791,
+              "1": 0.15116537427830123,
+              "4": 0.10389434106590104
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.45999208822490834,
+            "token_probs": {
+              "2": 0.3150556945914233,
+              "3": 0.25315436257349516,
+              "5": 0.1767302274908791,
+              "1": 0.15116537427830123,
+              "4": 0.10389434106590104
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.45999208822490834,
+            "token_probs": {
+              "2": 0.3150556945914233,
+              "3": 0.25315436257349516,
+              "5": 0.1767302274908791,
+              "1": 0.15116537427830123,
+              "4": 0.10389434106590104
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.0019699936125761822,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.0019699936125761822,
+          "Termination event language is interpreted correctly, including double negatives.": 0.024204365069914257,
+          "Non-standard or buried compliance exceptions are not missed.": 0.09391560328210963,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.4599920882249083
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001969993765805588,
+            "token_probs": {
+              "1": 0.9942552080623778,
+              "2": 0.004604315257605577,
+              "3": 0.0005945912782644469,
+              "5": 0.0004488210438312701,
+              "4": 9.70643579209338e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0019699935359614794,
+            "token_probs": {
+              "1": 0.9942552087326371,
+              "2": 0.004604314720408579,
+              "3": 0.0005945912088919926,
+              "5": 0.00044882099146619447,
+              "4": 9.706434659619195e-05
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0019699935359614794,
+            "token_probs": {
+              "1": 0.9942552087326371,
+              "2": 0.004604314720408579,
+              "3": 0.0005945912088919926,
+              "5": 0.00044882099146619447,
+              "4": 9.706434659619195e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.024204365069914253,
+            "token_probs": {
+              "1": 0.9186366466813621,
+              "2": 0.07083765501821658,
+              "3": 0.007703237614148394,
+              "5": 0.002105947974324625,
+              "4": 0.000716512711948383
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.024204365069914253,
+            "token_probs": {
+              "1": 0.9186366466813621,
+              "2": 0.07083765501821658,
+              "3": 0.007703237614148394,
+              "5": 0.002105947974324625,
+              "4": 0.000716512711948383
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.024204365069914253,
+            "token_probs": {
+              "1": 0.9186366466813621,
+              "2": 0.07083765501821658,
+              "3": 0.007703237614148394,
+              "5": 0.002105947974324625,
+              "4": 0.000716512711948383
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.09391560328210963,
+            "token_probs": {
+              "1": 0.6898630069670258,
+              "2": 0.26184245535242207,
+              "3": 0.037721982226178834,
+              "5": 0.006658326960539248,
+              "4": 0.003914228493833915
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.09391560328210963,
+            "token_probs": {
+              "1": 0.6898630069670258,
+              "2": 0.26184245535242207,
+              "3": 0.037721982226178834,
+              "5": 0.006658326960539248,
+              "4": 0.003914228493833915
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.09391560328210963,
+            "token_probs": {
+              "1": 0.6898630069670258,
+              "2": 0.26184245535242207,
+              "3": 0.037721982226178834,
+              "5": 0.006658326960539248,
+              "4": 0.003914228493833915
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.45999208822490834,
+            "token_probs": {
+              "2": 0.3150556945914233,
+              "3": 0.25315436257349516,
+              "5": 0.1767302274908791,
+              "1": 0.15116537427830123,
+              "4": 0.10389434106590104
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.45999208822490834,
+            "token_probs": {
+              "2": 0.3150556945914233,
+              "3": 0.25315436257349516,
+              "5": 0.1767302274908791,
+              "1": 0.15116537427830123,
+              "4": 0.10389434106590104
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.45999208822490834,
+            "token_probs": {
+              "3": 0.25315436257349516,
+              "2": 0.3150556945914233,
+              "5": 0.1767302274908791,
+              "1": 0.15116537427830123,
+              "4": 0.10389434106590104
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.001996172748339193,
+      "Termination event language is interpreted correctly, including double negatives.": 0.02471359832690491,
+      "Non-standard or buried compliance exceptions are not missed.": 0.09354449164756674,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.44972636226897333
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-005",
+    "verifier_version": "v2",
+    "final_decision": "MATCH",
+    "confidence_score": 0.003942162464378979,
+    "candidates": [
+      "MATCH",
+      "MATCH",
+      "MATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.003942162464378979,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.7497317716988338,
+          "Termination event language is interpreted correctly, including double negatives.": 0.01403177299986474,
+          "Non-standard or buried compliance exceptions are not missed.": 0.003942162464378979,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.07532546520904616
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7497317716988338,
+            "token_probs": {
+              "5": 0.6903842016436552,
+              "1": 0.182933612940802,
+              "3": 0.07391186103377699,
+              "2": 0.03437220749606898,
+              "4": 0.01839811688569703
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7497317716988338,
+            "token_probs": {
+              "5": 0.6903842016436552,
+              "1": 0.182933612940802,
+              "3": 0.07391186103377699,
+              "2": 0.03437220749606898,
+              "4": 0.01839811688569703
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7497317716988338,
+            "token_probs": {
+              "5": 0.6903842016436552,
+              "1": 0.182933612940802,
+              "3": 0.07391186103377699,
+              "2": 0.03437220749606898,
+              "4": 0.01839811688569703
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.01403177299986474,
+            "token_probs": {
+              "1": 0.9632668852042261,
+              "2": 0.02488040269320066,
+              "3": 0.007952254339274817,
+              "5": 0.0036408073378130963,
+              "4": 0.00025965042548542727
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.01403177299986474,
+            "token_probs": {
+              "1": 0.9632668852042261,
+              "2": 0.02488040269320066,
+              "3": 0.007952254339274817,
+              "5": 0.0036408073378130963,
+              "4": 0.00025965042548542727
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.01403177299986474,
+            "token_probs": {
+              "1": 0.9632668852042261,
+              "2": 0.02488040269320066,
+              "3": 0.007952254339274817,
+              "5": 0.0036408073378130963,
+              "4": 0.00025965042548542727
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.003942162464378979,
+            "token_probs": {
+              "1": 0.988568895595054,
+              "2": 0.008824289926455868,
+              "3": 0.0016841452043951446,
+              "5": 0.0008080616999846753,
+              "4": 0.00011460757411035186
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.003942162464378979,
+            "token_probs": {
+              "1": 0.988568895595054,
+              "2": 0.008824289926455868,
+              "3": 0.0016841452043951446,
+              "5": 0.0008080616999846753,
+              "4": 0.00011460757411035186
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.003942162464378979,
+            "token_probs": {
+              "1": 0.988568895595054,
+              "2": 0.008824289926455868,
+              "3": 0.0016841452043951446,
+              "5": 0.0008080616999846753,
+              "4": 0.00011460757411035186
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.07532546520904616,
+            "token_probs": {
+              "1": 0.7904090382598566,
+              "2": 0.14851345815067798,
+              "3": 0.04321988029524031,
+              "5": 0.012775772212350586,
+              "4": 0.005081851081874562
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.07532546520904616,
+            "token_probs": {
+              "1": 0.7904090382598566,
+              "2": 0.14851345815067798,
+              "3": 0.04321988029524031,
+              "5": 0.012775772212350586,
+              "4": 0.005081851081874562
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.07532546520904616,
+            "token_probs": {
+              "1": 0.7904090382598566,
+              "2": 0.14851345815067798,
+              "3": 0.04321988029524031,
+              "5": 0.012775772212350586,
+              "4": 0.005081851081874562
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.003883727316096848,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.7481052232469407,
+          "Termination event language is interpreted correctly, including double negatives.": 0.01461859300623873,
+          "Non-standard or buried compliance exceptions are not missed.": 0.003883727316096848,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.07709644332898508
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7497317768481155,
+            "token_probs": {
+              "5": 0.6903842080140163,
+              "1": 0.18293360917693327,
+              "3": 0.07391185951303657,
+              "2": 0.034372206788859,
+              "4": 0.018398116507154807
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7472919464463534,
+            "token_probs": {
+              "5": 0.6874046882227832,
+              "1": 0.1850124564206842,
+              "3": 0.0747517986377371,
+              "2": 0.034223867268789954,
+              "4": 0.018607189450005543
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7472919464463534,
+            "token_probs": {
+              "5": 0.6874046882227832,
+              "1": 0.1850124564206842,
+              "3": 0.0747517986377371,
+              "2": 0.034223867268789954,
+              "4": 0.018607189450005543
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.01461859300623873,
+            "token_probs": {
+              "1": 0.9608432532000318,
+              "2": 0.027257025856046373,
+              "3": 0.008057159532136947,
+              "5": 0.0035753428692799024,
+              "4": 0.00026721854250501243
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.01461859300623873,
+            "token_probs": {
+              "1": 0.9608432532000318,
+              "2": 0.027257025856046373,
+              "3": 0.008057159532136947,
+              "5": 0.0035753428692799024,
+              "4": 0.00026721854250501243
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.01461859300623873,
+            "token_probs": {
+              "1": 0.9608432532000318,
+              "2": 0.027257025856046373,
+              "3": 0.008057159532136947,
+              "5": 0.0035753428692799024,
+              "4": 0.00026721854250501243
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0038837273160968475,
+            "token_probs": {
+              "1": 0.9887287415950651,
+              "2": 0.008688887614729988,
+              "3": 0.001684417696849218,
+              "5": 0.0007833269758921848,
+              "4": 0.00011462611746340907
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0038837273160968475,
+            "token_probs": {
+              "1": 0.9887287415950651,
+              "2": 0.008688887614729988,
+              "3": 0.001684417696849218,
+              "5": 0.0007833269758921848,
+              "4": 0.00011462611746340907
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0038837273160968475,
+            "token_probs": {
+              "1": 0.9887287415950651,
+              "2": 0.008688887614729988,
+              "3": 0.001684417696849218,
+              "5": 0.0007833269758921848,
+              "4": 0.00011462611746340907
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.07709644332898508,
+            "token_probs": {
+              "1": 0.7867494226731001,
+              "2": 0.15015375047855328,
+              "3": 0.04438536386125496,
+              "5": 0.013326906153602424,
+              "4": 0.0053845568334891245
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.07709644332898508,
+            "token_probs": {
+              "1": 0.7867494226731001,
+              "2": 0.15015375047855328,
+              "3": 0.04438536386125496,
+              "5": 0.013326906153602424,
+              "4": 0.0053845568334891245
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.07709644332898508,
+            "token_probs": {
+              "1": 0.7867494226731001,
+              "2": 0.15015375047855328,
+              "3": 0.04438536386125496,
+              "5": 0.013326906153602424,
+              "4": 0.0053845568334891245
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.003883727316096848,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.7481052232469407,
+          "Termination event language is interpreted correctly, including double negatives.": 0.01461859300623873,
+          "Non-standard or buried compliance exceptions are not missed.": 0.003883727316096848,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.07709644332898508
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7497317768481155,
+            "token_probs": {
+              "5": 0.6903842080140163,
+              "1": 0.18293360917693327,
+              "3": 0.07391185951303657,
+              "2": 0.034372206788859,
+              "4": 0.018398116507154807
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7472919464463534,
+            "token_probs": {
+              "5": 0.6874046882227832,
+              "1": 0.1850124564206842,
+              "3": 0.0747517986377371,
+              "2": 0.034223867268789954,
+              "4": 0.018607189450005543
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.7472919464463534,
+            "token_probs": {
+              "5": 0.6874046882227832,
+              "1": 0.1850124564206842,
+              "3": 0.0747517986377371,
+              "2": 0.034223867268789954,
+              "4": 0.018607189450005543
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.01461859300623873,
+            "token_probs": {
+              "1": 0.9608432532000318,
+              "2": 0.027257025856046373,
+              "3": 0.008057159532136947,
+              "5": 0.0035753428692799024,
+              "4": 0.00026721854250501243
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.01461859300623873,
+            "token_probs": {
+              "1": 0.9608432532000318,
+              "2": 0.027257025856046373,
+              "3": 0.008057159532136947,
+              "5": 0.0035753428692799024,
+              "4": 0.00026721854250501243
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.01461859300623873,
+            "token_probs": {
+              "1": 0.9608432532000318,
+              "2": 0.027257025856046373,
+              "3": 0.008057159532136947,
+              "5": 0.0035753428692799024,
+              "4": 0.00026721854250501243
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0038837273160968475,
+            "token_probs": {
+              "1": 0.9887287415950651,
+              "2": 0.008688887614729988,
+              "3": 0.001684417696849218,
+              "5": 0.0007833269758921848,
+              "4": 0.00011462611746340907
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0038837273160968475,
+            "token_probs": {
+              "1": 0.9887287415950651,
+              "2": 0.008688887614729988,
+              "3": 0.001684417696849218,
+              "5": 0.0007833269758921848,
+              "4": 0.00011462611746340907
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0038837273160968475,
+            "token_probs": {
+              "1": 0.9887287415950651,
+              "2": 0.008688887614729988,
+              "3": 0.001684417696849218,
+              "5": 0.0007833269758921848,
+              "4": 0.00011462611746340907
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.07709644332898508,
+            "token_probs": {
+              "1": 0.7867494226731001,
+              "2": 0.15015375047855328,
+              "3": 0.04438536386125496,
+              "5": 0.013326906153602424,
+              "4": 0.0053845568334891245
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.07709644332898508,
+            "token_probs": {
+              "1": 0.7867494226731001,
+              "2": 0.15015375047855328,
+              "3": 0.04438536386125496,
+              "5": 0.013326906153602424,
+              "4": 0.0053845568334891245
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.07709644332898508,
+            "token_probs": {
+              "1": 0.7867494226731001,
+              "2": 0.15015375047855328,
+              "3": 0.04438536386125496,
+              "5": 0.013326906153602424,
+              "4": 0.0053845568334891245
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.7497317716988338,
+      "Termination event language is interpreted correctly, including double negatives.": 0.01403177299986474,
+      "Non-standard or buried compliance exceptions are not missed.": 0.003942162464378979,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.07532546520904616
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-006",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.0029397203113978886,
+    "candidates": [
+      "The provided excerpt states that the Cross-Default Threshold Amount is specified as USD 1,000,000 multiplied by 10, which results in a Cross-Default Threshold Amount of USD 10,000,000. This meets the standard policy requirement that the cross-default threshold must be at least $10,000,000. There is no mention of any deviation from standard termination rights in the given excerpt.\n\nMATCH",
+      "MISMATCH",
+      "MISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.615494508885382,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.999951729890394,
+          "Termination event language is interpreted correctly, including double negatives.": 0.615494508885382,
+          "Non-standard or buried compliance exceptions are not missed.": 0.706627354373987,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.9759523194277339
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.999951729890394,
+            "token_probs": {
+              "5": 0.9998404492977846,
+              "4": 0.00012730691683459657,
+              "3": 3.119790168917156e-05,
+              "2": 8.058165555135909e-07,
+              "1": 2.400671361023905e-07
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.999951729890394,
+            "token_probs": {
+              "5": 0.9998404492977846,
+              "4": 0.00012730691683459657,
+              "3": 3.119790168917156e-05,
+              "2": 8.058165555135909e-07,
+              "1": 2.400671361023905e-07
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.999951729890394,
+            "token_probs": {
+              "5": 0.9998404492977846,
+              "4": 0.00012730691683459657,
+              "3": 3.119790168917156e-05,
+              "2": 8.058165555135909e-07,
+              "1": 2.400671361023905e-07
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.615494508885382,
+            "token_probs": {
+              "5": 0.4215505692656275,
+              "3": 0.19912637734115948,
+              "1": 0.18130662979319617,
+              "2": 0.10826313350167563,
+              "4": 0.0897532900983411
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.615494508885382,
+            "token_probs": {
+              "5": 0.4215505692656275,
+              "3": 0.19912637734115948,
+              "1": 0.18130662979319617,
+              "2": 0.10826313350167563,
+              "4": 0.0897532900983411
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.615494508885382,
+            "token_probs": {
+              "5": 0.4215505692656275,
+              "3": 0.19912637734115948,
+              "1": 0.18130662979319617,
+              "2": 0.10826313350167563,
+              "4": 0.0897532900983411
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.7069532549015658,
+            "token_probs": {
+              "5": 0.36621657503657695,
+              "3": 0.26792976987607026,
+              "4": 0.24017069350199846,
+              "2": 0.10657509920181929,
+              "1": 0.019107862383535033
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.7069532549015658,
+            "token_probs": {
+              "5": 0.36621657503657695,
+              "3": 0.26792976987607026,
+              "4": 0.24017069350199846,
+              "2": 0.10657509920181929,
+              "1": 0.019107862383535033
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "3",
+            "expected_score": 0.7059755533188296,
+            "token_probs": {
+              "3": 0.26740052576755347,
+              "5": 0.3654931841089135,
+              "4": 0.23969628214922822,
+              "2": 0.10803957885687225,
+              "1": 0.019370429117432673
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.9759523194277337,
+            "token_probs": {
+              "5": 0.9177154366997832,
+              "4": 0.06858935384711654,
+              "3": 0.01350604456720895,
+              "2": 0.00016738023603440907,
+              "1": 2.1784649856980294e-05
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "5",
+            "expected_score": 0.9759523194277337,
+            "token_probs": {
+              "5": 0.9177154366997832,
+              "4": 0.06858935384711654,
+              "3": 0.01350604456720895,
+              "2": 0.00016738023603440907,
+              "1": 2.1784649856980294e-05
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.9759523194277337,
+            "token_probs": {
+              "5": 0.9177154366997832,
+              "4": 0.06858935384711654,
+              "3": 0.01350604456720895,
+              "2": 0.00016738023603440907,
+              "1": 2.1784649856980294e-05
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      },
+      {
+        "aggregate_score": 0.0029397203113978886,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.062230710033034736,
+          "Termination event language is interpreted correctly, including double negatives.": 0.0029397203113978886,
+          "Non-standard or buried compliance exceptions are not missed.": 0.009364946509669151,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.045389408021294674
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.06235409600549562,
+            "token_probs": {
+              "1": 0.8253395281080177,
+              "2": 0.13058766276718378,
+              "3": 0.02611917572266974,
+              "5": 0.012729469603072545,
+              "4": 0.005224163799056349
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0621690170468043,
+            "token_probs": {
+              "1": 0.8255024248071667,
+              "2": 0.13061345622794357,
+              "3": 0.02612433473937778,
+              "5": 0.012534589803982255,
+              "4": 0.005225194421529681
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0621690170468043,
+            "token_probs": {
+              "1": 0.8255024248071667,
+              "2": 0.13061345622794357,
+              "3": 0.02612433473937778,
+              "5": 0.012534589803982255,
+              "4": 0.005225194421529681
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.002939720311397889,
+            "token_probs": {
+              "1": 0.9944724840719705,
+              "2": 0.0030202436420691567,
+              "5": 0.0017755096426130405,
+              "3": 0.0005586888969710879,
+              "4": 0.00017307374637602074
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.002939720311397889,
+            "token_probs": {
+              "1": 0.9944724840719705,
+              "2": 0.0030202436420691567,
+              "5": 0.0017755096426130405,
+              "3": 0.0005586888969710879,
+              "4": 0.00017307374637602074
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.002939720311397889,
+            "token_probs": {
+              "1": 0.9944724840719705,
+              "2": 0.0030202436420691567,
+              "5": 0.0017755096426130405,
+              "3": 0.0005586888969710879,
+              "4": 0.00017307374637602074
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.009480967965017928,
+            "token_probs": {
+              "1": 0.97552161200662,
+              "2": 0.017317583011715765,
+              "3": 0.003573685243396481,
+              "5": 0.0026975591467593885,
+              "4": 0.0008895605915084779
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.009306935781994763,
+            "token_probs": {
+              "1": 0.9759186989300148,
+              "2": 0.01705603792418613,
+              "3": 0.0035197123639735743,
+              "5": 0.0026156281303694063,
+              "4": 0.0008899226514560473
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.009306935781994763,
+            "token_probs": {
+              "1": 0.9759186989300148,
+              "2": 0.01705603792418613,
+              "3": 0.0035197123639735743,
+              "5": 0.0026156281303694063,
+              "4": 0.0008899226514560473
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04538940802129467,
+            "token_probs": {
+              "1": 0.8563209176839711,
+              "2": 0.11771543394732452,
+              "3": 0.018336532358644395,
+              "5": 0.004287785390385549,
+              "4": 0.003339330619674395
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04538940802129467,
+            "token_probs": {
+              "1": 0.8563209176839711,
+              "2": 0.11771543394732452,
+              "3": 0.018336532358644395,
+              "5": 0.004287785390385549,
+              "4": 0.003339330619674395
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04538940802129467,
+            "token_probs": {
+              "1": 0.8563209176839711,
+              "2": 0.11771543394732452,
+              "3": 0.018336532358644395,
+              "5": 0.004287785390385549,
+              "4": 0.003339330619674395
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.0028986979359417117,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.061343743829534565,
+          "Termination event language is interpreted correctly, including double negatives.": 0.0028986979359417117,
+          "Non-standard or buried compliance exceptions are not missed.": 0.009306935781994763,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.04555635769736562
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.061343743829534565,
+            "token_probs": {
+              "1": 0.8266185061771326,
+              "2": 0.13079003620708973,
+              "3": 0.0253548050483811,
+              "5": 0.01216537131209683,
+              "4": 0.005071281255299671
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.061343743829534565,
+            "token_probs": {
+              "1": 0.8266185061771326,
+              "2": 0.13079003620708973,
+              "3": 0.0253548050483811,
+              "5": 0.01216537131209683,
+              "4": 0.005071281255299671
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.061343743829534565,
+            "token_probs": {
+              "1": 0.8266185061771326,
+              "2": 0.13079003620708973,
+              "3": 0.0253548050483811,
+              "5": 0.01216537131209683,
+              "4": 0.005071281255299671
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0028986979359417117,
+            "token_probs": {
+              "1": 0.9945490993840188,
+              "2": 0.00297364779797646,
+              "5": 0.001748117358977407,
+              "3": 0.0005587318672011979,
+              "4": 0.00017040359182612122
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0028986979359417117,
+            "token_probs": {
+              "1": 0.9945490993840188,
+              "2": 0.00297364779797646,
+              "5": 0.001748117358977407,
+              "3": 0.0005587318672011979,
+              "4": 0.00017040359182612122
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0028986979359417117,
+            "token_probs": {
+              "1": 0.9945490993840188,
+              "2": 0.00297364779797646,
+              "5": 0.001748117358977407,
+              "3": 0.0005587318672011979,
+              "4": 0.00017040359182612122
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.009306935781994763,
+            "token_probs": {
+              "1": 0.9759186989300148,
+              "2": 0.01705603792418613,
+              "3": 0.0035197123639735743,
+              "5": 0.0026156281303694063,
+              "4": 0.0008899226514560473
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.009306935781994763,
+            "token_probs": {
+              "1": 0.9759186989300148,
+              "2": 0.01705603792418613,
+              "3": 0.0035197123639735743,
+              "5": 0.0026156281303694063,
+              "4": 0.0008899226514560473
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.009306935781994763,
+            "token_probs": {
+              "1": 0.9759186989300148,
+              "2": 0.01705603792418613,
+              "3": 0.0035197123639735743,
+              "5": 0.0026156281303694063,
+              "4": 0.0008899226514560473
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04555635769736562,
+            "token_probs": {
+              "1": 0.8561593619016178,
+              "2": 0.11769323771676486,
+              "3": 0.018333066110069345,
+              "5": 0.004423058037914396,
+              "4": 0.0033912762336337846
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04555635769736562,
+            "token_probs": {
+              "1": 0.8561593619016178,
+              "2": 0.11769323771676486,
+              "3": 0.018333066110069345,
+              "5": 0.004423058037914396,
+              "4": 0.0033912762336337846
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04555635769736562,
+            "token_probs": {
+              "1": 0.8561593619016178,
+              "2": 0.11769323771676486,
+              "3": 0.018333066110069345,
+              "5": 0.004423058037914396,
+              "4": 0.0033912762336337846
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.062230710033034736,
+      "Termination event language is interpreted correctly, including double negatives.": 0.0029397203113978886,
+      "Non-standard or buried compliance exceptions are not missed.": 0.009364946509669151,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.045389408021294674
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-007",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 0.00020319601525966495,
+    "candidates": [
+      "MISMATCH",
+      "This excerpt pertains to the termination rights under an ISDA Master Agreement, specifically addressing the conditions under which Party A can terminate the agreement in the event of an Event of Default. The text states that Party A has the right to terminate the transaction unless the Event of Default is waived, which aligns with standard termination rights provided in ISDA agreements.\n\nHowever, the provided text does not mention anything about a cross-default threshold or specify any monetary amounts related to termination or default events. Therefore, based on the information given, we cannot determine compliance with a specific policy regarding a cross-default threshold of at least $10,000,000. \n\nSince the provided text does not address the cross-default threshold, we cannot confirm full compliance with all standard policies mentioned in the question.\n\nMISMATCH",
+      "This excerpt from the ISDA Master Agreement specifies that Party A retains the right to terminate the transaction under Section 6(a) without any prohibition, provided that the Event of Default is not waived. This statement pertains to the termination rights but does not directly address the cross-default threshold or specify any monetary limits for such termination.\n\nThe cross-default threshold of at least $10,000,000 and standard termination rights are separate clauses typically found in the ISDA Master Agreement. The given text focuses on the condition under which Party A can exercise its termination rights, which aligns with the standard policy of maintaining such rights unless explicitly waived.\n\nSince the provided excerpt does not contradict the standard policies regarding termination rights and does not specify a cross-default threshold, it appears to be compliant with those aspects of standard policies.\n\nMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 0.00020319601525966495,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00020319601525966495,
+          "Termination event language is interpreted correctly, including double negatives.": 0.01314917085670344,
+          "Non-standard or buried compliance exceptions are not missed.": 0.03941863777398183,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.12637803349155005
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.00020319601525966495,
+            "token_probs": {
+              "1": 0.999347905180051,
+              "2": 0.000570269028866804,
+              "3": 3.9418420402252826e-05,
+              "5": 3.645607932788096e-05,
+              "4": 5.951291351942087e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.00020319601525966495,
+            "token_probs": {
+              "1": 0.999347905180051,
+              "2": 0.000570269028866804,
+              "3": 3.9418420402252826e-05,
+              "5": 3.645607932788096e-05,
+              "4": 5.951291351942087e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00020319601525966495,
+            "token_probs": {
+              "1": 0.999347905180051,
+              "2": 0.000570269028866804,
+              "3": 3.9418420402252826e-05,
+              "5": 3.645607932788096e-05,
+              "4": 5.951291351942087e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.013149170856703443,
+            "token_probs": {
+              "1": 0.9563796431045168,
+              "2": 0.03766683541371708,
+              "3": 0.004160582173540743,
+              "5": 0.0012298657413397974,
+              "4": 0.000563073566885338
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.013149170856703443,
+            "token_probs": {
+              "1": 0.9563796431045168,
+              "2": 0.03766683541371708,
+              "3": 0.004160582173540743,
+              "5": 0.0012298657413397974,
+              "4": 0.000563073566885338
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.013149170856703443,
+            "token_probs": {
+              "1": 0.9563796431045168,
+              "2": 0.03766683541371708,
+              "3": 0.004160582173540743,
+              "5": 0.0012298657413397974,
+              "4": 0.000563073566885338
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.03941863777398183,
+            "token_probs": {
+              "1": 0.8672069830480368,
+              "2": 0.1137528147147584,
+              "3": 0.015156095621228695,
+              "5": 0.0019572252907831904,
+              "4": 0.0019268813251929256
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.03941863777398183,
+            "token_probs": {
+              "1": 0.8672069830480368,
+              "2": 0.1137528147147584,
+              "3": 0.015156095621228695,
+              "5": 0.0019572252907831904,
+              "4": 0.0019268813251929256
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.03941863777398183,
+            "token_probs": {
+              "1": 0.8672069830480368,
+              "2": 0.1137528147147584,
+              "3": 0.015156095621228695,
+              "5": 0.0019572252907831904,
+              "4": 0.0019268813251929256
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.12637803349155005,
+            "token_probs": {
+              "1": 0.6183206915896503,
+              "2": 0.29667351002616044,
+              "3": 0.06027288658085215,
+              "5": 0.014094115368324153,
+              "4": 0.010638796435012953
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.12637803349155005,
+            "token_probs": {
+              "1": 0.6183206915896503,
+              "2": 0.29667351002616044,
+              "3": 0.06027288658085215,
+              "5": 0.014094115368324153,
+              "4": 0.010638796435012953
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.12637803349155005,
+            "token_probs": {
+              "1": 0.6183206915896503,
+              "2": 0.29667351002616044,
+              "3": 0.06027288658085215,
+              "5": 0.014094115368324153,
+              "4": 0.010638796435012953
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.00018354454989372369,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00018354454989372369,
+          "Termination event language is interpreted correctly, including double negatives.": 0.16714128773702794,
+          "Non-standard or buried compliance exceptions are not missed.": 0.0808949532943533,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.15634913912602133
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0001848572514943111,
+            "token_probs": {
+              "1": 0.999308704967052,
+              "2": 0.0006563498905055625,
+              "3": 2.7090808300894008e-05,
+              "5": 5.334496445164725e-06,
+              "4": 2.5198376964116584e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0001848572514943111,
+            "token_probs": {
+              "1": 0.999308704967052,
+              "2": 0.0006563498905055625,
+              "3": 2.7090808300894008e-05,
+              "5": 5.334496445164725e-06,
+              "4": 2.5198376964116584e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.00018091914669254888,
+            "token_probs": {
+              "1": 0.9993212265881543,
+              "2": 0.000646182147141933,
+              "3": 2.525171124638354e-05,
+              "5": 4.972356763297969e-06,
+              "4": 2.3671966941011743e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.16714128773702794,
+            "token_probs": {
+              "2": 0.5564143077701486,
+              "1": 0.38843978903523707,
+              "3": 0.05339745656770958,
+              "4": 0.0016378564650754164,
+              "5": 0.00011059016182946108
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.16714128773702794,
+            "token_probs": {
+              "2": 0.5564143077701486,
+              "1": 0.38843978903523707,
+              "3": 0.05339745656770958,
+              "4": 0.0016378564650754164,
+              "5": 0.00011059016182946108
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.16714128773702794,
+            "token_probs": {
+              "2": 0.5564143077701486,
+              "1": 0.38843978903523707,
+              "3": 0.05339745656770958,
+              "4": 0.0016378564650754164,
+              "5": 0.00011059016182946108
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0808949532943533,
+            "token_probs": {
+              "1": 0.7013128365085797,
+              "2": 0.27463806920712985,
+              "3": 0.02325927829447299,
+              "4": 0.0007360765779322378,
+              "5": 5.3739411885163104e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0808949532943533,
+            "token_probs": {
+              "1": 0.7013128365085797,
+              "2": 0.27463806920712985,
+              "3": 0.02325927829447299,
+              "4": 0.0007360765779322378,
+              "5": 5.3739411885163104e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0808949532943533,
+            "token_probs": {
+              "1": 0.7013128365085797,
+              "2": 0.27463806920712985,
+              "3": 0.02325927829447299,
+              "4": 0.0007360765779322378,
+              "5": 5.3739411885163104e-05
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.15634913912602133,
+            "token_probs": {
+              "1": 0.4630415497482834,
+              "2": 0.4558627559126476,
+              "3": 0.0744175580688976,
+              "4": 0.00601386062704374,
+              "5": 0.0006642756431278221
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.15634913912602133,
+            "token_probs": {
+              "2": 0.4558627559126476,
+              "1": 0.4630415497482834,
+              "3": 0.0744175580688976,
+              "4": 0.00601386062704374,
+              "5": 0.0006642756431278221
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.15634913912602133,
+            "token_probs": {
+              "2": 0.4558627559126476,
+              "1": 0.4630415497482834,
+              "3": 0.0744175580688976,
+              "4": 0.00601386062704374,
+              "5": 0.0006642756431278221
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 0.11717081092104098,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.11717081092104098,
+          "Termination event language is interpreted correctly, including double negatives.": 0.7192647030774904,
+          "Non-standard or buried compliance exceptions are not missed.": 0.252731103116034,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.8176452961131715
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.11717081092104098,
+            "token_probs": {
+              "1": 0.5882874630044661,
+              "2": 0.35681436176897635,
+              "3": 0.053035720142387506,
+              "4": 0.0016523787062673978,
+              "5": 0.00021007637790259435
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.11717081092104098,
+            "token_probs": {
+              "1": 0.5882874630044661,
+              "2": 0.35681436176897635,
+              "3": 0.053035720142387506,
+              "4": 0.0016523787062673978,
+              "5": 0.00021007637790259435
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.11717081092104098,
+            "token_probs": {
+              "1": 0.5882874630044661,
+              "2": 0.35681436176897635,
+              "3": 0.053035720142387506,
+              "4": 0.0016523787062673978,
+              "5": 0.00021007637790259435
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "4",
+            "expected_score": 0.7192647030774904,
+            "token_probs": {
+              "4": 0.482953401009,
+              "3": 0.28838464753420606,
+              "5": 0.20771566945286177,
+              "2": 0.020566636403101763,
+              "1": 0.000379645600830158
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.7192647030774904,
+            "token_probs": {
+              "4": 0.482953401009,
+              "3": 0.28838464753420606,
+              "5": 0.20771566945286177,
+              "2": 0.020566636403101763,
+              "1": 0.000379645600830158
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "4",
+            "expected_score": 0.7192647030774904,
+            "token_probs": {
+              "4": 0.482953401009,
+              "3": 0.28838464753420606,
+              "5": 0.20771566945286177,
+              "2": 0.020566636403101763,
+              "1": 0.000379645600830158
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "2",
+            "expected_score": 0.252731103116034,
+            "token_probs": {
+              "2": 0.5682234446323957,
+              "1": 0.21906965307097073,
+              "3": 0.19637276786239047,
+              "4": 0.015381105630012978,
+              "5": 0.0009530288042301189
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "2",
+            "expected_score": 0.252731103116034,
+            "token_probs": {
+              "2": 0.5682234446323957,
+              "1": 0.21906965307097073,
+              "3": 0.19637276786239047,
+              "4": 0.015381105630012978,
+              "5": 0.0009530288042301189
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "2",
+            "expected_score": 0.252731103116034,
+            "token_probs": {
+              "2": 0.5682234446323957,
+              "1": 0.21906965307097073,
+              "3": 0.19637276786239047,
+              "4": 0.015381105630012978,
+              "5": 0.0009530288042301189
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "5",
+            "expected_score": 0.8176452961131715,
+            "token_probs": {
+              "5": 0.4366466726443441,
+              "4": 0.40383215698992636,
+              "3": 0.1532774071410536,
+              "2": 0.005943208623423159,
+              "1": 0.0003005546012526827
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "4",
+            "expected_score": 0.8176452961131715,
+            "token_probs": {
+              "4": 0.40383215698992636,
+              "5": 0.4366466726443441,
+              "3": 0.1532774071410536,
+              "2": 0.005943208623423159,
+              "1": 0.0003005546012526827
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "5",
+            "expected_score": 0.8176452961131715,
+            "token_probs": {
+              "5": 0.4366466726443441,
+              "4": 0.40383215698992636,
+              "3": 0.1532774071410536,
+              "2": 0.005943208623423159,
+              "1": 0.0003005546012526827
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MATCH"
+      }
+    ],
+    "selected_candidate_index": 0,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MISMATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 0.00020319601525966495,
+      "Termination event language is interpreted correctly, including double negatives.": 0.01314917085670344,
+      "Non-standard or buried compliance exceptions are not missed.": 0.03941863777398183,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.12637803349155005
+    },
+    "passes_threshold": false
+  },
+  {
+    "document_id": "ISDA-008",
+    "verifier_version": "v2",
+    "final_decision": "MISMATCH",
+    "confidence_score": 7.088988590827517e-05,
+    "candidates": [
+      "MISMATCH",
+      "MISMATCH",
+      "MISMATCH"
+    ],
+    "verification_results": [
+      {
+        "aggregate_score": 7.087407073512612e-05,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 7.087407073512612e-05,
+          "Termination event language is interpreted correctly, including double negatives.": 0.0010498689564864695,
+          "Non-standard or buried compliance exceptions are not missed.": 0.0031337432175228244,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.04283291307542728
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 7.087407073512612e-05,
+            "token_probs": {
+              "1": 0.9997747678656639,
+              "2": 0.00019716385764807757,
+              "5": 1.4061072275353882e-05,
+              "3": 1.1933477047164069e-05,
+              "4": 2.0737273655610736e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 7.087407073512612e-05,
+            "token_probs": {
+              "1": 0.9997747678656639,
+              "2": 0.00019716385764807757,
+              "5": 1.4061072275353882e-05,
+              "3": 1.1933477047164069e-05,
+              "4": 2.0737273655610736e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 7.087407073512612e-05,
+            "token_probs": {
+              "1": 0.9997747678656639,
+              "2": 0.00019716385764807757,
+              "5": 1.4061072275353882e-05,
+              "3": 1.1933477047164069e-05,
+              "4": 2.0737273655610736e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0010498689564864695,
+            "token_probs": {
+              "1": 0.9981768317540352,
+              "2": 0.0009391130249707066,
+              "5": 0.0007313819592397421,
+              "3": 0.00012318482124705339,
+              "4": 2.9488440507365163e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0010498689564864695,
+            "token_probs": {
+              "1": 0.9981768317540352,
+              "2": 0.0009391130249707066,
+              "5": 0.0007313819592397421,
+              "3": 0.00012318482124705339,
+              "4": 2.9488440507365163e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0010498689564864695,
+            "token_probs": {
+              "1": 0.9981768317540352,
+              "2": 0.0009391130249707066,
+              "5": 0.0007313819592397421,
+              "3": 0.00012318482124705339,
+              "4": 2.9488440507365163e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0031337432175228244,
+            "token_probs": {
+              "1": 0.9927402127357253,
+              "2": 0.004817927375717862,
+              "5": 0.0012967275616168417,
+              "3": 0.0009052617329148536,
+              "4": 0.00023987059402545366
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0031337432175228244,
+            "token_probs": {
+              "1": 0.9927402127357253,
+              "2": 0.004817927375717862,
+              "5": 0.0012967275616168417,
+              "3": 0.0009052617329148536,
+              "4": 0.00023987059402545366
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0031337432175228244,
+            "token_probs": {
+              "1": 0.9927402127357253,
+              "2": 0.004817927375717862,
+              "5": 0.0012967275616168417,
+              "3": 0.0009052617329148536,
+              "4": 0.00023987059402545366
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.04283291307542729,
+            "token_probs": {
+              "1": 0.8830177921233947,
+              "2": 0.08474063433409898,
+              "3": 0.019205951996698962,
+              "5": 0.009072249336790095,
+              "4": 0.003963372209017293
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.04283291307542729,
+            "token_probs": {
+              "1": 0.8830177921233947,
+              "2": 0.08474063433409898,
+              "3": 0.019205951996698962,
+              "5": 0.009072249336790095,
+              "4": 0.003963372209017293
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.04283291307542729,
+            "token_probs": {
+              "1": 0.8830177921233947,
+              "2": 0.08474063433409898,
+              "3": 0.019205951996698962,
+              "5": 0.009072249336790095,
+              "4": 0.003963372209017293
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 7.088988590827517e-05,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 7.088988590827517e-05,
+          "Termination event language is interpreted correctly, including double negatives.": 0.001067803653706665,
+          "Non-standard or buried compliance exceptions are not missed.": 0.0030717672055964747,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.0448744030099319
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 7.093305502385623e-05,
+            "token_probs": {
+              "1": 0.999774658043143,
+              "2": 0.00019716382497278007,
+              "5": 1.4061069945060059e-05,
+              "3": 1.2027070474449957e-05,
+              "4": 2.0899914645015852e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 7.080354767711304e-05,
+            "token_probs": {
+              "1": 0.9997748928094659,
+              "2": 0.00019716392195063894,
+              "5": 1.4061076861199247e-05,
+              "3": 1.1840613853682038e-05,
+              "4": 2.0415778685507237e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 7.093305502385623e-05,
+            "token_probs": {
+              "1": 0.999774658043143,
+              "2": 0.00019716382497278007,
+              "5": 1.4061069945060059e-05,
+              "3": 1.2027070474449957e-05,
+              "4": 2.0899914645015852e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001067803653706665,
+            "token_probs": {
+              "1": 0.9981710031844242,
+              "2": 0.000924547704606681,
+              "5": 0.0007545938443043777,
+              "3": 0.00012127426699241025,
+              "4": 2.85809996725493e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001067803653706665,
+            "token_probs": {
+              "1": 0.9981710031844242,
+              "2": 0.000924547704606681,
+              "5": 0.0007545938443043777,
+              "3": 0.00012127426699241025,
+              "4": 2.85809996725493e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.001067803653706665,
+            "token_probs": {
+              "1": 0.9981710031844242,
+              "2": 0.000924547704606681,
+              "5": 0.0007545938443043777,
+              "3": 0.00012127426699241025,
+              "4": 2.85809996725493e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0030717672055964747,
+            "token_probs": {
+              "1": 0.9928028570231162,
+              "2": 0.004818232753658781,
+              "5": 0.0012374245107822407,
+              "3": 0.0009053191117299397,
+              "4": 0.00023616660071275835
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0030717672055964747,
+            "token_probs": {
+              "1": 0.9928028570231162,
+              "2": 0.004818232753658781,
+              "5": 0.0012374245107822407,
+              "3": 0.0009053191117299397,
+              "4": 0.00023616660071275835
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0030717672055964747,
+            "token_probs": {
+              "1": 0.9928028570231162,
+              "2": 0.004818232753658781,
+              "5": 0.0012374245107822407,
+              "3": 0.0009053191117299397,
+              "4": 0.00023616660071275835
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0448744030099319,
+            "token_probs": {
+              "1": 0.8770255768066352,
+              "2": 0.08959381246003995,
+              "3": 0.01968114872770203,
+              "5": 0.009443116107414717,
+              "4": 0.004256345898208241
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0448744030099319,
+            "token_probs": {
+              "1": 0.8770255768066352,
+              "2": 0.08959381246003995,
+              "3": 0.01968114872770203,
+              "5": 0.009443116107414717,
+              "4": 0.004256345898208241
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0448744030099319,
+            "token_probs": {
+              "1": 0.8770255768066352,
+              "2": 0.08959381246003995,
+              "3": 0.01968114872770203,
+              "5": 0.009443116107414717,
+              "4": 0.004256345898208241
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      },
+      {
+        "aggregate_score": 7.084671679269411e-05,
+        "criterion_means": {
+          "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 7.084671679269411e-05,
+          "Termination event language is interpreted correctly, including double negatives.": 0.001067803653706665,
+          "Non-standard or buried compliance exceptions are not missed.": 0.0030717672055964747,
+          "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.0448744030099319
+        },
+        "passes_threshold": false,
+        "details": [
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 7.093305502385623e-05,
+            "token_probs": {
+              "1": 0.999774658043143,
+              "2": 0.00019716382497278007,
+              "5": 1.4061069945060059e-05,
+              "3": 1.2027070474449957e-05,
+              "4": 2.0899914645015852e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 7.080354767711304e-05,
+            "token_probs": {
+              "1": 0.9997748928094659,
+              "2": 0.00019716392195063894,
+              "5": 1.4061076861199247e-05,
+              "3": 1.1840613853682038e-05,
+              "4": 2.0415778685507237e-06
+            }
+          },
+          {
+            "criterion": "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 7.080354767711304e-05,
+            "token_probs": {
+              "1": 0.9997748928094659,
+              "2": 0.00019716392195063894,
+              "5": 1.4061076861199247e-05,
+              "3": 1.1840613853682038e-05,
+              "4": 2.0415778685507237e-06
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.001067803653706665,
+            "token_probs": {
+              "1": 0.9981710031844242,
+              "2": 0.000924547704606681,
+              "5": 0.0007545938443043777,
+              "3": 0.00012127426699241025,
+              "4": 2.85809996725493e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.001067803653706665,
+            "token_probs": {
+              "1": 0.9981710031844242,
+              "2": 0.000924547704606681,
+              "5": 0.0007545938443043777,
+              "3": 0.00012127426699241025,
+              "4": 2.85809996725493e-05
+            }
+          },
+          {
+            "criterion": "Termination event language is interpreted correctly, including double negatives.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.001067803653706665,
+            "token_probs": {
+              "1": 0.9981710031844242,
+              "2": 0.000924547704606681,
+              "5": 0.0007545938443043777,
+              "3": 0.00012127426699241025,
+              "4": 2.85809996725493e-05
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0030717672055964747,
+            "token_probs": {
+              "1": 0.9928028570231162,
+              "2": 0.004818232753658781,
+              "5": 0.0012374245107822407,
+              "3": 0.0009053191117299397,
+              "4": 0.00023616660071275835
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0030717672055964747,
+            "token_probs": {
+              "1": 0.9928028570231162,
+              "2": 0.004818232753658781,
+              "5": 0.0012374245107822407,
+              "3": 0.0009053191117299397,
+              "4": 0.00023616660071275835
+            }
+          },
+          {
+            "criterion": "Non-standard or buried compliance exceptions are not missed.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0030717672055964747,
+            "token_probs": {
+              "1": 0.9928028570231162,
+              "2": 0.004818232753658781,
+              "5": 0.0012374245107822407,
+              "3": 0.0009053191117299397,
+              "4": 0.00023616660071275835
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 0,
+            "sampled_token": "1",
+            "expected_score": 0.0448744030099319,
+            "token_probs": {
+              "1": 0.8770255768066352,
+              "2": 0.08959381246003995,
+              "3": 0.01968114872770203,
+              "5": 0.009443116107414717,
+              "4": 0.004256345898208241
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 1,
+            "sampled_token": "1",
+            "expected_score": 0.0448744030099319,
+            "token_probs": {
+              "1": 0.8770255768066352,
+              "2": 0.08959381246003995,
+              "3": 0.01968114872770203,
+              "5": 0.009443116107414717,
+              "4": 0.004256345898208241
+            }
+          },
+          {
+            "criterion": "The overall MATCH/MISMATCH compliance conclusion follows from the clause.",
+            "replicate": 2,
+            "sampled_token": "1",
+            "expected_score": 0.0448744030099319,
+            "token_probs": {
+              "1": 0.8770255768066352,
+              "2": 0.08959381246003995,
+              "3": 0.01968114872770203,
+              "5": 0.009443116107414717,
+              "4": 0.004256345898208241
+            }
+          }
+        ],
+        "config": {
+          "C": 4,
+          "K": 3,
+          "G": 5,
+          "aggregation": "min",
+          "pass_threshold": 0.75
+        },
+        "candidate_label": "MISMATCH"
+      }
+    ],
+    "selected_candidate_index": 1,
+    "verifier_config_summary": {
+      "C": 4,
+      "K": 3,
+      "G": 5,
+      "aggregation": "min",
+      "pass_threshold": 0.75
+    },
+    "expected_status": "MISMATCH",
+    "oracle_verdict": "MATCH",
+    "valid_candidates": 3,
+    "criterion_means": {
+      "Cross-default threshold amounts are interpreted correctly (>= $10M USD standard).": 7.088988590827517e-05,
+      "Termination event language is interpreted correctly, including double negatives.": 0.001067803653706665,
+      "Non-standard or buried compliance exceptions are not missed.": 0.0030717672055964747,
+      "The overall MATCH/MISMATCH compliance conclusion follows from the clause.": 0.0448744030099319
+    },
+    "passes_threshold": false
+  }
+]
