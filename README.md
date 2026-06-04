@@ -15,10 +15,25 @@ Monorepo for document verification using LLMs, SWE-bench agent tooling, and audi
 ## Setup
 
 ```bash
+cp .env.example .env
+# Edit .env — set WORKSPACE_DIR and VLLM_BASE_URL for your environment
+
 python3 -m venv mav-env
 source mav-env/bin/activate
 pip install -r requirements.txt
+pip install -e ./repo   # astropy workspace (if using SWE-bench agent)
 ```
+
+### Environment variables
+
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `WORKSPACE_DIR` | Yes | Root path of this monorepo |
+| `VLLM_BASE_URL` | Yes | vLLM OpenAI-compatible API endpoint |
+| `VLLM_MODEL` | No | Model name (default: `Qwen/Qwen2.5-Coder-32B-Instruct-AWQ`) |
+| `VLLM_API_KEY` | No | API key for vLLM (default: `empty`) |
+
+See `.env.example` for a template. Never commit `.env` — it is gitignored.
 
 ## Document audit
 

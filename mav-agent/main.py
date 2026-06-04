@@ -14,6 +14,7 @@ from langgraph.prebuilt import ToolNode, tools_condition
 
 # IMPORT OUR NEW TOOLS
 from tools import AGENT_TOOLS
+from config import REPO_DIR, VENV_DIR, VLLM_API_KEY, VLLM_BASE_URL, VLLM_MODEL
 
 # 1. THE STATE
 # We add 'add_messages' so LangGraph automatically appends messages instead of overwriting them
@@ -24,9 +25,9 @@ class AgentState(TypedDict):
 
 # 2. THE BRAIN
 llm = ChatOpenAI(
-    model="Qwen/Qwen2.5-Coder-32B-Instruct-AWQ",
-    openai_api_key="EMPTY",
-    openai_api_base="http://10.2.0.3:8000/v1", # Confirm this is your Worker's IP
+    model=VLLM_MODEL,
+    openai_api_key=VLLM_API_KEY,
+    openai_api_base=VLLM_BASE_URL,
     temperature=0.1,
     max_tokens=1024,
     timeout=600,       # <--- NEW: Give the GPU 10 minutes to think if it needs to
@@ -116,9 +117,9 @@ def verifier_node(state: AgentState):
     # We run exactly what Docker would run, but directly inside your VM's mav-env!
     host_cmd = [
         "bash", "-c",
-        "source /mnt/mav-data/workspace/mav-env/bin/activate && "
+        f"source {VENV_DIR}/bin/activate && "
         "pip install -q pytest 'numpy<2.0' hypothesis pytest-astropy && "
-        "cd /mnt/mav-data/workspace/repo && "
+        f"cd {REPO_DIR} && "
         "pytest astropy/modeling/tests/test_separable.py"
     ]
     

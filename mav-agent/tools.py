@@ -1,13 +1,12 @@
 import os
 from langchain_core.tools import tool
 
-# This locks the agent so it can't accidentally wander into your root VM files
-WORKSPACE_DIR = "/mnt/mav-data/workspace/repo"
+from config import REPO_DIR, WORKSPACE_DIR
 
 @tool
 def list_files(directory: str = ".") -> str:
     """List files and directories in the given path relative to the workspace. Use this to explore the repository."""
-    target_dir = os.path.join(WORKSPACE_DIR, directory)
+    target_dir = os.path.join(REPO_DIR, directory)
     try:
         files = os.listdir(target_dir)
         return "\n".join(files)
@@ -17,7 +16,7 @@ def list_files(directory: str = ".") -> str:
 @tool
 def read_file(filepath: str) -> str:
     """Read the contents of a file to examine the code. Returns the code with line numbers."""
-    target_file = os.path.join(WORKSPACE_DIR, filepath)
+    target_file = os.path.join(REPO_DIR, filepath)
     try:
         with open(target_file, "r") as f:
             lines = f.readlines()
@@ -29,7 +28,7 @@ def read_file(filepath: str) -> str:
 @tool
 def write_file(filepath: str, content: str) -> str:
     """Overwrite a file with new content to apply a fix. Provide the FULL, updated file content."""
-    target_file = os.path.join(WORKSPACE_DIR, filepath)
+    target_file = os.path.join(REPO_DIR, filepath)
     try:
         with open(target_file, "w") as f:
             f.write(content)
@@ -47,7 +46,7 @@ def replace_in_file(filepath: str, old_str: str, new_str: str):
     if not os.path.exists(actual_path):
         filename = os.path.basename(filepath)
         found = False
-        for root, dirs, files in os.walk('/mnt/mav-data/workspace'):
+        for root, dirs, files in os.walk(WORKSPACE_DIR):
             if filename in files and 'astropy' in root:
                 actual_path = os.path.join(root, filename)
                 found = True

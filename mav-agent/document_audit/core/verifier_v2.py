@@ -20,13 +20,12 @@ from typing import Dict, List, Literal, Optional, Tuple
 
 from openai import OpenAI
 
-WORKER_BASE_URL = os.environ.get("VLLM_BASE_URL", "http://10.2.0.5:8000/v1")
-MODEL = os.environ.get("VLLM_MODEL", "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ")
+from core.env_config import VLLM_API_KEY, VLLM_BASE_URL, VLLM_MODEL
 
 DEFAULT_SCORE_TOKENS = ["1", "2", "3", "4", "5"]
 DEFAULT_PHI = {"1": 0.0, "2": 0.25, "3": 0.5, "4": 0.75, "5": 1.0}
 
-client = OpenAI(base_url=WORKER_BASE_URL, api_key="empty")
+client = OpenAI(base_url=VLLM_BASE_URL, api_key=VLLM_API_KEY)
 
 AggregationMode = Literal["min", "mean"]
 
@@ -122,7 +121,7 @@ def _verify_one(
     )
 
     response = client.chat.completions.create(
-        model=MODEL,
+        model=VLLM_MODEL,
         messages=[{"role": "user", "content": prompt}],
         temperature=config.temperature,
         max_tokens=1,

@@ -11,14 +11,13 @@ from langgraph.graph import END, StateGraph
 from openai import OpenAI
 
 from core.verifier_v2 import VerifierConfig, verify_candidate_v2
+from core.env_config import VLLM_API_KEY, VLLM_BASE_URL, VLLM_MODEL
 
-WORKER_BASE_URL = os.environ.get("VLLM_BASE_URL", "http://10.2.0.5:8000/v1")
-MODEL = os.environ.get("VLLM_MODEL", "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ")
 N_CANDIDATES = int(os.environ.get("N_CANDIDATES", "3"))
 MAX_GENERATION_ATTEMPTS = int(os.environ.get("MAX_GENERATION_ATTEMPTS", "3"))
 MAX_TOKENS = int(os.environ.get("MAX_TOKENS", "256"))
 
-client = OpenAI(base_url=WORKER_BASE_URL, api_key="empty")
+client = OpenAI(base_url=VLLM_BASE_URL, api_key=VLLM_API_KEY)
 
 
 class AuditStateV2(TypedDict):
@@ -48,7 +47,7 @@ def _generate_one_candidate(doc: str, prompt_template: str) -> str:
     last_text = ""
     for _ in range(MAX_GENERATION_ATTEMPTS):
         response = client.chat.completions.create(
-            model=MODEL,
+            model=VLLM_MODEL,
             messages=[{"role": "user", "content": prompt}],
             temperature=0.7,
             max_tokens=MAX_TOKENS,

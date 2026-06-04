@@ -2,13 +2,15 @@ import os
 import subprocess
 from datasets import load_dataset
 
+from config import REPO_DIR
+
 print("📥 Loading SWE-bench Lite dataset...")
 dataset = load_dataset("princeton-nlp/SWE-bench_Lite", split="test")
 issue = dataset[0]
 
 repo = issue['repo']
 base_commit = issue['base_commit']
-workspace_dir = "/mnt/mav-data/workspace/repo"
+workspace_dir = REPO_DIR
 
 print(f"🚀 Setting up workspace for {repo} at commit {base_commit}...")
 
